@@ -1,0 +1,158 @@
+                ExpandableNotificationRow:223905556 { RoundableState = TargetView: 223905556 Top: 1.0 [BaseValue 0.1418919, Section 1.0, Pinned 1.0, HeadsUp 1.0] Bottom: 1.0 [BaseValue 0.1418919, Section 1.0, Pinned 1.0, HeadsUp 1.0] }
+                  com.android.systemui.statusbar.notification.row.NotificationBackgroundView{af18eba V.ED..... ........ 0,0-996,447 #7f0a00e0 app:id/backgroundNormal}
+                  com.android.systemui.statusbar.notification.row.NotificationBackgroundView{32a16b V.ED..... ........ 0,0-996,447 #7f0a00df app:id/backgroundDimmed}
+                  com.android.systemui.statusbar.notification.row.NotificationContentView{67f84c8 V.E...... ........ 0,0-996,447 #7f0a02aa app:id/expanded}
+                    android.widget.FrameLayout{50c2881 I.E...... R.....ID 0,0-996,230 #10204ee android:id/status_bar_latest_event_content}
+--
+    keyguardShowing|keyguardOccluded|keyguardNeedsInput|panelVisible|panelExpanded|notificationShadeFocusable|bouncerShowing|keyguardFadingAway|keyguardGoingAway|qsExpanded|headsUpShowing|lightRevealScrimOpaque|forceCollapsed|forceDozeBrightness|forceUserActivity|launchingActivity|backdropShowing|wallpaperSupportsAmbientMode|notTouchable|componentsForcingTopUi|forceOpenTokens|statusBarState|remoteInputActive|forcePluginOpen|dozing|scrimsVisibility|backgroundBlurRadius
+    false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|[]|[]|SHADE|false|false|false|0|0
+    false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|[]|[]|SHADE|false|false|false|2|0
+    false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|[]|[]|SHADE|false|false|false|0|0
+    false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|false|[]|[]|SHADE|false|false|false|0|0
+--
+        HeadsUpCoordinator
+        GutsCoordinator
+        PreparationCoordinator
+        RemoteInputCoordinator
+
+--
+        HeadsUpCoordinator$mNotifCollectionListener$1
+        PreparationCoordinator$1
+        RemoteInputCoordinator$mCollectionListener$1
+        NotificationInteractionTracker
+        TargetSdkResolver$initialize$1
+--
+        "HeadsUpCoordinator" (HeadsUpCoordinator$mLifetimeExtender$1)
+        "GutsCoordinator" (GutsCoordinator$mLifetimeExtender$1)
+        "RemoteInputHistory" (RemoteInputCoordinator$RemoteInputHistoryExtender)
+        "SmartReplyHistory" (RemoteInputCoordinator$SmartReplyHistoryExtender)
+        "RemoteInputActive" (RemoteInputCoordinator$RemoteInputActiveExtender)
+--
+        HeadsUpCoordinator$attach$1
+      notifPromoters: 2
+        "ConversationCoordinator" (ConversationCoordinator$notificationPromoter$1)
+        "HeadsUpCoordinator" (HeadsUpCoordinator$mNotifPromoter$1)
+      onBeforeSortListeners: 0
+      notifSections: 7
+        NotifSection
+          index: 0
+--
+          sectioner: "HeadsUp" (HeadsUpCoordinator$sectioner$1)
+          headerController: null
+          comparator: "HeadsUp" (HeadsUpCoordinator$sectioner$1$getComparator$1)
+        NotifSection
+          index: 1
+          bucket: 3
+          sectioner: "ForegroundService" (AppOpsCoordinator$2)
+--
+        HeadsUpCoordinator$attach$2
+        PreparationCoordinator$$ExternalSyntheticLambda0
+      notifFinalizeFilters: 4
+        "KeyguardCoordinator" (KeyguardCoordinator$notifFilter$1)
+        "KeyguardCoordinator-unseen" (KeyguardCoordinator$unseenNotifFilter$1)
+--
+    		[1]  0|io.github.emptinessok.smena|6904|null|10174 section=0:2:HeadsUp
+
+    notificationsWithoutRankings: 0
+    missingNotifications: 0
+
+--
+    		[0]  0|io.github.emptinessok.smena|6904|null|10174 (parent=<root>) rank=0 section=0:2:HeadsUp
+    		[1]  -1|android|55|null|1000 (parent=<root>) rank=1 section=4:6:Silent
+
+
+    StatusBarStateControllerImpl:
+--
+        com.android.systemui.statusbar.phone.HeadsUpManagerPhone$3@de16f54
+        com.android.systemui.statusbar.phone.LightBarTransitionsController@7e02efd
+        com.android.systemui.statusbar.phone.DozeParameters@2289e2b
+        com.android.systemui.classifier.FalsingCollectorImpl$1@d7347f2
+        com.android.systemui.keyguard.KeyguardViewMediator@12d8e43
+--
+    HeadsUpManagerPhone state:
+      mTouchAcceptanceDelay=700
+      mSnoozeLengthMs=60000
+      now=271112
+      mUser=0
+      HeadsUpEntry=com.android.systemui.statusbar.notification.collection.NotificationEntry@429060f
+      snoozed packages: 0
+      mBarState=0
+      mTouchableRegion=SkRegion((42,0,1038,516))
+    StatusBarTouchableRegionManager state:
+--
+      mHeadsUpStartHeight=0
+      mListenForHeadsUp=false
+      mNavigationBarBottomHeight=63
+      mExpandingFromHeadsUp=false
+      mCollapsedOnDown=false
+      mClosingWithAlphaFadeOut=false
+      mHeadsUpAnimatingAway=false
+      mShowIconsWhenExpanded=true
+      mIndicationBottomPadding=42
+      mAmbientIndicationBottomPadding=0
+      mIsFullWidth=true
+--
+      mHeadsUpInset=149
+      mHeadsUpPinnedMode=true
+      mAllowExpandForSmallExpansion=false
+      mMaxOverscrollAmountForPulse=84
+      mIsPanelCollapseOnQQS=false
+      mKeyguardOnlyContentAlpha=1.0
+--
+      mCollapsedAndHeadsUpOnDown=false
+      mExpandedFraction=0.0
+      mExpansionDragDownAmountPx=0.0
+      mPanelClosedOnDown=false
+      mHasLayoutedSinceDown=true
+--
+      Timestamp|X|Y|QSTouchAboveFalsingThreshold|Dozing|Collapsed|CanCollapseOnQQS|ListenForHeadsUp|AllowExpandForSmallExpansion|TouchSlopExceededBeforeDown|LastEventSynthesized
+      01-01 00:03:39.923|775.0|845.0|false|false|false|false|false|false|false|false
+      SystemUI TableSection END: NotificationPanelView
+
+    CastController:
+--
+      headsUpPinned=true
+      qsClipping=false
+      qsClipDismiss=true
+      visibility=visible
+      alpha=1.0
+--
+        ViewState { belowSpeedBump: false, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 0, hideSensitive: false, inShelf: false, location: 0, notGoneIndex: -1, gone: true, hidden: false, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: 0.0, mZTranslation: 0.0 }
+      
+      Notification: 0|io.github.emptinessok.smena|6904|null|10174
+        visibility: 0, alpha: 1.0, translation: 0.0, Entry isDismissable: false, mOnUserInteractionCallback null: false, removed: false, expandAnimationRunning: false, privateShowing: true
+        contentView visibility: 0, alpha: 1.0, clipBounds: Rect(0, 0 - 996, 367), contentHeight: 367, visibleType: 2, visibleView  visibility: 0, alpha: 1.0, clipBounds: null
+        ViewState { belowSpeedBump: false, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 367, hideSensitive: false, inShelf: true, location: 1, notGoneIndex: 0, gone: false, hidden: false, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: 149.0, mZTranslation: 43.2 }
+        Roundness: TargetView: 223905556 Top: 1.0 [BaseValue 0.1418919, Section 1.0, Pinned 1.0, HeadsUp 1.0] Bottom: 1.0 [BaseValue 0.1418919, Section 1.0, Pinned 1.0, HeadsUp 1.0]
+      
+      SectionHeaderView
+        ViewState { belowSpeedBump: false, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 60, hideSensitive: false, inShelf: true, location: 4, notGoneIndex: 1, gone: false, hidden: true, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: -5.0, mZTranslation: 0.0 }
+      
+      Notification: -1|android|55|null|1000
+        visibility: 4, alpha: 1.0, translation: 0.0, Entry isDismissable: false, mOnUserInteractionCallback null: false, removed: false, expandAnimationRunning: false, privateShowing: true
+        contentView visibility: 0, alpha: 1.0, clipBounds: Rect(0, 0 - 996, 230), contentHeight: 230, visibleType: 0, visibleView  visibility: 0, alpha: 1.0, clipBounds: null
+        ViewState { belowSpeedBump: true, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 109, hideSensitive: false, inShelf: true, location: 4, notGoneIndex: 2, gone: false, hidden: true, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: -5.0, mZTranslation: 0.0 }
+        Roundness: TargetView: 172417633 Top: 1.0 [BaseValue 0.1418919, Section 1.0] Bottom: 1.0 [BaseValue 0.1418919, Section 1.0]
+      
+      EmptyShadeView
+        ViewState { belowSpeedBump: true, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 168, hideSensitive: false, inShelf: false, location: 4, notGoneIndex: -1, gone: true, hidden: false, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: 1116.0, mZTranslation: 0.0 }
+      
+      FooterView
+        ViewState { hideContent: false, belowSpeedBump: true, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 158, hideSensitive: false, inShelf: false, location: 4, notGoneIndex: 3, gone: false, hidden: true, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: 414.5373, mZTranslation: 0.0 }
+        visibility: invisible
+        manageButton showHistory: false
+        manageButton visibility: visible
+        dismissButton visibility: visible
+--
+        ViewState { firstViewInShelf: null, hasItemsInStableShelf: true, belowSpeedBump: false, clipBottomAmount: 0, clipTopAmount: 0, headsUpIsVisible: false, height: 126, hideSensitive: false, inShelf: false, location: 4, notGoneIndex: 2, gone: false, hidden: true, mAlpha: 1.0, mScaleX: 1.0, mScaleY: 1.0, mXTranslation: 0.0, mYTranslation: 364.0, mZTranslation: 0.0 }
+        Roundness: TargetView: 125758130 Top: 1.0 [BaseValue 1.0] Bottom: 1.0 [BaseValue 1.0]
+      
+      Transient Views: 0
+      Swiped view: null
+--
+    mTrackedHeadsUpRow.key=null
+    mMaxHeadsUpTranslation=2337.0
+    mUnlockHintRunning=false
+    mDozeAmount=0.0
+    mDozing=false
+    mFractionToShade=0.0

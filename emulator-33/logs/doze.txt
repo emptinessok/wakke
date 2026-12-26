@@ -1,0 +1,969 @@
+--------- beginning of main
+         1798293149.078  6904  6904 I Smena   : debug arm 1798293209
+--------- beginning of system
+         1798293149.082   482   482 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798293149.082   482   482 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Sat Dec 26 13:52:29 UTC 2026 (1798293149082), nextUserAlarmTime=Sat Dec 26 13:53:29 UTC 2026 (1798293209000)
+         1798293149.082   482   482 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1798293149.082   482   482 D ConditionProviders.SCP: Scheduling evaluate for Sat Dec 26 22:00:00 UTC 2026 (1798322400000), in +8h7m30s918ms, now=Sat Dec 26 13:52:29 UTC 2026 (1798293149082)
+         1798293149.082  6904  6904 I Smena   : armed 2026-12-26T13:53:29Z
+         1798293149.086  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293149.086  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293149.086  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293149.087  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293149.102   482  2548 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293149.102   482   517 D ColorDisplayService: Setting saturation level: 100
+         1798293149.104   762   762 V WallpaperService: Setting wallpaper dimming: 0
+         1798293149.105   482  2548 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 2ms
+         1798293149.106   482  2548 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293149.107   482  2548 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 2ms
+         1798293149.113   762   762 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+         1798293149.113   762   762 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+         1798293149.113   762   762 D Tonal   : Gradients: 
+         1798293149.113   762   762 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+         1798293149.113   762   762 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+         1798293149.113   762   762 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+         1798293149.117   762   762 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+--------- beginning of kernel
+         1798293149.296     0     0 I logd    : logdr: UID=0 GID=0 PID=10793 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1798293149.133   762   819 W Parcel  : Expecting binder but got null!
+         1798293149.134   762   819 E OpenGLRenderer: Unable to match the desired swap behavior.
+         1798293149.148   482   832 I WindowManager: sleepRelease() calling goToSleep(GO_TO_SLEEP_REASON_SLEEP_BUTTON)
+         1798293149.148   482   832 I PowerGroup: Powering off display group due to sleep_button (groupId= 0, uid= 1000, millisSinceLastUserActivity=8464, lastUserActivityEvent=other)...
+         1798293149.148   482   832 I PowerManagerService: Going to sleep due to sleep_button (uid 1000, screenOffTimeout=2147483647, activityTimeoutWM=-1, maxDimRatio=0.20000005, maxDimDur=7000)...
+         1798293149.149  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+         1798293149.150  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+         1798293149.163   482   542 E EGL_emulation: eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+         1798293149.163   482   542 E EGL_emulation: tid 542: eglQueryContext(2122): error 0x3004 (EGL_BAD_ATTRIBUTE)
+         1798293149.204   762   819 D EGL_emulation: app_time_stats: avg=780.81ms min=13.11ms max=12789.62ms count=17
+         1798293149.206   358  9931 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+         1798293149.206   358  9931 D AF::TrackHandle: OpPlayAudio: track:81 usage:13 not muted
+         1798293149.211   762   819 D EGL_emulation: app_time_stats: avg=1872.80ms min=3.85ms max=9177.23ms count=5
+         1798293149.212   762   762 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:2
+         1798293149.406   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(44)
+         1798293149.481   426  9476 D AudioAnalytics: gc(1700, 2000): log size:1700 item map size:23, item map items:1700
+         1798293149.507   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.39763778, initBrt=0.39763778, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false
+         1798293149.514   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(32)
+         1798293150.042   482   542 I DisplayPowerController[0]: Blocking screen off
+         1798293150.043   482   747 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1798293150.043   482   747 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1798293150.044   482   542 I DisplayPowerController[0]: Unblocked screen off after 3 ms
+         1798293150.130   482   542 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+         1798293150.142   482   542 E Surface : freeAllBuffers: 1 buffers were freed while being dequeued!
+         1798293150.143   958  1264 D BtGatt.ScanManager: uid 10120 isForeground true scanMode 1
+         1798293150.144   958  1264 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+         1798293150.144   958  1264 D BtGatt.ScanManager: uid 10120 isForeground true scanMode -1
+         1798293150.146   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293150.148   482   542 E Surface : getSlotFromBufferLocked: unknown buffer: 0x0
+         1798293150.149   482   542 V DisplayPowerController[0]: Brightness [0.0] reason changing to: 'screen_off', previous reason: 'manual'.
+         1798293150.149   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.39763778, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false
+         1798293150.149   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false
+         1798293150.149   361   361 D SurfaceFlinger: Setting power mode 0 on display 4619827259835644672
+         1798293150.149   361   361 D SurfaceFlinger: Finished setting power mode 0 on display 4619827259835644672
+         1798293150.150   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.0, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=screen_off, autoBrightness=false
+         1798293150.151   482   542 I PowerGroup: Sleeping power group (groupId=0, uid=1000, reason=timeout)...
+         1798293150.151   482   542 I PowerManagerService: Sleeping (uid 1000)...
+         1798293150.159   482   517 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", OFF
+         1798293150.160   482   517 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: false
+         1798293150.161   482   518 W SurfaceControl: Invalid layer stack -1
+         1798293150.161   482   518 I DisplayDevice: [0] Layerstack set to -1 for local:4619827259835644672
+         1798293150.163   482   597 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Disabling virtio_input_multi_touch_1 (device 4) because the associated viewport is not active
+         1798293150.163   482   597 I InputReader: Device reconfigured: id=4, name='virtio_input_multi_touch_1', size 32768x32768, orientation 0, mode 0, display id 0
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.163   482   597 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293150.164  6412  6412 I NearbyDiscovery: FastPairDisplayObserver: STATE_ON -> STATE_OFF [CONTEXT service_id=265 ]
+         1798293150.164  6412  6412 I NearbyDirect: FastPairDisplayObserver: STATE_ON -> STATE_OFF [CONTEXT service_id=49 ]
+         1798293150.164  6412  6449 I NearbySharing: Screen is locked [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Stopping scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Stopping advertising because the screen is locked. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 I NearbySharing: Stopping FastInitiation scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1798293150.164  6412  6449 D BluetoothAdapter: isLeEnabled(): ON
+         1798293150.165  1021  1021 D MainContentCaptureSession: Flushing 1 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=FULL
+         1798293150.169   482   517 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", OFF
+         1798293150.172  1021  2231 D OneSearchSuggestProvider: Shut down the binder channel
+         1798293150.173  1021  1035 I s.nexuslauncher: oneway function results for code 2 on binder at 0x7dbede836eb0 will be dropped but finished with status UNKNOWN_TRANSACTION
+         1798293150.175  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=false, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293150.176  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293150.177  6412  6633 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF_FROM_DISPLAY_OBSERVER, intReq=false, scanning=true, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1798293150.178  6412  6633 I NearbyDiscovery: FastPairScanner: Stopping scan [CONTEXT service_id=265 ]
+         1798293150.178  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293150.178   958  1631 D BtGatt.GattService: stopScan() - queue size =3
+         1798293150.178   958  1264 D BtGatt.ScanManager: handleScreenOff()
+         1798293150.178   958  1631 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293150.179   958  1631 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293150.179   958  1264 D BtGatt.ScanManager: Scan mode update during screen off [ScanClient scanModeApp 1 scanModeUsed 5 [appScanStats com.google.uid.shared:10120]]
+         1798293150.179   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+         1798293150.179   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293150.181   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+         1798293150.181   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+         1798293150.182   958  1264 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 5 ( in MS: 730 / 183, in scan unit: 1168 / 292 ) [ScanClient scanModeApp 1 scanModeUsed 5 [appScanStats com.google.uid.shared:10120]]
+         1798293150.183   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(250)] SetScanParameters in shim layer
+         1798293150.183   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer started
+         1798293150.183   958  1631 D BtGatt.GattService: stopScan() - queue size =3
+         1798293150.183   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293150.183   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:172 register_client: Scheduled address rotation for first client registered
+         1798293150.183   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Client registered
+         1798293150.185   958  1237 D BtGatt.GattService: onScanParamSetupCompleted : 0
+         1798293150.187   482   482 D BiometricService: Sensor ID(0), oemStrength: 15, updatedStrength: 15, modality 2, state: 0, cookie: 0, sensorId 0, hasEnrollments: false cannot participate in Keystore operations
+         1798293150.187   150   159 I keystore2: keystore2::authorization: on_lock_screen_event(LockScreenEvent(1), user_id=0, password.is_some()=false, unlocking_sids=Some([]))
+         1798293150.187   150   159 I keystore2: keystore2::super_key: Locking screen bound for user 0 sids []
+         1798293150.189   958  1264 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10120]]
+         1798293150.190  1021  1021 D MainContentCaptureSession: Flushing 3 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARING
+         1798293150.190  1021  1021 D MainContentCaptureSession: Flushing 2 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false], reason=VIEW_TREE_APPEARED
+         1798293150.191  1807  2893 I PBSessionCacheImpl: Deleted sessionId[7949068337921526] from persistence.
+         1798293150.193   762   762 D SbStateController: setState: requested state KEYGUARD!= upcomingState: SHADE. This usually means the status bar state transition was interrupted before the upcoming state could be applied.
+         1798293150.194   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293150.196   361   378 W TransactionTracing: Could not find layer handle 0x700cdacae7d0
+         1798293150.199  1807  2562 W SearchServiceCore: Abort, client detached.
+         1798293150.199   762   762 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+         1798293150.199   762   762 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+         1798293150.199   361   378 W TransactionTracing: Could not find layer handle 0x700cdacb0930
+         1798293150.200   482   482 I PowerManagerService: onFlip(): Face up.
+         1798293150.200  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293150.200  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293150.201  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293150.201  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293150.201   762   762 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+         1798293150.202   762   762 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+         1798293150.204   958  1631 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293150.204   958  1631 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293150.204   958  1264 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 1 scanModeUsed 5 [appScanStats com.google.uid.shared:10120]]
+         1798293150.204   958  1264 D BtGatt.ScanManager: stop gattClientScanNative
+         1798293150.205   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293150.205   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+         1798293150.205   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+         1798293150.206   958  1631 D BtGatt.GattService: unregisterScanner() - scannerId=3
+         1798293150.206   958  1631 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:3
+         1798293150.206   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293150.206   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293150.206   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293150.206   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293150.208   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293150.208   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293150.208  6412  6449 I NearbySharing: Stopped scanning for FastInitiation [CONTEXT service_id=194 ]
+         1798293150.208  6412  6449 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1798293150.208  6412  6449 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
+         1798293150.208   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+         1798293150.209  6412  6449 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+         1798293150.209  6412  6449 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1798293150.209   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+         1798293150.209  6412  6449 I NearbySharing: Screen is already locked, skipping invalidate [CONTEXT service_id=194 ]
+         1798293150.212   958  1631 D BtGatt.GattService: unregisterScanner() - scannerId=1
+         1798293150.216   958  1631 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:1
+         1798293150.229   762   762 D CentralSurfaces: Received new disable state: Old: enaihbcrso.qingr | New: enaihbcRso.qingr (changed: R.)
+         1798293150.230   762   762 W View    : requestLayout() improperly called by com.android.systemui.util.AutoMarqueeTextView{9fdd1ab V.ED..... ..S...ID 0,37-143,88 #7f0a0587 app:id/qs_carrier_text} during layout: running second layout pass
+         1798293150.230   762   762 W View    : requestLayout() improperly called by com.android.keyguard.CarrierText{7a51dce V.ED..... ......ID 50,0-481,128 #7f0a037f app:id/keyguard_carrier_text} during layout: running second layout pass
+         1798293150.246   361   378 W TransactionTracing: Could not find layer handle 0x700cdacad990
+         1798293150.246   361   378 W TransactionTracing: Could not find layer handle 0x700cdacb0330
+         1798293150.257   762   762 D CentralSurfaces: Received new disable state: enaihbcRso.qingr (unchanged)
+         1798293150.258   762   762 D CentralSurfaces: Received new disable state: enaihbcRso.qingr (unchanged)
+         1798293150.260   482  2187 D SystemServerTiming: getUserSwitchability-0
+         1798293150.260   482  2187 D SystemServerTiming: TM.isInCall
+         1798293150.260   482  2187 V SystemServerTiming: TM.isInCall took to complete: 1ms
+         1798293150.260   482  2187 D SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH
+         1798293150.260   482  2187 V SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH took to complete: 0ms
+         1798293150.260   482  2187 D SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED
+         1798293150.260   482  2187 V SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED took to complete: 0ms
+         1798293150.260   482  2187 D SystemServerTiming: isUserUnlocked-USER_SYSTEM
+         1798293150.260   482  2187 V SystemServerTiming: isUserUnlocked-USER_SYSTEM took to complete: 0ms
+         1798293150.260   482  2187 V SystemServerTiming: getUserSwitchability-0 took to complete: 1ms
+         1798293150.261   361   375 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+         1798293150.261   762   762 I vol.VolumeDialogImpl: mDialog.dismiss() reason: screen_off from: com.android.systemui.volume.VolumeDialogImpl$7.onScreenOff:3
+         1798293150.264  1477  8031 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_OFF
+         1798293150.264  1477  8031 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():138 updateCountryInfo(), notifyAnyway = false
+         1798293150.266  1477  1477 I EmojifyExtensionImpl: EmojifyExtensionImpl.onDestroy():657 Destroying Emojify extension crj@ba900ca.
+         1798293150.266  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in csi
+         1798293150.266  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in ebn
+         1798293150.266  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():512 Destroy existing keyboard group manager in een
+         1798293150.267  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = false
+         1798293150.267  1477  1477 I InputBundle: InputBundle.consumeEvent():919 Skip consuming an event as imeStatus is 0
+         1798293150.267  1477  1477 I Delight5Facilitator: Delight5Facilitator.maybeReloadModelsOnDeviceLockStateChanged():696 Reload or unload user history for lock state change.
+         1798293150.267  1477  1477 I Delight5Facilitator: Delight5Facilitator.maybeReloadModelsOnDeviceLockStateChanged():702 Reload or unload contacts and personal LM for lock state change.
+         1798293150.267  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in csi.
+         1798293150.267  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in ebn.
+         1798293150.267  1477  1477 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():525 KeyboardGroupManager destroyed in een.
+         1798293150.267  1477  1861 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():82 Running user history language model loader
+         1798293150.267  1477  1861 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():117 User history language model is unloaded: enablePersonalization=true, deviceLocked=true
+         1798293150.267  1477  1861 I Delight5Facilitator: ContactsLanguageModelLoader.call():35 Running contacts language model loader
+         1798293150.268  1477  1861 I Delight5Facilitator: ContactsLanguageModelLoader.call():47 Contacts language model is unloaded: preferences=true, deviceLocked=true
+         1798293150.268  1477  1861 I Delight5Facilitator: PersonalLanguageModelLoader.call():44 Running personal language model loader
+         1798293150.268  1477  1861 I Delight5Facilitator: PersonalLanguageModelLoader.call():65 Personal language model is unloaded: enablePersonalization=true, deviceLocked=true
+         1798293150.268  1477  1861 I Delight5Facilitator: EmailLanguageModelLoader.call():30 Running email language model loader
+         1798293150.268  1477  1861 I Delight5Facilitator: EmailLanguageModelLoader.call():44 Email language model is unloaded: deviceLocked=true
+         1798293150.276   482  2187 D SystemServerTiming: getUserSwitchability-0
+         1798293150.276   482  2187 D SystemServerTiming: TM.isInCall
+         1798293150.276   482  2187 V SystemServerTiming: TM.isInCall took to complete: 0ms
+         1798293150.276   482  2187 D SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH
+         1798293150.276   482  2187 V SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH took to complete: 0ms
+         1798293150.276   482  2187 D SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED
+         1798293150.276   482  2187 V SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED took to complete: 0ms
+         1798293150.276   482  2187 D SystemServerTiming: isUserUnlocked-USER_SYSTEM
+         1798293150.276   482  2187 V SystemServerTiming: isUserUnlocked-USER_SYSTEM took to complete: 0ms
+         1798293150.276   482  2187 V SystemServerTiming: getUserSwitchability-0 took to complete: 0ms
+         1798293150.277   482  2187 D SystemServerTiming: getUserSwitchability-0
+         1798293150.277   482  2187 D SystemServerTiming: TM.isInCall
+         1798293150.277   482  2187 V SystemServerTiming: TM.isInCall took to complete: 0ms
+         1798293150.277   482  2187 D SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH
+         1798293150.277   482  2187 V SystemServerTiming: hasUserRestriction-DISALLOW_USER_SWITCH took to complete: 0ms
+         1798293150.277   482  2187 D SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED
+         1798293150.277   482  2187 V SystemServerTiming: getInt-ALLOW_USER_SWITCHING_WHEN_SYSTEM_USER_LOCKED took to complete: 0ms
+         1798293150.277   482  2187 D SystemServerTiming: isUserUnlocked-USER_SYSTEM
+         1798293150.277   482  2187 V SystemServerTiming: isUserUnlocked-USER_SYSTEM took to complete: 0ms
+         1798293150.277   482  2187 V SystemServerTiming: getUserSwitchability-0 took to complete: 0ms
+         1798293150.280   482  1621 W AlarmManager: Window length 1152921504606846975ms too long; limiting to 1 day
+         1798293150.281  6412  6449 I NearbySharing: Screen is already locked, skipping invalidate [CONTEXT service_id=194 ]
+         1798293150.282  6412  6633 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_OFF [CONTEXT service_id=265 ]
+         1798293150.282  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=false, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293150.282   762   828 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+         1798293150.282  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293150.283  6412  6633 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_OFF, intReq=false, scanning=false, scanAllowed=false, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1798293150.283   762   828 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+         1798293150.283   762   828 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+         1798293150.284   762   828 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+         1798293150.285   762   828 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+         1798293150.285   762   828 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+         1798293152.122   482   517 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1798293152.122   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1798293152.122   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1798293152.122   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1798293155.204  1703  1703 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.ACTION_POWER_DISCONNECTED flg=0x4000010 (has extras) }
+         1798293155.206   762   762 D DLObserver: onReceive(); android.intent.action.ACTION_POWER_DISCONNECTED
+         1798293155.207   762   762 D DLObserver: onReceive(); android.intent.action.BATTERY_CHANGED
+         1798293155.207   762   762 D DLObserver: plugged=0
+         1798293155.208   482   525 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_DISCONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1798293155.210   482  2187 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+         1798293155.215  1703  2315 I BrdcstRcvrMsgr: sendMessage(): received broadcast id:4 with action:android.intent.action.ACTION_POWER_DISCONNECTED
+         1798293155.215  1703  1703 I AmbBrdcstRcvrServClient: handleRefreshAction(): not handling android.intent.action.ACTION_POWER_DISCONNECTED
+         1798293155.216   482  1587 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=837704 mSleepTimeMs=0 mIdleTimeMs=827405 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+         1798293155.224   762   762 D PowerNotificationWarningsGoogleImpl: onReceive: android.intent.action.BATTERY_CHANGED
+         1798293155.225   762   762 D BatteryDefenderNotification: isPlugged: false | isOverheated: false | defenderEnabled: false | isCharged: true | isPluggedInDock: false
+         1798293155.225   762   828 D BatteryInfoBroadcast: cancel sendBroadcastToFetchUsageData when broadcastDelay is1562284ms.
+         1798293155.225   762   828 E ActivityThread: Failed to find provider info for com.google.android.apps.turbo.estimated_time_remaining
+         1798293155.226   762   828 D BatteryInfoBroadcast: onReceive: android.intent.action.BATTERY_CHANGED isPowerSaveMode: false remainingTimeMillis: -1
+         1798293155.227  1807  1807 I A       : Creating pss binder().
+         1798293155.230  1807  7187 I A       : Calling beginBinderSession().
+         1798293155.230  1703  2299 I BrdcstRcvrMsgr: disconnect()
+         1798293155.231  1703  2299 E BrdcstRcvrMsgr: SvcConn: binder null, could not send broadcast of action
+         1798293155.238   482  1621 D CompatibilityChangeReporter: Compat change id reported: 150935354; UID 1000; state: ENABLED
+         1798293155.239   482  1621 D CompatibilityChangeReporter: Compat change id reported: 168936375; UID 1000; state: ENABLED
+         1798293155.240   284   905 I netd    : tetherGetStats() -> {[]} <0.93ms>
+         1798293155.240   482  1621 D CompatibilityChangeReporter: Compat change id reported: 151105954; UID 1000; state: ENABLED
+         1798293155.240   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.241   482   532 I BatteryStatsImpl: Resetting battery stats: level=100 status=2 dischargeLevel=100 lowAmount=0 highAmount=0
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10174 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10174 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10174 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10174 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10174 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10170 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10170 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10161 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.242   482   532 W CpuPowerCalculator: UID 10161 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10157 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10157 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10157 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10144 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10144 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10142 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10142 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10137 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10137 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10137 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.243   482   532 W CpuPowerCalculator: UID 10133 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10133 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10123 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10123 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10119 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10119 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10119 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10115 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10115 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10114 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10114 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10112 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10112 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482   532 W CpuPowerCalculator: UID 10107 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.244   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.245   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.245   482   532 W CpuPowerCalculator: UID 10107 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.246   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.246   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.246   482  1621 E AppOps  : attributionTag DeviceIdleController not declared in manifest of android
+         1798293155.248   350   350 I android.hardware.power-service.example: Power isModeSupported: 8
+         1798293155.249   284   905 I netd    : socketDestroy([UidRangeParcel{start: 10000, stop: 2147483647}], [1000, 1001, 1002, 1068, 1073, 2000, 10071, 10077, 10083, 10112, 10113, 10114, 10115, 10118, 10119, 10120, 10153, 10156, 10157, 10160, 10161, 10170, 20071, 20077, 20083, 20112, 20113, 20114, 20115, 20118, 20119, 20120, 20153, 20156, 20157, 20160, 20161, 20170]) <0.26ms>
+         1798293155.249   482   532 W CpuPowerCalculator: UID 10069 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.259   482   532 W CpuPowerCalculator: UID 10069 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.259   482   532 W CpuPowerCalculator: UID 9999 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 2000 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1092 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1073 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1073 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1069 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1068 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1068 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1066 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1047 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1046 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1041 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1040 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1036 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1021 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1017 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1013 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1010 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1001 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1001 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 1000 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.260   482   532 W CpuPowerCalculator: UID 0 CPU freq # mismatch: Power Profile # 2 actual # 4
+         1798293155.268   482   524 W ProcessCpuTracker: Failed to stat(/proc/10817): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+         1798293155.268   482   524 W ProcessCpuTracker: Skipping unknown process pid 10817
+         1798293155.271   482  2548 D CompatibilityChangeReporter: Compat change id reported: 168936375; UID 10120; state: ENABLED
+         1798293155.272   482  2548 D CompatibilityChangeReporter: Compat change id reported: 73144566; UID 10120; state: ENABLED
+         1798293155.275   482   514 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda10@70b96c4
+         1798293155.275   482   514 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda9@77719ad
+         1798293155.283   482   570 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+         1798293155.453     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+         1798293155.287   482  1621 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.287   482   570 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.291   482  1621 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.293   482  2548 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=837778 mSleepTimeMs=0 mIdleTimeMs=827478 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+         1798293155.294   482   514 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda10@70b96c4
+         1798293155.294   482   514 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda9@77719ad
+         1798293155.297   284   905 I netd    : socketDestroy([], []) <0.21ms>
+         1798293155.298   434   434 W libgoldfish-rild: Multi-element reporting criteria are not supported with HIDL HAL
+         1798293155.304   482  1621 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+         1798293155.305  6412 10823 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1397797]
+         1798293155.307   482  1621 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.307   482  1621 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.307   482  1621 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293155.314   284   905 I netd    : tetherGetStats() -> {[]} <0.24ms>
+         1798293157.020  6465 10828 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+         1798293160.194   150 10807 I keystore2: keystore2::watchdog: Watchdog thread idle -> terminating. Have a great day.
+         1798293160.307   482  1765 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+         1798293162.122   482   570 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293162.125   482   570 W AppOps  : Noting op not finished: uid 10120 pkg com.google.android.gms code 113 startTime of in progress event=1798292428384
+         1798293162.126   482   570 W AlarmManager: Window length 3074457345618258602ms too long; limiting to 1 day
+         1798293165.236  1807  2562 I WorkerManager: dispose()
+         1798293165.236  1807  2562 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+         1798293167.478     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+         1798293188.872   338   338 E android.hardware.power.stats@1.0-service-mock: Failed to getEnergyData
+         1798293209.003  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.003  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.003  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.003  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.006   482   482 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798293209.006   482   482 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sat Dec 26 13:53:29 UTC 2026 (1798293209000)}], now=Sat Dec 26 13:53:29 UTC 2026 (1798293209006), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798293209.007   482   482 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1798293209.007   482   482 D ConditionProviders.SCP: Scheduling evaluate for Sat Dec 26 22:00:00 UTC 2026 (1798322400000), in +8h6m30s994ms, now=Sat Dec 26 13:53:29 UTC 2026 (1798293209006)
+         1798293209.008  6904  6904 I Smena   : fired 2026-12-26T13:53:29Z
+         1798293209.011  6904  6904 I Smena   : nothing to arm
+         1798293209.017   482  2548 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.emptinessok.smena; callingUid: 10174; uidState: RCVR; intent: Intent { act=io.github.emptinessok.smena.RING cmp=io.github.emptinessok.smena/.alarm.RingService (has extras) }; code:ALARM_MANAGER_ALARM_CLOCK; tempAllowListReason:<broadcast:u0a174:io.github.emptinessok.smena.FIRE,reason:,reasonCode:ALARM_MANAGER_ALARM_CLOCK,duration:10000,callingUid:10174>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null]
+         1798293209.020   482  2187 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.021   482  2187 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 1ms
+         1798293209.021   482  2187 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.022   482  2187 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 1ms
+         1798293209.023   482   517 D ColorDisplayService: Setting saturation level: 100
+         1798293209.025   762   762 V WallpaperService: Setting wallpaper dimming: 0
+         1798293209.027   762   762 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+         1798293209.027   762   762 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+         1798293209.027   762   762 D Tonal   : Gradients: 
+         1798293209.027   762   762 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+         1798293209.027   762   762 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+         1798293209.027   762   762 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+         1798293209.028  6904  6904 I Smena   : armed 2026-12-26T13:55:19Z
+         1798293209.034   482   482 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798293209.034   482   482 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Sat Dec 26 13:53:29 UTC 2026 (1798293209034), nextUserAlarmTime=Sat Dec 26 13:55:19 UTC 2026 (1798293319000)
+         1798293209.034   482   482 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1798293209.034   482   482 D ConditionProviders.SCP: Scheduling evaluate for Sat Dec 26 22:00:00 UTC 2026 (1798322400000), in +8h6m30s966ms, now=Sat Dec 26 13:53:29 UTC 2026 (1798293209034)
+         1798293209.042  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.042  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.043  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.043  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.046  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.046  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.046  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.046  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.047   762   819 W Parcel  : Expecting binder but got null!
+         1798293209.048   762   819 E OpenGLRenderer: Unable to match the desired swap behavior.
+         1798293209.054   482  1056 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1798293209.063   482  1765 I MediaFocusControl: requestAudioFocus() from uid/pid 10174/6904 AA=USAGE_ALARM/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@cae04e7 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1798293209.063   482  1765 I AudioService.FadeOutManager: unfadeOutUid() uid:10174
+         1798293209.065   762  1069 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1798293209.071   428  3499 D NuPlayerDriver: NuPlayerDriver(0x7e49b4eb3190) created, clientPid(6904)
+         1798293209.072   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+         1798293209.075   428  3499 D MediaPlayerService: OMX service is not available
+         1798293209.075   762   762 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1798293209.077   482   517 D ColorDisplayService: Setting saturation level: 100
+         1798293209.077   482   517 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1798293209.077   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1798293209.077   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1798293209.077   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1798293209.078   428 10848 D GenericSource: FileSource remote
+         1798293209.079   482   509 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.080   762   762 V WallpaperService: Setting wallpaper dimming: 0
+         1798293209.080   482   509 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 1ms
+         1798293209.081   482   509 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.082   482   509 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 1ms
+         1798293209.087   428 10847 I GenericSource: start
+         1798293209.088  6904  6904 I Smena   : playing builtin rassvet at 0.3162278
+         1798293209.088  6904  6904 I Smena   : ringing
+         1798293209.090   762   762 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+         1798293209.090   762   762 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+         1798293209.090   762   762 D Tonal   : Gradients: 
+         1798293209.090   762   762 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+         1798293209.090   762   762 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+         1798293209.090   762   762 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+         1798293209.091   482   482 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798293209.091   482   482 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sat Dec 26 13:55:19 UTC 2026 (1798293319000)}], now=Sat Dec 26 13:53:29 UTC 2026 (1798293209091), nextUserAlarmTime=Sat Dec 26 13:55:19 UTC 2026 (1798293319000)
+         1798293209.092   482   482 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1798293209.092   482   482 D ConditionProviders.SCP: Scheduling evaluate for Sat Dec 26 22:00:00 UTC 2026 (1798322400000), in +8h6m30s909ms, now=Sat Dec 26 13:53:29 UTC 2026 (1798293209091)
+         1798293209.093  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.094  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.094  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.094  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.094  6904  6904 I Smena   : armed 2026-12-26T13:55:19Z
+         1798293209.096   428 10853 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1798293209.097   428 10853 I CCodec  : setting up 'default' as default (vendor) store
+         1798293209.097   435   456 V C2Store : in init
+         1798293209.097   435   456 V C2Store : loading dll
+         1798293209.098   428 10853 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1798293209.098   428 10853 D CCodecConfig: read media type: audio/vorbis
+         1798293209.099   762   762 V WallpaperService: Setting wallpaper dimming: 0
+         1798293209.099   482   517 D ColorDisplayService: Setting saturation level: 100
+         1798293209.099   482   517 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1798293209.099   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1798293209.099   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1798293209.099   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1798293209.100   482  2077 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.108   482  2077 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 9ms
+         1798293209.108   482  2077 D WallpaperManagerService: WPMS.saveSettingsLocked-0
+         1798293209.110   482  2077 V WallpaperManagerService: WPMS.saveSettingsLocked-0 took to complete: 1ms
+         1798293209.111   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1798293209.112   428 10853 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1798293209.112   428 10853 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1798293209.112   428 10853 D CCodecConfig: c2 config diff is Dict {
+         1798293209.112   428 10853 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1798293209.112   428 10853 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1798293209.112   428 10853 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1798293209.112   428 10853 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1798293209.112   428 10853 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1798293209.112   428 10853 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1798293209.112   428 10853 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1798293209.112   428 10853 D CCodecConfig: }
+         1798293209.112   428 10853 D MediaCodec: flushMediametrics
+         1798293209.113   428 10853 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1798293209.113   428 10853 D CCodecConfig: no c2 equivalents for durationUs
+         1798293209.113   428 10853 D CCodecConfig: no c2 equivalents for csd-1
+         1798293209.113   428 10853 D CCodecConfig: no c2 equivalents for flags
+         1798293209.113   428 10853 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 86000
+         1798293209.113   428 10853 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+         1798293209.113   428 10853 W Codec2Client: query -- param skipped: index = 1107298332.
+         1798293209.114   762   762 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1798293209.114   762   762 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+         1798293209.114   762   762 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+         1798293209.114   762   762 D Tonal   : Gradients: 
+         1798293209.114   762   762 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+         1798293209.114   762   762 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+         1798293209.114   762   762 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+         1798293209.113   428 10853 D CCodec  : encoding statistics level = 0
+         1798293209.115   428 10853 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1798293209.115   428 10853 D CCodec  :   int32_t bitrate = 86000
+         1798293209.115   428 10853 D CCodec  :   int32_t channel-count = 1
+         1798293209.115   428 10853 D CCodec  :   int32_t max-input-size = 32768
+         1798293209.115   428 10853 D CCodec  :   string mime = "audio/vorbis"
+         1798293209.115   428 10853 D CCodec  :   int32_t sample-rate = 44100
+         1798293209.115   428 10853 D CCodec  : }
+         1798293209.115   428 10853 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1798293209.115   428 10853 D CCodec  :   int32_t channel-count = 1
+         1798293209.115   428 10853 D CCodec  :   string mime = "audio/raw"
+         1798293209.115   428 10853 D CCodec  :   int32_t sample-rate = 44100
+         1798293209.115   428 10853 D CCodec  :   int32_t channel-mask = 1
+         1798293209.115   428 10853 D CCodec  :   int32_t android._config-pcm-encoding = 2
+         1798293209.115   428 10853 D CCodec  : }
+         1798293209.115   428 10853 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1798293209.115   428 10853 I MediaCodec: MediaCodec will operate in async mode
+         1798293209.115   428 10852 D MediaCodec: keep callback message for reclaim
+         1798293209.120   428 10853 W Codec2Client: query -- param skipped: index = 1342179345.
+         1798293209.120   428 10853 W Codec2Client: query -- param skipped: index = 2415921170.
+         1798293209.120   435   456 D BufferPoolAccessor2.0: bufferpool2 0x73c3794a7348 : 0(0 size) total buffers - 0(0 size) used buffers - 2209/2213 (recycle/alloc) - 15/2200 (fetch/transfer)
+         1798293209.120   435   456 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x73c3794a7348 cached: 0/0M, 0/0% in use; allocs: 2213, 100% recycled; transfers: 2200, 99% unfetched
+         1798293209.120   428 10853 D CCodecBufferChannel: [c2.android.vorbis.decoder#743] Created input block pool with allocatorID 16 => poolID 29 - OK (0)
+         1798293209.121   428 10853 I CCodecBufferChannel: [c2.android.vorbis.decoder#743] Created output block pool with allocatorID 16 => poolID 38 - OK
+         1798293209.121   428 10853 D CCodecBufferChannel: [c2.android.vorbis.decoder#743] Configured output block pool ids 38 => OK
+         1798293209.121   428  7164 D BufferPoolAccessor2.0: bufferpool2 0x7e49d4ebbff8 : 0(0 size) total buffers - 0(0 size) used buffers - 2222/2231 (recycle/alloc) - 40/4430 (fetch/transfer)
+         1798293209.121   428  7164 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e49d4ebbff8 cached: 0/0M, 0/0% in use; allocs: 2231, 100% recycled; transfers: 4430, 99% unfetched
+         1798293209.121   435 10855 D SimpleC2Component: Using output block pool with poolID 38 => got 38 - 0
+         1798293209.124   358  9931 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1798293209.124   358  9931 D AudioFlinger: Client defaulted notificationFrames to 11155 for frameCount 22310
+         1798293209.125   358  9931 D AF::TrackHandle: OpPlayAudio: track:82 usage:4 not muted
+         1798293209.128   428 10851 D AudioTrack: getTimestamp_l(42): device stall time corrected using current time 891619506891
+         1798293209.130   762   762 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1798293209.216   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(34)
+         1798293209.257   482   482 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1798293209.258  1633  2051 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+         1798293209.259   482  2548 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10174
+         1798293209.262   482  2548 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (694745)
+         1798293209.262   482  2548 I PowerGroup: Waking up power group from Asleep (groupId=0, uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1798293209.263   482  2548 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1798293209.263   482   482 E ActivityManager: Cancel pending or running compactions as system is awake
+         1798293209.268   482   542 I DisplayPowerController[0]: Blocking screen on until initial contents have been drawn.
+         1798293209.273   762  8323 D KeyguardService: setOccluded(true)
+         1798293209.273   762  8323 D KeyguardViewMediator: setOccluded(true)
+         1798293209.449     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+         1798293209.277   482   542 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1798293209.277   482   542 D ActivityTaskManager: awakeFromSleeping: previously pausing activity didn't pause
+         1798293209.277   762   762 D KeyguardViewMediator: handleSetOccluded(true)
+         1798293209.279   482   542 V DisplayPowerController[0]: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1798293209.279   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.39763778, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false
+         1798293209.279   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.39763778, initBrt=0.39763778, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false
+         1798293209.281   361   361 D SurfaceFlinger: Setting power mode 2 on display 4619827259835644672
+         1798293209.281   482   517 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", ON
+         1798293209.281   361   361 D SurfaceFlinger: Finished setting power mode 2 on display 4619827259835644672
+         1798293209.281   482   517 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+         1798293209.282   482   518 I DisplayDevice: [0] Layerstack set to 0 for local:4619827259835644672
+         1798293209.283   482   597 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Device reconfigured: id=4, name='virtio_input_multi_touch_1', size 1080x2400, orientation 0, mode 1, display id 0
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.283   482   597 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1798293209.284   482   517 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", ON
+         1798293209.291  6412  6412 I NearbyDiscovery: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=265 ]
+         1798293209.292  6412  6412 I NearbyDirect: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=49 ]
+         1798293209.292  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293209.292  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293209.292  6412  6595 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1798293209.292  6412  6595 D BluetoothAdapter: isLeEnabled(): ON
+         1798293209.293   958   972 D BtGatt.GattService: stopScan() - queue size =1
+         1798293209.293  6412  6633 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON_FROM_DISPLAY_OBSERVER, intReq=false, scanning=false, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1798293209.293  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293209.293  6412  6633 I NearbyDiscovery: FastPairScanner: Start scanning internally in LOW_LATENCY_SCANNING [CONTEXT service_id=265 ]
+         1798293209.293   958  1264 D BtGatt.ScanManager: handleScreenOn()
+         1798293209.293  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293209.306  6412  6449 I NearbySharing: Screen is already locked, skipping invalidate [CONTEXT service_id=194 ]
+         1798293209.309  6412  6449 I NearbySharing: Screen is already locked, skipping invalidate [CONTEXT service_id=194 ]
+         1798293209.319   958   972 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293209.319   958   972 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293209.320   434   434 W libgoldfish-rild: Multi-element reporting criteria are not supported with HIDL HAL
+         1798293209.320   958   972 D BtGatt.GattService: registerScanner() - UUID=1b265be9-e864-4271-b249-43c48d35509f
+         1798293209.323   762   819 D EGL_emulation: app_time_stats: avg=93861.93ms min=93861.93ms max=93861.93ms count=1
+         1798293209.324   762   819 D EGL_emulation: app_time_stats: avg=93851.17ms min=93851.17ms max=93851.17ms count=1
+         1798293209.324   762   762 D SbStateController: setState: requested state SHADE!= upcomingState: KEYGUARD. This usually means the status bar state transition was interrupted before the upcoming state could be applied.
+         1798293209.325   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293209.332   762   762 D CentralSurfaces: Received new disable state: enaihbcRso.qingr (unchanged)
+         1798293209.332   958  1264 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10120]]
+         1798293209.332   958  1264 D BtGatt.ScanManager: stop gattClientScanNative
+         1798293209.332   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293209.332   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293209.333  6904  6904 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+         1798293209.333  6904  6904 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+         1798293209.333   958   972 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+         1798293209.340   958  1237 D BtGatt.GattService: onScannerRegistered() - UUID=1b265be9-e864-4271-b249-43c48d35509f, scannerId=1, status=0
+         1798293209.340  6412  6427 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+         1798293209.344   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293209.345   958   972 D BtGatt.GattService: unregisterScanner() - scannerId=2
+         1798293209.345   482   482 D FastPairService: onReceive: ACTION_SCREEN_ON or boot complete.
+         1798293209.345   958   972 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:2
+         1798293209.345  6412  6595 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
+         1798293209.345  6412  6595 D BluetoothAdapter: isLeEnabled(): ON
+         1798293209.346   482   482 V FastPairService: invalidateScan: scan is disabled
+         1798293209.347   482   482 E NearbyManager: Cannot stop scan with this callback because it is never registered.
+         1798293209.351   958   972 D BtGatt.GattService: registerScanner() - UUID=ee940960-8673-494e-8ee4-c9425c354dbd
+         1798293209.351   958   972 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+         1798293209.351   958  1237 D BtGatt.GattService: onScannerRegistered() - UUID=ee940960-8673-494e-8ee4-c9425c354dbd, scannerId=2, status=0
+         1798293209.351  6412  7185 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+         1798293209.352  1477  7999 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():122 onReceive() : Action = android.intent.action.SCREEN_ON
+         1798293209.352  1477  7999 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():138 updateCountryInfo(), notifyAnyway = false
+         1798293209.353   482  2425 D WifiNl80211Manager: Scan result ready event
+         1798293209.353   482  2425 D WifiNative: Scan result ready event
+         1798293209.356  1633  1633 I AmbientMusicServiceMana: Disabling ambient music service unexpectedly. Permission revoked?
+         1798293209.356  1633  1633 I ModelReloader: Cancelled all jobs.
+         1798293209.356  1633  1633 I AmbientMusicServiceMana: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+         1798293209.356  1633  1633 I SoundTriggerManagerComp: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+         1798293209.356   482  2424 I SoundTriggerService: deleteSoundModel(): id = 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+         1798293209.356   482  2424 W SoundTriggerService: error onStop(): Model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15 has no stats available
+         1798293209.366   958   972 D BtGatt.GattService: start scan with filters
+         1798293209.367   958   972 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fff6-0000-1000-8000-00805f9b34fb, mServiceData=[0], mServiceDataMask=[0], mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb, mServiceData=[0], mServiceDataMask=[0], mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+         1798293209.367   958   972 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+         1798293209.367   958   972 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293209.368  6904  7373 W Parcel  : Expecting binder but got null!
+         1798293209.370   482  2077 D CoreBackPreview: Window{3d3e801 u0 io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1f8d8e7, mPriority=0}
+         1798293209.376   958   972 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293209.377  6904  6904 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+         1798293209.385  2930  3350 I CarrierServices: [56] fne.handleMessage: RcsEngineImpl[DUAL_REG]:[8b384be7-efdf]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
+         1798293209.385  2930  3367 I CarrierServices: [57] etr.c: Connected state: [1], networkType: [WIFI]
+         1798293209.440  2930  3350 I CarrierServices: [56] fjp.f: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+         1798293209.448   762   762 D CentralSurfaces: Received new disable state: Old: enaihbcRso.qingr | New: enaihbcrso.qingr (changed: r.)
+         1798293209.455   762   762 D CentralSurfaces: mShouldDelayWakeUpAnimation CLEARED
+         1798293209.455   762   762 W OnBackInvokedCallback: OnBackInvokedCallback is not enabled for the application.
+         1798293209.455   762   762 W OnBackInvokedCallback: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+         1798293209.457   958  1264 D BtGatt.ScanManager: handling starting scan
+         1798293209.457   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(238)] ScanFilterEnable in shim layer
+         1798293209.458   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293209.461   958  1237 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=1, status=0, action=1
+         1798293209.461   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293209.461   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.461   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=1, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.461   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293209.461   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.461   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.461   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293209.461   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293209.461   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.461   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=1, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.461   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293209.461   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.461   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.461   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293209.461   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293209.461   958  1264 D BtGatt.ScanManager: start gattClientScanNative from startRegularScan()
+         1798293209.461   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer started
+         1798293209.461   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293209.461   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:172 register_client: Scheduled address rotation for first client registered
+         1798293209.461   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Client registered
+         1798293209.461   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+         1798293209.462   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293209.462   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+         1798293209.462   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+         1798293209.462   958  1264 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode -1 new scanMode 2 ( in MS: 100 / 100, in scan unit: 160 / 160 ) [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+         1798293209.462   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(250)] SetScanParameters in shim layer
+         1798293209.462   958  1237 D BtGatt.GattService: onScanParamSetupCompleted : 0
+         1798293209.462   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer started
+         1798293209.462   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293209.462   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:172 register_client: Scheduled address rotation for first client registered
+         1798293209.462   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Client registered
+         1798293209.462   958  1264 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 1
+         1798293209.462   958   972 D BtGatt.GattService: start scan with filters
+         1798293209.463   958   972 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+         1798293209.464   958   972 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+         1798293209.464   958   972 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293209.464   958   972 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293209.464   958  1264 D BtGatt.ScanManager: handling starting scan
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(238)] ScanFilterEnable in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=2, status=0, action=1
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=2, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=2, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=2, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=2, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.464   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293209.464   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.464   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293209.465   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=2, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293209.465   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.465   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293209.465   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293209.465   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293209.465   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293209.465   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=2
+         1798293209.465   958  1264 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 2
+         1798293209.490  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.491  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.491  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.491  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.493   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.495   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.546  6412  6437 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+         1798293209.546  6412  6437 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+         1798293209.547   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(8)
+         1798293209.551  6412  6633 I NearbyDiscovery: FastPairScanner: Starting LOW_LATENCY_SCANNING scan for 6 seconds [CONTEXT service_id=265 ]
+         1798293209.559  6412  6449 I NearbySharing: Screen is already locked, skipping invalidate [CONTEXT service_id=194 ]
+         1798293209.565  1633  2051 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+         1798293209.574   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.576   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(11)
+         1798293209.583  6412  6633 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_ON [CONTEXT service_id=265 ]
+         1798293209.583  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293209.583  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293209.584  6412  6633 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1798293209.657   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.659   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.662   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.663   762   819 D EGL_emulation: app_time_stats: avg=60451.88ms min=60451.88ms max=60451.88ms count=1
+         1798293209.663   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293209.664   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(52)
+         1798293209.664   762   819 D EGL_emulation: app_time_stats: avg=15088.89ms min=3.27ms max=60195.81ms count=4
+         1798293209.896     0     0 I logd    : logdr: UID=0 GID=0 PID=10862 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1798293209.734   762   762 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+         1798293209.735   762   762 I ActivityLaunchAnimator: Aborting the animation as no window is opening
+         1798293209.735   762   762 D KeyguardViewMediator: Occlude launch animation cancelled. Occluded state is now: true
+         1798293209.736   762   762 D CentralSurfaces: updateQsExpansionEnabled - QS Expand enabled: true
+         1798293209.746   762  8323 D KeyguardViewMediator: OccludeAnimator#onAnimationStart. Set occluded = true.
+         1798293209.746   762  8323 D KeyguardViewMediator: setOccluded(true)
+         1798293209.746  1633  1982 I AiAiEcho: Predicting[0]: 
+         1798293209.749  1633  1982 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+         1798293209.750  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+         1798293209.751  1633  1982 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+         1798293209.755   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(22)
+         1798293209.965     0     0 I logd    : logdr: UID=0 GID=0 PID=10865 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1798293210.040   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(11)
+         1798293210.042   762   803 W Looper  : Slow delivery took 75ms wmshell.main h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda6@c64b4a6 m=0
+         1798293210.157   762   803 W Looper  : Drained
+         1798293210.171   482   542 I DisplayPowerController[0]: Unblocked screen on after 903 ms
+         1798293210.176   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(22)
+         1798293210.177   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.39763778, initBrt=0.39763778, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false
+         1798293210.177   482   542 I DisplayPowerController[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, brt=0.39763778, initBrt=0.39763778, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, powerFactor=1.0, thrmMax=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false
+         1798293210.178   482   542 I LatencyTracker: ACTION_TURN_ON_SCREEN latency=915
+         1798293210.178   482   542 W PowerManagerService: Screen on took 916 ms
+         1798293210.178   482   747 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1798293210.179   482   747 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1798293210.185  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.emptinessok.smena fieldId=-1 fieldName=null extras=null}, false)
+         1798293210.185  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+         1798293210.188  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = false
+         1798293210.197   361   378 W TransactionTracing: Could not find layer handle 0x700cdacb2cd0
+         1798293210.242   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(34)
+         1798293210.271  6904  6912 I ptinessok.smena: Background young concurrent copying GC freed 10641(452KB) AllocSpace objects, 18(936KB) LOS objects, 46% free, 5793KB/10MB, paused 23us,13us total 113.017ms
+         1798293210.273   762   762 D KeyguardViewMediator: handleSetOccluded(true)
+         1798293210.324   361   378 W TransactionTracing: Could not find layer handle 0x700cdacae7d0
+         1798293210.374   361   378 W TransactionTracing: Could not find layer handle 0x700cdacae7d0
+         1798293210.377   762   828 D ControlsListingControllerImpl: Unsubscribing callback
+         1798293210.385   762   828 D ControlsListingControllerImpl: Unsubscribing callback
+         1798293210.385   762   828 D ControlsListingControllerImpl: Unsubscribing callback
+         1798293210.388   762   828 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1798293210.396   762   828 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1798293210.628   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(139)
+         1798293210.659   762   828 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1798293210.668   762   828 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1798293210.689   762   819 D EGL_emulation: app_time_stats: avg=256.55ms min=30.65ms max=750.97ms count=4
+         1798293210.727   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(18)
+         1798293210.779   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(22)
+         1798293211.033  6904  7373 D EGL_emulation: app_time_stats: avg=72.03ms min=29.85ms max=195.02ms count=16
+         1798293211.038   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(55)
+         1798293211.189  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 1, unlocked = false
+         1798293211.270   361   378 W TransactionTracing: Could not find layer id -1
+         1798293211.301   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(6)
+         1798293211.495   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(32)
+         1798293211.555   361   378 W TransactionTracing: Could not find layer id -1
+         1798293211.555   361   378 W TransactionTracing: Could not find layer id -1
+         1798293211.596   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(32)
+         1798293211.669   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(36)
+         1798293211.881   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(13)
+         1798293212.073  6904  7373 D EGL_emulation: app_time_stats: avg=42.82ms min=27.80ms max=64.83ms count=21
+         1798293212.122   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(57)
+         1798293212.130   482   517 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1798293212.130   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1798293212.130   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1798293212.130   482   517 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1798293212.146   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(10)
+         1798293212.220  1477  1477 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = false
+         1798293212.503   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(3)
+         1798293212.719   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(20)
+         1798293212.861   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(11)
+         1798293212.910   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293212.958   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(5)
+         1798293212.986   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(4)
+         1798293213.048   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(3)
+         1798293213.099  6904  7373 D EGL_emulation: app_time_stats: avg=43.28ms min=32.64ms max=64.69ms count=21
+         1798293213.399   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(23)
+         1798293213.555   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293213.663   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(20)
+         1798293213.961   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(43)
+         1798293213.998   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293214.124  6904  7373 D EGL_emulation: app_time_stats: avg=41.41ms min=26.02ms max=68.97ms count=22
+         1798293214.134   428  7160 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1798293214.190   435   800 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1798293214.296   428 10853 D BufferPoolAccessor2.0: bufferpool2 0x7e49d4eb6a68 : 8(262144 size) total buffers - 5(163840 size) used buffers - 232/240 (recycle/alloc) - 8/476 (fetch/transfer)
+         1798293214.296   435 10855 D BufferPoolAccessor2.0: bufferpool2 0x73c3794a7348 : 4(65536 size) total buffers - 1(16384 size) used buffers - 233/237 (recycle/alloc) - 4/235 (fetch/transfer)
+         1798293214.301   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293214.456   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293214.677   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(67)
+         1798293215.000   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(11)
+         1798293215.052   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(32)
+         1798293215.134  6904  7373 D EGL_emulation: app_time_stats: avg=42.27ms min=31.04ms max=61.66ms count=21
+         1798293215.298  6412  6595 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1798293215.298  6412  6595 D BluetoothAdapter: isLeEnabled(): ON
+         1798293215.299   958   972 D BtGatt.GattService: stopScan() - queue size =2
+         1798293215.299   958   972 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293215.299   958   972 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293215.300   958  1264 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+         1798293215.300   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.300   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293215.300   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293215.300   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.300   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293215.300   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293215.300   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.300   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293215.300   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293215.300   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.300   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293215.300   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293215.300   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.300   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+         1798293215.300   958  1237 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+         1798293215.300   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+         1798293215.304   958   972 D BtGatt.GattService: unregisterScanner() - scannerId=2
+         1798293215.304   958   972 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:2
+         1798293215.306  6412  6595 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+         1798293215.306  6412  6595 D BluetoothAdapter: isLeEnabled(): ON
+         1798293215.306   958   972 D BtGatt.GattService: registerScanner() - UUID=be8c708b-0168-4830-abec-2b57f89cc093
+         1798293215.306   958   972 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+         1798293215.309   958  1237 D BtGatt.GattService: onScannerRegistered() - UUID=be8c708b-0168-4830-abec-2b57f89cc093, scannerId=2, status=0
+         1798293215.309  6412  7185 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+         1798293215.309   958   972 D BtGatt.GattService: start scan with filters
+         1798293215.310   958   972 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+         1798293215.310   958   972 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10120]]
+         1798293215.311   958   972 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293215.311   958   972 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293215.311   958  1264 D BtGatt.ScanManager: handling starting scan
+         1798293215.311   482  2077 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+         1798293215.373   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(36)
+         1798293215.401   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(5)
+         1798293215.481   361   378 W TransactionTracing: Could not find layer id -1
+         1798293215.481   361   378 W TransactionTracing: Could not find layer id -1
+         1798293215.581  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293215.581  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293215.590   762   819 D EGL_emulation: app_time_stats: avg=969.60ms min=1.69ms max=4768.70ms count=5
+         1798293215.613  6412  6633 I NearbyDiscovery: FastPairScanner: eventType=INTERNAL_DOWNGRADE_SCAN, intReq=true, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1798293215.613  6412  6633 I NearbyDiscovery: FastPairScanner: Stopping scan [CONTEXT service_id=265 ]
+         1798293215.613  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293215.614   958  1631 D BtGatt.GattService: stopScan() - queue size =2
+         1798293215.616   958  1631 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293215.616   958  1631 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293215.616   958  1264 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+         1798293215.616   958  1264 D BtGatt.ScanManager: stop gattClientScanNative
+         1798293215.616   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293215.616   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+         1798293215.617   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+         1798293215.617   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.617   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293215.617   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.617   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.617   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293215.617   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.617   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+         1798293215.617   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+         1798293215.618   958  1631 D BtGatt.GattService: unregisterScanner() - scannerId=1
+         1798293215.618   958  1631 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:1
+         1798293215.618  6412  6633 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1798293215.618  6412  6633 I NearbyDiscovery: FastPairScanner: Start scanning internally in LOW_POWER_SCANNING [CONTEXT service_id=265 ]
+         1798293215.618  6412  6633 D BluetoothAdapter: isLeEnabled(): ON
+         1798293215.619   958  1631 D BtGatt.GattService: registerScanner() - UUID=6ab37457-9917-411d-bc6e-9b830a09c5ee
+         1798293215.620   958  1631 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+         1798293215.620   958  1237 D BtGatt.GattService: onScannerRegistered() - UUID=6ab37457-9917-411d-bc6e-9b830a09c5ee, scannerId=1, status=0
+         1798293215.620  6412  6427 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+         1798293215.621   958  1631 D BtGatt.GattService: start scan with filters
+         1798293215.621   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293215.622   958  1631 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fff6-0000-1000-8000-00805f9b34fb, mServiceData=[0], mServiceDataMask=[0], mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb, mServiceData=[0], mServiceDataMask=[0], mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+         1798293215.623   958  1631 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp 1 scanModeUsed 1 [appScanStats com.google.uid.shared:10120]]
+         1798293215.623   958  1631 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+         1798293215.623   958  1631 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+         1798293215.623   958  1264 D BtGatt.ScanManager: handling starting scan
+         1798293215.623   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(238)] ScanFilterEnable in shim layer
+         1798293215.623   958  1237 D BtGatt.GattService: onScanFilterEnableDisabled() - clientIf=1, status=0, action=1
+         1798293215.623   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.623   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293215.623   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=1, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293215.623   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.623   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293215.623   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.623   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293215.623   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.623   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(213)] ScanFilterAdd in shim layer
+         1798293215.623   958  1237 D BtGatt.GattService: onScanFilterConfig() - clientIf=1, action = 0 status = 0, filterType=0, availableSpace=0
+         1798293215.623   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.623   958  1264 D BtGatt.ScanManager: configureFilterParamter 500 10000 1 0
+         1798293215.623   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+         1798293215.624   958  1237 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=1, status=0, action=0, availableSpace=0
+         1798293215.624   958  1237 D BtGatt.ScanManager: callback done for scannerId - 1 status - 0
+         1798293215.624   958  1264 D BtGatt.ScanManager: start gattClientScanNative from startRegularScan()
+         1798293215.624   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer started
+         1798293215.624   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293215.624   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:172 register_client: Scheduled address rotation for first client registered
+         1798293215.624   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Client registered
+         1798293215.624   958  1264 D BtGatt.ScanManager: configureRegularScanParams() - queue=2
+         1798293215.624   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+         1798293215.624   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+         1798293215.624   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+         1798293215.624   958  1264 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode -1 new scanMode 1 ( in MS: 730 / 183, in scan unit: 1168 / 292 ) [ScanClient scanModeApp 1 scanModeUsed 1 [appScanStats com.google.uid.shared:10120]]
+         1798293215.626   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(250)] SetScanParameters in shim layer
+         1798293215.626   958  1237 D BtGatt.GattService: onScanParamSetupCompleted : 0
+         1798293215.626   958  1264 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer started
+         1798293215.626   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:659 stop_scan: Scanning already stopped, return!
+         1798293215.626   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:172 register_client: Scheduled address rotation for first client registered
+         1798293215.626   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Client registered
+         1798293215.626   958  1264 D BtGatt.ScanManager: apply scan timeout (300000)to scannerId 1
+         1798293215.626  6412  6633 I NearbyDiscovery: FastPairScanner: Starting LOW_POWER_SCANNING scanning [CONTEXT service_id=265 ]
+         1798293215.646   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293215.654   958  1269 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1347 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+         1798293215.777   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(28)
+         1798293215.846   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(1)
+         1798293215.998   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(18)
+         1798293216.166  6904  7373 D EGL_emulation: app_time_stats: avg=41.79ms min=30.73ms max=57.57ms count=21
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.339   361   378 W TransactionTracing: Could not find layer id -1
+         1798293216.487 10878 10878 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+         1798293216.516   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(8)
+         1798293216.545   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(4)
+         1798293216.546   128   128 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+         1798293216.546 10878 10879 I Gralloc4: mapper 4.x is not supported
+         1798293216.668 10878 10879 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1798293217.020   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(14)
+         1798293217.053   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(2)
+         1798293217.225  6904  7373 D EGL_emulation: app_time_stats: avg=48.07ms min=27.83ms max=63.88ms count=20
+         1798293217.231   358   465 D AudioFlinger: mixer(0x747c91f5c9a0) throttle end: throttle time(42)
+         1798293217.421     0     0 I logd    : logdr: UID=0 GID=0 PID=10881 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
