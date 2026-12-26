@@ -11,9 +11,7 @@ import android.os.Build
 import android.util.Log
 import io.github.emptinessok.smena.alarm.Alarms
 import io.github.emptinessok.smena.alarm.ImportResult
-import io.github.emptinessok.smena.alarm.Notifications
 import io.github.emptinessok.smena.alarm.RingService
-import io.github.emptinessok.smena.alarm.Ringing
 import io.github.emptinessok.smena.alarm.SoundLibrary
 import io.github.emptinessok.smena.alarm.TAG
 import io.github.emptinessok.smena.core.Alarm
@@ -51,8 +49,6 @@ class DebugReceiver : BroadcastReceiver() {
                 Alarms.update(context) { AlarmState() }
             }
             "STOP" -> stop(context)
-            // Временно: запасное уведомление, как будто службу запустить не дали.
-            "FALLBACK" -> Notifications.showFallback(context, Ringing("Запасное", 0))
             "MELODY" -> intent.getStringExtra("uri")?.let { melody(context, it) }
             "OWN" -> own(context)
             "LOUD" -> loud(
