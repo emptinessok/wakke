@@ -50,8 +50,8 @@ wait_for() { # wait_for секунды команда...
   return 1
 }
 
-# Служба сигнала работает на переднем плане.
-ringing() { S dumpsys activity services "$PKG" | grep -q 'isForeground=true'; }
+# Служба сигнала работает на переднем плане. Где система ей этого не даёт, признак другой, см. часть 5а.
+ringing() { S dumpsys activity services "$PKG" | grep -q "${RING_SIGN:-isForeground=true}"; }
 silent_now() { ! ringing; }
 # Наш проигрыватель играет по «будильничному» каналу.
 playing() { S dumpsys audio | grep 'state:started' | grep 'USAGE_ALARM' | grep -q "u/pid:$APP_UID/"; }

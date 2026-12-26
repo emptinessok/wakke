@@ -259,12 +259,17 @@ say ""
 say "5а. Батарея в режиме «Ограничено»: работа в фоне запрещена"
 debug CLEAR; home
 S cmd appops set "$PKG" RUN_ANY_IN_BACKGROUND ignore
+# До Android 14 служба звонка в этом режиме остаётся в фоне, а своё уведомление приложение показывает и убирает само.
+((API >= 34)) || RING_SIGN='ServiceRecord{.*RingService'
 arm 30; lock
 if expect_alarm restricted 75; then
   expect_full_screen
   dismiss_by_sun
+  ring_note_gone() { (($(notified "Проверка") == 0)); }
+  expect "и уведомления о звонке больше нет" wait_for 10 ring_note_gone
 fi
 debug STOP; unlock
+RING_SIGN=
 # Предупреждение видно, только когда впереди есть звонок.
 arm 3000
 warned() { sees "Сигнал под угрозой. Исправить"; }
@@ -506,7 +511,7 @@ debug STOP; home
 say ""
 say "8д. Виджет на рабочем столе"
 # Весь виджет одна картинка, а слова с неё есть в описании.
-widget() { dump_ui; grep -oE 'content-desc="[^"]*(до звонка в [0-9]{2}:[0-9]{2}|Звонка не будет)"' "$OUT/ui.xml" | head -1 | cut -d'"' -f2; }
+widget() { wait_for 10 dump_ui; grep -oE 'content-desc="[^"]*(до звонка в [0-9]{2}:[0-9]{2}|Звонка не будет)"' "$OUT/ui.xml" | head -1 | cut -d'"' -f2; }
 widget_says() { [[ $(widget) == *"$1" ]]; }
 widget_changed() { local now; now=$(widget); [[ -n $now && $now != "$before" ]]; }
 find_widget() { # лаунчер мог поставить его не на первую страницу
@@ -534,10 +539,13 @@ if find_widget; then
   expect "время на нём меняется само" wait_for 130 widget_changed
   S dumpsys battery unplug
   expect "энергосбережение включено" wait_for 40 saver_on
+  # Энергосбережение меняет тему, и рабочий стол Android 17 от этого возвращается на первую страницу.
+  find_widget
   before=$(widget)
   expect "и в энергосбережении меняется каждую минуту" wait_for 75 widget_changed
   S cmd power set-mode 0 >/dev/null
   S dumpsys battery reset
+  find_widget
   S input tap $(find_ui "desc:$(widget)")
   expect "нажатие открывает приложение" wait_for 15 app_resumed
   # Пока экран погашен, виджет не обновляется. Его минута приходит вместе со звонком и не должна его задержать.

@@ -106,6 +106,11 @@ object Notifications {
         manager(context).notify(id(ringing), this.ringing(context, ringing, quiet))
     }
 
+    /** Уведомление звонка, показанное без службы (см. RingService.show), система вместе с ней не уберёт. */
+    fun cancelRinging(context: Context) = manager(context).activeNotifications
+        .filter { it.notification.channelId == CHANNEL_RING }
+        .forEach { manager(context).cancel(it.id) }
+
     private fun status(context: Context, title: String, text: String): Notification.Builder =
         Notification.Builder(context, CHANNEL_STATUS)
             .setSmallIcon(R.drawable.ic_stat_alarm)
