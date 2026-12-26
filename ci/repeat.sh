@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Временно, для одного прогона: почему на Android 16 и 17 не прошли проверки виджета.
+# Временно, для одного прогона: «Ограничено» до Android 14 и виджет в энергосбережении.
 # Сами сценарии берутся из emulator-check.sh как есть, здесь только подробности о каждом снимке экрана.
 set -u
 API=$1
@@ -40,7 +40,7 @@ S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1
 . <(grep -E '^(sliders_low|saver_on|app_resumed|volume_back)\(\)' ci/emulator-check.sh)
 . <(sed -n '/^find_system_sound() {/,/^}/p' ci/emulator-check.sh)
 read_size
-say "Эмулятор: Android API $API, экран ${W}x${H}, повтор проверок виджета"
+say "Эмулятор: Android API $API, экран ${W}x${H}, «Ограничено» и виджет"
 sleep 30
 ensure_unlocked || note "эмулятор не удалось разблокировать перед началом"
 system_sound=
@@ -52,16 +52,60 @@ open_app; home
 S locksettings set-pin "$PIN" >/dev/null; sleep 2
 
 say ""
+. <(part 5а)
+
+S cmd appops set "$PKG" RUN_ANY_IN_BACKGROUND ignore
+((API >= 34)) || RING_SIGN='ServiceRecord{.*RingService'
+say "5б. «Ограничено», телефон в руках: выключаем из уведомления"
+debug CLEAR; home; arm 30
+if expect_alarm restricted-awake 75; then
+  S cmd statusbar expand-notifications; sleep 2
+  shot restricted-shade
+  expect "в шторке есть «Выключить»" tap_text "Выключить"
+  expect "и она работает" wait_for 15 silent_now
+  expect "уведомления о звонке больше нет" wait_for 10 ring_note_gone
+  S cmd statusbar collapse
+fi
+debug STOP
+say ""
+say "5в. «Ограничено», экран сигнала открыт две минуты"
+debug CLEAR; home; arm 30; lock
+if expect_alarm restricted-long 75; then
+  expect_full_screen
+  sleep 110
+  expect "звук всё ещё идёт" playing
+  expect "и экран сигнала на месте" ring_screen
+  note "звонков за это время: $(A logcat -d -s Smena | grep -c ' fired ')"
+  dismiss_by_sun
+fi
+save_log restricted-long-after
+debug STOP; unlock
+say ""
+say "5г. «Ограничено», телефон разблокирован, и звонок три минуты никто не трогает"
+debug CLEAR; home; arm 30
+if expect_alarm restricted-idle 75; then
+  for i in $(seq 12); do
+    sleep 15
+    note "$((i * 15)) с: звук $(playing && echo есть || echo нет), уведомление $(ring_note_gone && echo нет || echo есть), звонков $(A logcat -d -s Smena | grep -c ' fired ')"
+  done
+fi
+save_log restricted-idle-after
+shot restricted-idle-after
+debug STOP
+S cmd appops set "$PKG" RUN_ANY_IN_BACKGROUND allow
+RING_SIGN=
+debug CLEAR
+
+say ""
 . <(part 8д)
-for i in 1 2 3 4; do
+for i in 1 2 3; do
   say "8е. Энергосбережение и нажатие, повтор $i"
-  debug CLEAR; arm 3000; find_widget
+  # Секунды у звонка почти в конце минуты: тогда число на виджете меняется уже в первую ровную минуту.
+  debug CLEAR; arm $((3058 - $(S date +%s) % 60)); find_widget
   expect "на виджете новый звонок" wait_for 20 widget_says "до звонка в $(due_time)"
   . <(part 8д | sed -n '/battery unplug/,/нажатие открывает/p')
   say ""
 done
-. <(part 9)
-for i in 1 2 3; do . <(part 9а); done
 
 A logcat -d -b crash >> "$OUT/logs/crashes.txt" 2>/dev/null
 save_log final
