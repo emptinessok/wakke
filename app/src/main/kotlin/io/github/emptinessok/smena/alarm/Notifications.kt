@@ -33,10 +33,17 @@ object Notifications {
     private const val FALLBACK_ID = 4
     private const val NOT_RUNG_ID = 5
     private const val MUSIC_ID = 6
-    private const val QUIET_GROUP = "ring_on_screen"
+    private const val RING_GROUP_ID = 7
+    private const val RING_GROUP = "ring"
     const val CHANNEL_RING = "ring"
     private const val CHANNEL_STATUS = "status"
     private const val CHANNEL_FALLBACK = "fallback"
+
+    /**
+     * Android 16 складывает наши уведомления без группы вместе и новое при этом глушит: висело «Отложен до…»,
+     * и второй будильник звонил при погасшем экране. Группу со сводкой он не трогает. В Android 17 исправлено.
+     */
+    private val needsGroup = Build.VERSION.SDK_INT == Build.VERSION_CODES.BAKLAVA
 
     private fun manager(context: Context) = context.getSystemService(NotificationManager::class.java)
 
@@ -90,9 +97,9 @@ object Notifications {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                     setForegroundServiceBehavior(Notification.FOREGROUND_SERVICE_IMMEDIATE)
                 }
+                if (quiet || needsGroup) setGroup(RING_GROUP)
                 if (quiet) {
-                    // Участника группы без сводки Android не показывает всплывающим и убирает, если уже показал.
-                    setGroup(QUIET_GROUP)
+                    // Такого участника группы Android не показывает всплывающим и убирает, если уже показал.
                     setGroupAlertBehavior(Notification.GROUP_ALERT_SUMMARY)
                 } else {
                     setFullScreenIntent(screen, true)
@@ -101,12 +108,24 @@ object Notifications {
             .build()
     }
 
+    /** Сводка к уведомлению звонка: без неё Android 16 заглушил бы его через три секунды. Убирает её [cancelRinging]. */
+    fun showRingGroup(context: Context) {
+        if (!needsGroup) return
+        val summary = Notification.Builder(context, CHANNEL_RING)
+            .setSmallIcon(R.drawable.ic_stat_alarm)
+            .setOngoing(true)
+            .setGroup(RING_GROUP)
+            .setGroupSummary(true)
+            .setGroupAlertBehavior(Notification.GROUP_ALERT_CHILDREN)
+        manager(context).notify(RING_GROUP_ID, summary.build())
+    }
+
     /** Меняет уведомление идущего сигнала, не трогая звук. */
     fun updateRinging(context: Context, ringing: Ringing, quiet: Boolean) {
         manager(context).notify(id(ringing), this.ringing(context, ringing, quiet))
     }
 
-    /** Уведомление звонка, показанное без службы (см. RingService.show), система вместе с ней не уберёт. */
+    /** Уведомление звонка, показанное без службы (см. RingService.show), и его сводку система вместе с ней не уберёт. */
     fun cancelRinging(context: Context) = manager(context).activeNotifications
         .filter { it.notification.channelId == CHANNEL_RING }
         .forEach { manager(context).cancel(it.id) }
@@ -199,6 +218,7 @@ object Notifications {
             .setAutoCancel(true)
             .addAction(action("Выключить", off))
             .setDeleteIntent(off)
+            .apply { if (needsGroup) setGroup(CHANNEL_FALLBACK) }
             .build()
         // Повторять звук по кругу, а не один раз.
         notification.flags = notification.flags or Notification.FLAG_INSISTENT

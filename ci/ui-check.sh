@@ -358,13 +358,17 @@ snooze_next() {
   arm 15 2; lock
   wait_for 45 ringing && snooze_on_screen
 }
+banner_stays() { wait_for 30 banner_seen && sleep 5 && banner_seen; }
 if snooze_next && snooze_next; then
   waiting=$(notified "Отложен до")
   if ((waiting == 2)); then pass "отложены два сигнала: уведомление у каждого своё"; else
     fail "отложены два сигнала: уведомление у каждого своё (их $waiting)"; fi
   S cmd statusbar expand-notifications; sleep 2; shot ui-two-snoozed; S cmd statusbar collapse
+  unlock; home
   for which in первый второй; do
     expect "$which отложенный прозвенел" wait_for 150 ringing
+    # Уведомление второго ещё висит, и рядом с ним Android 16 новое глушит: сразу или через три секунды.
+    [[ $which == второй ]] || expect "его уведомление всплыло и не пропадает" banner_stays
     debug STOP; wait_for 10 silent_now
   done
   check_no_state "больше ничего не отложено" '^snooze '

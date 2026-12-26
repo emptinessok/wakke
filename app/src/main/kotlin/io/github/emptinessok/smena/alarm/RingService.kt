@@ -114,6 +114,7 @@ class RingService : Service() {
             0
         }
         ServiceCompat.startForeground(this, Notifications.id(ringing), Notifications.ringing(this, ringing, quiet), type)
+        Notifications.showRingGroup(this)
         // До Android 14 в режиме «Ограничено» система молча не показывает уведомление службы, а экран сигнала открывает оно.
         if (Build.VERSION.SDK_INT in Build.VERSION_CODES.P..Build.VERSION_CODES.TIRAMISU &&
             getSystemService(ActivityManager::class.java).isBackgroundRestricted
