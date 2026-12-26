@@ -5,8 +5,6 @@ set -u
 API=${1:-34}
 REPORT_NAME=ui.txt
 . "$(dirname "$0")/lib.sh"
-# До Android 13 разрешения на уведомления не было, а в Android 10 нет и команды для полной тишины.
-((API >= 33)) || { say "Проверка интерфейса рассчитана на Android 13 и новее"; exit 1; }
 
 MISSED=0
 SHOTS=0
@@ -223,7 +221,9 @@ tap "Готово"
 check_sees "в редакторе видно выбранный срок" "за 10 минут"
 shot ui-editor-filled
 tap "Сохранить"
-if wait_for 10 sees "id:permission_allow_button"; then
+if ((API < 33)); then
+  note "до Android 13 разрешения на уведомления нет, спрашивать нечего"
+elif wait_for 10 sees "id:permission_allow_button"; then
   pass "после первого будильника спрошено разрешение на уведомления"
   shot ui-permission
   tap "id:permission_deny_button"
@@ -251,6 +251,13 @@ to home
 
 say ""
 say "2. Уведомления запрещены"
+# До Android 13 их запрещает первый переключатель на экране уведомлений приложения.
+flip_switch() { sleep 3; dump_ui; shot "ui-notifications-$1"; S input tap $(find_ui "class:Switch:0"); sleep 2; }
+if ((API < 33)); then
+  S am start -a android.settings.APP_NOTIFICATION_SETTINGS --es android.provider.extra.APP_PACKAGE "$PKG" >/dev/null
+  flip_switch off
+  to home
+fi
 check_sees "главный предупреждает об этом" "Уведомления выключены. Исправить"
 arm 20
 lock
@@ -267,18 +274,28 @@ to home
 tap "Уведомления выключены. Исправить"
 check_sees "ссылка ведёт в настройки приложения" "Позвонить через минуту"
 buttons=$(count_ui "Включить")
-S pm grant "$PKG" android.permission.POST_NOTIFICATIONS
+if ((API < 33)); then
+  tap "Включить" # эта строка в настройках первая, кнопка открывает тот же экран телефона
+  flip_switch on
+  back
+else
+  S pm grant "$PKG" android.permission.POST_NOTIFICATIONS
+fi
 sleep 4
 left=$(count_ui "Включить")
 if ((left == buttons - 1)); then pass "настройки сразу видят выданное разрешение"; else
   fail "настройки сразу видят выданное разрешение (кнопок «Включить» было $buttons, стало $left)"; failed_shot; fi
 to home
 check_gone "после разрешения предупреждение пропало" "Уведомления выключены. Исправить"
-S cmd notification set_dnd none >/dev/null 2>&1; sleep 3
-check_sees "полная тишина «Не беспокоить»: главный предупреждает, что будильник не прозвучит" "Будильник заглушён. Исправить"
-shot ui-silenced
-S cmd notification set_dnd off >/dev/null 2>&1; sleep 3
-check_gone "режим выключили: предупреждение пропало" "Будильник заглушён. Исправить"
+if ((API >= 30)); then
+  S cmd notification set_dnd none >/dev/null 2>&1; sleep 3
+  check_sees "полная тишина «Не беспокоить»: главный предупреждает, что будильник не прозвучит" "Будильник заглушён. Исправить"
+  shot ui-silenced
+  S cmd notification set_dnd off >/dev/null 2>&1; sleep 3
+  check_gone "режим выключили: предупреждение пропало" "Будильник заглушён. Исправить"
+else
+  note "НЕ ПРОВЕРЕНО: команды для полной тишины в Android 10 нет"
+fi
 
 say ""
 say "3. Переключатель, сигнал при открытом приложении, отложенный"

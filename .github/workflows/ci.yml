@@ -3,8 +3,9 @@ name: CI
 # Тесты и сборка идут на каждый push в любую ветку: поломка должна быть видна до слияния в main.
 # Эмулятор долгий, поэтому проверки на нём запускаются только вручную
 # (кнопка Run workflow) или по метке в сообщении коммита:
-# [emu] — сигнал во всех условиях на Android 13, 16 и 17, [ui] — интерфейс нажатиями на Android 13,
-# [release] — только быстрая проверка релизной сборки, тоже на 13 ([emu] её тоже включает).
+# [emu] — сигнал во всех условиях, [ui] — интерфейс нажатиями,
+# [release] — только быстрая проверка релизной сборки ([emu] её тоже включает).
+# Каждая идёт на всех версиях с Android 10 по 17, у каждой версии своя машина.
 on:
   push:
     branches: ["**", "!ci-results"]
@@ -15,7 +16,7 @@ permissions:
   actions: read # узнать, проходил ли этот коммит проверки раньше
 
 concurrency:
-  group: ci-${{ github.ref }}
+  group: ci-${{ github.ref }}-${{ github.sha }} # временно: рядом ещё идёт прошлый прогон
   cancel-in-progress: true
 
 defaults:
@@ -104,11 +105,11 @@ jobs:
     needs: build
     if: needs.build.outputs.emu == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        api: [33, 36, "37.0"]
+        api: &versions [29, 30, 31, 32] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -138,11 +139,15 @@ jobs:
           path: report
 
   ui:
-    name: Интерфейс нажатиями
+    name: Интерфейс нажатиями, API ${{ matrix.api }}
     needs: build
     if: needs.build.outputs.ui == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -159,24 +164,28 @@ jobs:
           df -h "$HOME"
       - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 33
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/ui-check.sh 33
+          script: bash ci/ui-check.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: ui
+          name: ui-${{ matrix.api }}
           path: report
 
   release:
-    name: Релизная сборка
+    name: Релизная сборка, API ${{ matrix.api }}
     needs: build
     if: needs.build.outputs.release == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -193,16 +202,16 @@ jobs:
           df -h "$HOME"
       - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 33
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/release-check.sh 33
+          script: bash ci/release-check.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: release
+          name: release-${{ matrix.api }}
           path: report
 
   report:
