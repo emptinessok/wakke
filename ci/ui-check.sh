@@ -314,12 +314,12 @@ else
 fi
 debug STOP
 to home
+# Занятый эмулятор показывает экран сигнала не сразу, и раннее нажатие доходит до него с опозданием.
+snooze_on_screen() { wait_for 10 ring_screen; wait_for 20 app_focused; sleep 2; tap_snooze; wait_for 20 silent_now; }
 arm 15
 lock
 if wait_for 45 ringing; then
-  wait_for 10 ring_screen; sleep 2
-  tap_snooze
-  expect "«Отложить» на экране сигнала замолкает" wait_for 10 silent_now
+  expect "«Отложить» на экране сигнала замолкает" snooze_on_screen
   unlock
   to home
   check_sees "главный показывает, какой сигнал отложен" "Отложен: Проверка"
@@ -336,8 +336,7 @@ to home
 arm 15 10 --ez weekly true
 lock
 if wait_for 45 ringing; then
-  wait_for 10 ring_screen; sleep 2
-  tap_snooze; wait_for 10 silent_now
+  snooze_on_screen
   unlock
   to home
   check_state "будильник отложен" '^snooze [0-9]+ 1 [0-9]+ '
@@ -357,7 +356,7 @@ home
 # Отложили один, следом зазвонил и тоже отложен второй: прозвенеть потом должны оба.
 snooze_next() {
   arm 15 2; lock
-  wait_for 45 ringing && wait_for 10 ring_screen && sleep 2 && tap_snooze && wait_for 10 silent_now
+  wait_for 45 ringing && snooze_on_screen
 }
 if snooze_next && snooze_next; then
   waiting=$(notified "Отложен до")
@@ -373,7 +372,7 @@ if snooze_next && snooze_next; then
   if ((waiting == 0)); then pass "и уведомлений об отложенных не осталось"; else
     fail "и уведомлений об отложенных не осталось (их $waiting)"; fi
 else
-  fail "два сигнала для проверки отложенных запустились"
+  fail "два сигнала для проверки отложенных запустились"; failed_shot; save_log two-snoozes
 fi
 debug STOP
 unlock

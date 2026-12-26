@@ -530,7 +530,9 @@ find_widget() { # лаунчер мог поставить его не на пе
 debug CLEAR; home; open_app
 debug WIDGET; sleep 5
 shot widget-ask
-wait_for 20 tap_text "Add to home screen" || tap_text "Add automatically" || tap_text "ADD AUTOMATICALLY"
+# «Add to Home screen» пробуем последней: в Android 12 это кнопка, а в 10 и 11 заголовок этого же окна.
+wait_for 20 tap_text "Add to home screen" || tap_text "Add automatically" || tap_text "ADD AUTOMATICALLY" \
+  || tap_text "Add to Home screen"
 sleep 3
 if find_widget; then
   pass "виджет встал на рабочий стол"
@@ -635,7 +637,8 @@ sleep 15
 unlock; open_app
 expect "когда приложение открыли, ползунок стоит как был" wait_for 15 volume_back
 save_log reboot-ringing
-expect "виджет после перезагрузок снова рисуется" find_widget
+# Рабочий стол после разблокировки сам загружается не сразу.
+expect "виджет после перезагрузок снова рисуется" wait_for 60 find_widget
 
 say ""
 say "10. Смена часового пояса"

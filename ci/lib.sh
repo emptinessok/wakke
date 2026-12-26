@@ -61,6 +61,11 @@ app_focused() { S dumpsys window | grep -E 'mCurrentFocus=' | grep -q "$PKG/"; }
 # Ползунки громкости: cmd отвечает «volume is 6 in range [1..7]».
 MEDIA="cmd media_session"; ((API < 30)) && MEDIA=media # в Android 10 такой команды ещё нет
 stream_volume() { S $MEDIA volume --stream "$1" --get 2>/dev/null | grep -oE 'volume is [0-9]+ in range \[[0-9]+\.\.[0-9]+'; }
+# Android 11 отвечает на неё не сюда, а в свой журнал, поэтому там читаем сводку: потоки в ней идут по порядку номеров.
+((API != 30)) || stream_volume() {
+  S dumpsys audio | awk -v n="$1" '/^- STREAM_/ { on = (i++ == n) } !on { next } /Min:/ { min = $2 } /Max:/ { max = $2 }
+    sub(/^ *streamVolume:/, "") { print "volume is " $1 " in range [" min ".." max }'
+}
 stream_level() { stream_volume "$1" | grep -oE 'is [0-9]+' | grep -oE '[0-9]+'; }
 stream_floor() { stream_volume "$1" | grep -oE '\[[0-9]+' | grep -oE '[0-9]+'; }
 stream_top()   { stream_volume "$1" | grep -oE '[0-9]+$'; }

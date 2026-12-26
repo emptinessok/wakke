@@ -55,4 +55,6 @@ dependencies {
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation(libs.compose.ui.test)
     androidTestImplementation(libs.test.runner)
+    // Compose сам берёт старую, а в Android 17 убрали то, чем она пользуется.
+    androidTestImplementation(libs.espresso.core)
 }
