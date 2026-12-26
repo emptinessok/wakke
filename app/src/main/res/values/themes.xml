@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Всё рисует Compose; тема нужна только для окна до первого кадра. -->
+    <style name="Theme.Smena" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Значки строки состояния должны читаться и на заставке, до первого кадра. -->
+        <item name="android:windowLightStatusBar">@bool/paper_is_light</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/paper_is_light</item>
+    </style>
+
+    <!-- Окно сигнала до первого кадра: тёмный рассвет, а не белая вспышка в глаза. -->
+    <style name="Theme.Smena.Ring">
+        <item name="android:windowBackground">@color/dawn</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/dawn</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+</resources>

@@ -1,0 +1,245 @@
+name: CI
+
+# Тесты и сборка идут на каждый push в любую ветку: поломка должна быть видна до слияния в main.
+# Эмулятор долгий, поэтому проверки на нём запускаются только вручную
+# (кнопка Run workflow) или по метке в сообщении коммита:
+# [emu] — сигнал во всех условиях на Android 13, 16 и 17, [ui] — интерфейс нажатиями на Android 13,
+# [release] — только быстрая проверка релизной сборки, тоже на 13 ([emu] её тоже включает).
+on:
+  push:
+    branches: ["**", "!ci-results"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read # узнать, проходил ли этот коммит проверки раньше
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Тесты и сборка
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      emu: ${{ steps.plan.outputs.emu }}
+      ui: ${{ steps.plan.outputs.ui }}
+      release: ${{ steps.plan.outputs.release }}
+    steps:
+      - name: Какие проверки на эмуляторе нужны
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+          # При слиянии кнопкой коммит создаёт сам GitHub, под именем web-flow.
+          MERGED: ${{ github.event.head_commit.committer.username == 'web-flow' }}
+        run: |
+          # Метка срабатывает один раз. При слиянии и для коммита, который уже прошёл проверки
+          # (например, в своей ветке), долгие проверки не повторяются.
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&status=success" -q .total_count) || passed=0
+          echo "слияние: $MERGED, успешных прогонов этого коммита раньше: $passed"
+          asked() { [[ $MANUAL == true || ($MERGED == false && $passed == 0 && $MESSAGE == *"[$1]"*) ]]; }
+          answer() { if "$@"; then echo true; else echo false; fi; }
+          {
+            echo "emu=$(answer asked emu)"
+            echo "ui=$(answer asked ui)"
+            if asked emu; then echo "release=true"; else echo "release=$(answer asked release)"; fi
+          } | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5
+      - name: Тесты расчёта графика
+        run: |
+          mkdir -p out
+          ./gradlew :core:test --stacktrace 2>&1 | tee out/test.log
+      - name: Сборка
+        run: ./gradlew :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest --stacktrace 2>&1 | tee out/build.log
+      - name: Разрешения APK и то, что в нём открыто другим приложениям
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/apkanalyzer" manifest print app/build/outputs/apk/release/app-release.apk |
+            python3 ci/apk.py | diff ci/apk.txt -
+      - name: Lint
+        continue-on-error: true
+        run: ./gradlew :app:lintDebug 2>&1 | tee out/lint.log
+      # Проверка на эмуляторе обновляет её до новой. Собираются обе здесь, поэтому временный ключ у них один.
+      - name: Прошлая версия, для проверки обновления
+        if: steps.plan.outputs.release == 'true'
+        run: |
+          mkdir -p out/apk
+          git fetch --depth 1 origin "$OLD_VERSION"
+          git worktree add ../old FETCH_HEAD
+          cd ../old
+          ./gradlew :app:assembleDebug :app:assembleRelease 2>&1 | tee "$GITHUB_WORKSPACE/out/build-old.log"
+          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/out/apk/smena-old-debug.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/out/apk/smena-old.apk"
+        env:
+          OLD_VERSION: v1.6.1
+      - name: Собрать результаты
+        if: always()
+        run: |
+          mkdir -p out/apk
+          cp app/build/outputs/apk/debug/app-debug.apk out/apk/smena-debug.apk || true
+          cp app/build/outputs/apk/release/app-release.apk out/apk/smena.apk || true
+          cp app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk out/apk/smena-test.apk || true
+          cp app/build/reports/lint-results-debug.txt out/ || true
+          cp -r core/build/test-results/test out/test-results || true
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: build
+          path: out
+
+  emulator:
+    name: Эмулятор, API ${{ matrix.api }}
+    needs: build
+    if: needs.build.outputs.emu == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [33, 36, "37.0"]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: build
+          path: out
+      - name: Включить аппаратное ускорение и освободить место
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          # Эмулятору нужно 7,4 ГБ на диске, а у машины GitHub столько свободно не всегда. Это нам не нужно.
+          sudo rm -rf "$ANDROID_HOME/ndk" /opt/hostedtoolcache/CodeQL /usr/share/dotnet
+          df -h "$HOME"
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: false
+          script: bash ci/emulator-check.sh ${{ matrix.api }}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: emulator-${{ matrix.api }}
+          path: report
+
+  ui:
+    name: Интерфейс нажатиями
+    needs: build
+    if: needs.build.outputs.ui == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: build
+          path: out
+      - name: Включить аппаратное ускорение и освободить место
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          # Эмулятору нужно 7,4 ГБ на диске, а у машины GitHub столько свободно не всегда. Это нам не нужно.
+          sudo rm -rf "$ANDROID_HOME/ndk" /opt/hostedtoolcache/CodeQL /usr/share/dotnet
+          df -h "$HOME"
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 33
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: false
+          script: bash ci/ui-check.sh 33
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: ui
+          path: report
+
+  release:
+    name: Релизная сборка
+    needs: build
+    if: needs.build.outputs.release == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: build
+          path: out
+      - name: Включить аппаратное ускорение и освободить место
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          # Эмулятору нужно 7,4 ГБ на диске, а у машины GitHub столько свободно не всегда. Это нам не нужно.
+          sudo rm -rf "$ANDROID_HOME/ndk" /opt/hostedtoolcache/CodeQL /usr/share/dotnet
+          df -h "$HOME"
+      - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 33
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: false
+          script: bash ci/release-check.sh 33
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: release
+          path: report
+
+  report:
+    name: Сохранить отчёт и APK
+    needs: [build, emulator, ui, release]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # ветка ci-results и refs/ci/. Здесь код проекта не запускается, поэтому право только у этого задания
+    steps:
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          path: results
+      # Результаты main лежат в ветке ci-results, результаты остальных веток в refs/ci/ИМЯ_ВЕТКИ:
+      # так они не затирают ни готовый APK, ни друг друга и не засоряют список веток на GitHub.
+      # Артефакты прогона для этого не годятся: из облачных сессий Claude они не скачиваются.
+      - name: Отправить результаты
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git"
+          mkdir -p results && cd results
+          echo "$GITHUB_SHA" > commit.txt
+          target=refs/heads/ci-results
+          if [[ $GITHUB_REF != refs/heads/main ]]; then
+            target=refs/ci/$GITHUB_REF_NAME
+            # Отладочные сборки нужны только эмулятору, и он их уже получил.
+            find . -name '*.apk' ! -name smena.apk -delete
+          fi
+          git init -q -b results
+          git add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "Результаты прогона $GITHUB_RUN_NUMBER"
+          git push -qf "$url" "HEAD:$target"
+          # Заодно убираем результаты веток, которых больше нет.
+          if [[ $GITHUB_REF == refs/heads/main ]]; then
+            git ls-remote "$url" | cut -f2 > ../refs.txt
+            sed -n 's|^refs/ci/||p' ../refs.txt | while read -r branch; do
+              grep -qxF "refs/heads/$branch" ../refs.txt || git push -q "$url" ":refs/ci/$branch"
+            done
+          fi

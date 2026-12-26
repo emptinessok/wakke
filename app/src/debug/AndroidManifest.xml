@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Только в отладочной сборке: управление из adb для проверки на эмуляторе.
+             Разрешение DUMP есть у adb, но нет у обычных приложений. -->
+        <receiver
+            android:name=".debug.DebugReceiver"
+            android:directBootAware="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+        <!-- В своём процессе: занята должна быть очередь Android, а не само приложение. -->
+        <receiver
+            android:name=".debug.BusyReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:process=":busy" />
+    </application>
+</manifest>
