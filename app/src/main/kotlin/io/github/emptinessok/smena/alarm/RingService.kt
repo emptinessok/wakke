@@ -2,14 +2,18 @@ package io.github.emptinessok.smena.alarm
 
 import android.app.ActivityManager
 import android.app.Service
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.ServiceConnection
 import android.content.pm.ServiceInfo
+import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
 import android.os.PowerManager
+import android.os.SystemClock
 import android.util.Log
 import androidx.core.app.ServiceCompat
 import io.github.emptinessok.smena.core.DEFAULT_VOLUME
@@ -48,7 +52,11 @@ class RingService : Service() {
     private var sound: AlarmSound? = null
     private var lastStart = 0
 
-    override fun onBind(intent: Intent?): IBinder? = null
+    /** Запустить службу не дали, поэтому приёмник к ней привязался, см. [bind]. */
+    override fun onBind(intent: Intent?): IBinder? {
+        onStartCommand(intent, 0, lastStart)
+        return null
+    }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         lastStart = startId
@@ -205,6 +213,8 @@ class RingService : Service() {
         AlarmWakeLock.release()
         // Не просто stopSelf(): звонок мог прийти в этот самый миг, и служба ему нужна.
         stopSelf(lastStart)
+        // Обычно привязки нет, и система отвечает ошибкой.
+        runCatching { applicationContext.unbindService(connection) }
         // Пока звонило, отложенный сигнал этого же будильника виджет не показывал.
         CapyWidget.refresh(this)
     }
@@ -270,6 +280,24 @@ class RingService : Service() {
                 .putExtra(EXTRA_ALARM, ringing.alarmId ?: 0)
                 .putExtra(EXTRA_GENTLE, ringing.gentle)
                 .putExtra(EXTRA_UNTIL, ringing.until?.toEpochMilli() ?: 0)
+
+        private val connection = object : ServiceConnection {
+            override fun onServiceConnected(name: ComponentName?, service: IBinder?) = Unit
+            override fun onServiceDisconnected(name: ComponentName?) = Unit
+        }
+
+        /**
+         * До Android 12 в режиме «Ограничено» система молча не запускает службу, если приложением
+         * не пользовались больше минуты, то есть каждую ночь. А привязаться к ней разрешает.
+         * С Android 12 звонку запуск разрешён, а приложение без запущенной службы система может заморозить.
+         */
+        fun bind(context: Context, ringing: Ringing): Boolean {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) return false
+            // Адрес у каждого звонка свой: по прежнему система второй раз onBind не вызовет.
+            val address = Uri.fromParts("ring", "${SystemClock.elapsedRealtime()}", null)
+            return context.applicationContext
+                .bindService(ringIntent(context, ringing).setData(address), connection, Context.BIND_AUTO_CREATE)
+        }
 
         fun actionIntent(context: Context, action: String): Intent =
             Intent(context, RingService::class.java).setAction(action)

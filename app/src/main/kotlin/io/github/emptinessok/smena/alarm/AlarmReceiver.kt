@@ -85,9 +85,11 @@ class AlarmReceiver : BroadcastReceiver() {
     /** Запускает службу. false: Android не дал, на Android 13 он при этом может и промолчать, вернув null. */
     private fun start(context: Context, ringing: Ringing): Boolean {
         AlarmWakeLock.acquire(context)
-        return runCatching { context.startForegroundService(RingService.ringIntent(context, ringing)) }
+        return runCatching {
+            context.startForegroundService(RingService.ringIntent(context, ringing)) != null || RingService.bind(context, ringing)
+        }
             .onFailure { Log.e(TAG, "cannot start ring service", it) }
-            .getOrNull() != null
+            .getOrDefault(false)
     }
 
     companion object {
