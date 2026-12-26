@@ -74,7 +74,7 @@ jobs:
         run: ./gradlew :app:lintDebug 2>&1 | tee out/lint.log
       # Проверка на эмуляторе обновляет её до новой. Собираются обе здесь, поэтому временный ключ у них один.
       - name: Прошлая версия, для проверки обновления
-        if: steps.plan.outputs.release == 'true'
+        if: true # временно
         run: |
           mkdir -p out/apk
           git fetch --depth 1 origin "$OLD_VERSION"
@@ -109,7 +109,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [34, 35] # временно
+        api: &versions [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -147,7 +147,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: &versions [34, 35, 36, "37.0"] # временно
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -169,7 +169,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/ui-check.sh ${{ matrix.api }}
+          script: bash ci/repeat.sh ${{ matrix.api }} # временно
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
