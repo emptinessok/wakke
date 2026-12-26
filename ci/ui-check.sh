@@ -251,7 +251,7 @@ to home
 
 say ""
 say "2. Уведомления запрещены"
-# До Android 13 их запрещает первый переключатель на экране уведомлений приложения.
+# На экране уведомлений приложения первый переключатель главный. До Android 13 им и запрещаем.
 flip_switch() { sleep 3; dump_ui; shot "ui-notifications-$1"; S input tap $(find_ui "class:Switch:0"); sleep 2; }
 if ((API < 33)); then
   S am start -a android.settings.APP_NOTIFICATION_SETTINGS --es android.provider.extra.APP_PACKAGE "$PKG" >/dev/null
@@ -274,13 +274,9 @@ to home
 tap "Уведомления выключены. Исправить"
 check_sees "ссылка ведёт в настройки приложения" "Позвонить через минуту"
 buttons=$(count_ui "Включить")
-if ((API < 33)); then
-  tap "Включить" # эта строка в настройках первая, кнопка открывает тот же экран телефона
-  flip_switch on
-  back
-else
-  S pm grant "$PKG" android.permission.POST_NOTIFICATIONS
-fi
+tap "Включить" # эта строка в настройках первая, кнопка открывает тот же экран телефона
+flip_switch on
+back
 sleep 4
 left=$(count_ui "Включить")
 if ((left == buttons - 1)); then pass "настройки сразу видят выданное разрешение"; else

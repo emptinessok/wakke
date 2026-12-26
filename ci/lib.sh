@@ -158,6 +158,8 @@ wheel_value() { dump_ui; find_ui "desc:$1: *" text | grep -oE '[0-9]+$'; }
 # Сохранённое состояние приложения, по записи на строку.
 state() {
   clear_log
+  # До Android 12 журнал придерживает строку, слово в слово повторяющую прошлую: пишем между ними другую.
+  S log -t check state
   debug STATE
   sleep 1
   A logcat -d -s Smena | grep -oE 'state smena [0-9].*' | tail -1 | sed 's/^state //' | tr -d '\r' | tr ';' '\n' > "$OUT/state.txt"

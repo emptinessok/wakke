@@ -155,7 +155,8 @@ object SystemScreens {
             context,
             Intent(action)
                 .putExtra(SystemSettings.EXTRA_APP_PACKAGE, context.packageName)
-                .putExtra(SystemSettings.EXTRA_CHANNEL_ID, Notifications.CHANNEL_RING),
+                // Общему экрану канал не называем: иначе главный переключатель на нём включает только этот канал.
+                .putExtra(SystemSettings.EXTRA_CHANNEL_ID, Notifications.CHANNEL_RING.takeIf { onlyRing }),
         )
     }
 
