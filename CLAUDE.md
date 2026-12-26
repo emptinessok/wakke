@@ -123,7 +123,7 @@ git show FETCH_HEAD:build/apk/smena.apk > wakke.apk       # прогон с эм
 ### Новая версия
 
 1. Поднять `versionCode` и `versionName` в `app/build.gradle.kts`.
-2. Отметить прошлую версию тегом (`v1.6.1`) и записать его в `OLD_VERSION` в `.github/workflows/ci.yml`: новая сборка ставится поверх неё.
+2. В `.github/workflows/ci.yml` записать в `OLD_VERSION` полный номер коммита прошлой версии: новая сборка ставится поверх неё. Сейчас там 1.6.1.
 3. Если с тех пор менялись экраны, формат хранения или отладочные команды, поправить часть 0 в `ci/emulator-check.sh` и часть 1 в `ci/release-check.sh`: они начинаются с прошлой версии.
 4. Запустить `[emu] [ui]`.
 
