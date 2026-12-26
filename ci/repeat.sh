@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Временно, для одного прогона: почему на Android 16 и 17 не прошли проверки виджета.
+# Сами сценарии берутся из emulator-check.sh как есть, здесь только подробности о каждом снимке экрана.
+set -u
+API=$1
+. "$(dirname "$0")/lib.sh"
+part() { sed -n "/^say \"$1\. /,/^say \"\"\$/p" ci/emulator-check.sh; }
+
+# Что было на экране при каждом снимке. Виджета на нём нет: оставляем и сам снимок.
+dump_ui() {
+  local said now seen
+  rm -f "$OUT/ui.xml"
+  S rm -f /sdcard/ui.xml
+  said=$(S uiautomator dump /sdcard/ui.xml 2>&1)
+  A pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
+  now=$(date +%H%M%S)
+  seen=$(grep -oE 'content-desc="[^"]*(до звонка в|Звонка не будет)[^"]*"' "$OUT/ui.xml" 2>/dev/null)
+  {
+    echo "$now ${seen:-виджета не видно} | $said |$(S dumpsys window | grep -m1 'mCurrentFocus=') |$(S dumpsys power | grep -m1 'mWakefulness=')"
+    S dumpsys alarm | grep -A5 "Alarm{.*$PKG" | grep -v "operation=" | head -18
+  } >> "$OUT/logs/dumps.txt"
+  if [[ -z $seen ]]; then
+    shot "dump-$now"
+    cp "$OUT/ui.xml" "$OUT/logs/dump-$now.xml" 2>/dev/null
+  fi
+  [[ -s $OUT/ui.xml ]]
+}
+clear_log() { # прежний журнал не теряем: сбой виден только в нём
+  A logcat -d -b crash >> "$OUT/logs/crashes.txt" 2>/dev/null
+  save_log "before-$(date +%H%M%S)"
+  A logcat -c
+}
+
+A wait-for-device
+S settings put global auto_time_zone 0 >/dev/null
+S settings put global hide_error_dialogs 1 >/dev/null
+S settings put system screen_off_timeout 1800000 >/dev/null
+S settings put secure lock_screen_lock_after_timeout 0 >/dev/null
+S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1
+. <(grep -E '^(sliders_low|saver_on|app_resumed|volume_back)\(\)' ci/emulator-check.sh)
+. <(sed -n '/^find_system_sound() {/,/^}/p' ci/emulator-check.sh)
+read_size
+say "Эмулятор: Android API $API, экран ${W}x${H}, повтор проверок виджета"
+sleep 30
+ensure_unlocked || note "эмулятор не удалось разблокировать перед началом"
+system_sound=
+wait_for 120 find_system_sound || note "системных звуков будильника нет"
+A install -r -g out/apk/smena-debug.apk >/dev/null || { fail "установка APK"; exit 1; }
+APP_UID=$(S pm list packages -U "$PKG" | grep -oE 'uid:[0-9]+' | head -1 | cut -d: -f2)
+A root >/dev/null 2>&1; sleep 3; A wait-for-device # как в полной проверке
+open_app; home
+S locksettings set-pin "$PIN" >/dev/null; sleep 2
+
+say ""
+. <(part 8д)
+for i in 1 2 3 4; do
+  say "8е. Энергосбережение и нажатие, повтор $i"
+  debug CLEAR; arm 3000; find_widget
+  expect "на виджете новый звонок" wait_for 20 widget_says "до звонка в $(due_time)"
+  . <(part 8д | sed -n '/battery unplug/,/нажатие открывает/p')
+  say ""
+done
+. <(part 9)
+for i in 1 2 3; do . <(part 9а); done
+
+A logcat -d -b crash >> "$OUT/logs/crashes.txt" 2>/dev/null
+save_log final
+if grep -q "$PKG" "$OUT/logs/crashes.txt"; then fail "без падений"; else pass "без падений за весь прогон"; fi
+if (( FAILED )); then say "Итог: есть непройденные проверки"; else say "Итог: всё пройдено"; fi
+exit $FAILED
