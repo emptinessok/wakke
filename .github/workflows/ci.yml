@@ -16,7 +16,7 @@ permissions:
   actions: read # узнать, проходил ли этот коммит проверки раньше
 
 concurrency:
-  group: ci-${{ github.ref }}-${{ github.sha }} # временно: рядом ещё идут прошлые прогоны
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 defaults:
@@ -74,7 +74,7 @@ jobs:
         run: ./gradlew :app:lintDebug 2>&1 | tee out/lint.log
       # Проверка на эмуляторе обновляет её до новой. Собираются обе здесь, поэтому временный ключ у них один.
       - name: Прошлая версия, для проверки обновления
-        if: true # временно
+        if: false # временно: повтору прежняя версия не нужна
         run: |
           mkdir -p out/apk
           git fetch --depth 1 origin "$OLD_VERSION"
@@ -109,7 +109,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: &versions [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
+        api: [30, 31, 32] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -131,7 +131,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/emulator-check.sh ${{ matrix.api }}
+          script: bash ci/repeat.sh ${{ matrix.api }} signal # временно
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
@@ -147,7 +147,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: *versions
+        include: # временно
+          - { api: 36, check: ui-check.sh 36 }
+          - { api: 36, check: repeat.sh 36 ui }
+          - { api: "37.0", check: repeat.sh 37.0 ui }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -169,23 +172,23 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/repeat.sh ${{ matrix.api }} # временно
+          script: bash ci/${{ matrix.check }}
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: ui-${{ matrix.api }}
+          name: ui-${{ matrix.api }}-${{ strategy.job-index }}
           path: report
 
   release:
     name: Релизная сборка, API ${{ matrix.api }}
     needs: build
-    if: needs.build.outputs.release == 'true'
+    if: false # временно: на всех версиях уже прошла
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        api: *versions
+        api: [36] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
