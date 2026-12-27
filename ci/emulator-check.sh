@@ -38,7 +38,9 @@ find_system_sound() {
   [[ -n $id ]] && system_sound="content://media/internal/audio/media/$id"
 }
 system_sound=
-wait_for 120 find_system_sound || note "системных звуков будильника нет"
+# Android 11 однажды и за две минуты их не собрал: тогда просим сами.
+wait_for 120 find_system_sound || { S content call --uri content://media --method scan_volume --arg internal >/dev/null 2>&1; wait_for 180 find_system_sound; } ||
+  note "системных звуков будильника нет"
 
 say ""
 say "0. Обновление поверх прежней версии"
@@ -237,8 +239,7 @@ if expect_alarm dnd 75; then
   dismiss_by_sun
 fi
 debug STOP; unlock
-# Плитка до Android 11 только переключает: нажать на неё при выключенном режиме значит включить его.
-dnd 0 || set_dnd off
+set_dnd off
 expect "«Не беспокоить» снова выключен" wait_for 15 dnd 0
 
 say ""
@@ -378,7 +379,7 @@ for night in 1 2 3 4 5 6 7 8; do
 done
 unlock
 S cmd power set-mode 0 >/dev/null
-dnd 0 || set_dnd off
+set_dnd off
 S settings delete global device_idle_constants >/dev/null
 S device_config delete device_idle min_time_to_alarm >/dev/null
 S device_config delete alarm_manager min_device_idle_fuzz >/dev/null

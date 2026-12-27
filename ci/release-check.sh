@@ -73,6 +73,7 @@ check_sees "новый разовый будильник появился в с�
 say ""
 say "2. Звонок, когда процесса приложения уже нет"
 S locksettings set-pin "$PIN" >/dev/null
+((API >= 29)) || { A root >/dev/null 2>&1; sleep 3; A wait-for-device; } # без него экран сигнала там не прочитать, см. dump_ui
 clear_log
 press "desc:Настройки"
 press "Позвонить через минуту"

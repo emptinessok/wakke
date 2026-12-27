@@ -581,7 +581,12 @@ pick_file() {
   for i in 1 2 3; do
     dump_ui; cp "$OUT/ui.xml" "$OUT/logs/files-$i.xml" 2>/dev/null; shot "ui-files-$i"
     at=$(find_ui "$1")
-    if [[ -n $at ]]; then S input tap $at; wait_for 20 app_in_front; return; fi
+    if [[ -n $at ]]; then
+      # Android 11 мгновенное касание здесь не замечает, поэтому в последний раз держим палец, как человек.
+      if ((i < 3)); then S input tap $at; else S input swipe $at $at 100; fi
+      wait_for 20 app_in_front && return
+      continue
+    fi
     at=$(find_ui "desc:Show roots")
     [[ -n $at ]] || return 1
     S input tap $at; sleep 2
@@ -664,13 +669,13 @@ PY
       note "выбрана: $title"
       S input tap "$rx" "$ry"; sleep 3
     fi
-    # Кнопка «SAVE» оживает, только когда выбранный звук загрузился.
+    # Кнопка «Save» (на Android 12L и новее «SAVE») оживает, только когда выбранный звук загрузился.
     save_ready() { dump_ui && grep -qE 'resource-id="[^"]*:id/save"[^>]* enabled="true"' "$OUT/ui.xml"; }
     local ready=1
     wait_for 90 save_ready || ready=
     cp "$OUT/ui.xml" "$OUT/logs/picker-selected.xml" 2>/dev/null; shot ui-ringtones-selected
     [[ -n $ready ]] || return 1
-    S input tap $(find_ui "SAVE")
+    S input tap $(find_ui "id:save")
     # Окно отдаёт выбор приложению в два шага. «Назад» посередине отменил бы его, поэтому ждём.
     wait_for 20 app_in_front
   else

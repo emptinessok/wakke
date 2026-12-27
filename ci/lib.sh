@@ -141,7 +141,12 @@ tap_snooze()  { S input tap $((W / 2)) $((H - $(dp 100))); }
 dump_ui() {
   rm -f "$OUT/ui.xml"
   S rm -f /sdcard/ui.xml
-  S uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  # uiautomator ждёт секунды покоя, а в Android 9 её сбивают и мигающий курсор, и сияние вокруг солнца на звонке.
+  # Поэтому там приложение, пока он ждёт, замирает раз в две секунды на две. Нужен root; замрёт раньше, его экрана не увидят.
+  if ((API >= 29)); then S uiautomator dump /sdcard/ui.xml; else
+    S "p=\$(pidof $PKG); for i in 1 2 3; do sleep 2; kill -STOP \$p; sleep 2; kill -CONT \$p; done >/dev/null 2>&1 &
+      uiautomator dump /sdcard/ui.xml; kill \$!; kill -CONT \$p"
+  fi >/dev/null 2>&1
   A pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
   [[ -s $OUT/ui.xml ]]
 }
@@ -159,10 +164,16 @@ tap_text() { # по тексту или описанию
 # «Не беспокоить»: priority или off. До Android 11 такой команды ещё нет, нажимаем плитку в шторке.
 set_dnd() {
   if ((API >= 30)); then S cmd notification set_dnd "$1" >/dev/null 2>&1; return; fi
-  S cmd statusbar expand-settings; sleep 2
-  # В Android 9 она называется иначе. Точка нужна: без неё так же подписан и значок в строке состояния.
-  tap_text "desc:Do Not Disturb*" || tap_text "desc:Do not disturb.*"; sleep 1
-  S cmd statusbar collapse; sleep 1
+  local try mode=1
+  [[ $1 == off ]] && mode=0
+  # Плитка только переключает, а шторка не всегда читается с первого раза.
+  for try in 1 2 3; do
+    [[ $(S settings get global zen_mode) == "$mode" ]] && return
+    S cmd statusbar expand-settings; sleep 2
+    # В Android 9 она называется иначе. Точка нужна: без неё так же подписан и значок в строке состояния.
+    tap_text "desc:Do Not Disturb*" || tap_text "desc:Do not disturb.*"; sleep 1
+    S cmd statusbar collapse; sleep 1
+  done
 }
 
 # Что сейчас стоит в колонке барабана времени: wheel_value Часы
