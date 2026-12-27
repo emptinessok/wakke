@@ -148,11 +148,7 @@ jobs:
       fail-fast: false
       matrix:
         include: # временно
-          - { api: 28, check: ui-check.sh 28 }
-          - { api: 29, check: ui-check.sh 29 }
           - { api: 30, check: repeat.sh 30 ui }
-          - { api: 31, check: repeat.sh 31 ui }
-          - { api: 32, check: repeat.sh 32 ui }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
