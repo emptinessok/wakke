@@ -301,7 +301,14 @@ S device_config put device_idle min_time_to_alarm 1000 >/dev/null
 S settings put global device_idle_constants min_time_to_alarm=1000 >/dev/null
 S dumpsys deviceidle enable all >/dev/null
 # До Android 12 первый запас не убрать: перед будильником телефон ненадолго просыпается. Усыпляем ещё раз перед самой проверкой.
-deep() { ((API >= 31)) || S dumpsys deviceidle force-idle deep >/dev/null; S dumpsys deviceidle get deep; }
+# А второй на Android 9 сервисы Google могут вернуть посреди проверки, тогда телефон не уснёт. Поэтому убираем его заново.
+deep() {
+  if ((API < 31)); then
+    S settings put global device_idle_constants min_time_to_alarm=1000 >/dev/null; sleep 1
+    S dumpsys deviceidle force-idle deep >/dev/null
+  fi
+  S dumpsys deviceidle get deep
+}
 sleep 3
 arm 60; lock
 S dumpsys battery unplug
