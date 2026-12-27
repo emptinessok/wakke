@@ -582,10 +582,9 @@ pick_file() {
     dump_ui; cp "$OUT/ui.xml" "$OUT/logs/files-$i.xml" 2>/dev/null; shot "ui-files-$i"
     at=$(find_ui "$1")
     if [[ -n $at ]]; then
-      # Android 11 мгновенное касание здесь не замечает, поэтому в последний раз держим палец, как человек.
-      if ((i < 3)); then S input tap $at; else S input swipe $at $at 100; fi
-      wait_for 20 app_in_front && return
-      continue
+      # В Android 11 это окно ждёт именно палец, а input tap не говорит, чем нажали. Поэтому там нажимает сам эмулятор.
+      if ((API == 30)); then A emu event mouse $at 0 1; sleep 0.1; A emu event mouse $at 0 0; else S input tap $at; fi >/dev/null
+      wait_for 20 app_in_front; return
     fi
     at=$(find_ui "desc:Show roots")
     [[ -n $at ]] || return 1
