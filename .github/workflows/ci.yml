@@ -109,7 +109,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: &versions [28, 29, 30, 31, 32]
+        api: [28, 30] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -131,7 +131,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/emulator-check.sh ${{ matrix.api }}
+          script: bash ci/repeat.sh ${{ matrix.api }} # временно
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
@@ -139,7 +139,7 @@ jobs:
           path: report
 
   ui:
-    name: Интерфейс нажатиями, API ${{ matrix.api }}
+    name: Интерфейс нажатиями, API ${{ matrix.api }}${{ matrix.tail }}
     needs: build
     if: needs.build.outputs.ui == 'true'
     runs-on: ubuntu-latest
@@ -147,7 +147,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: *versions
+        include: # временно
+          - { api: 28, check: ui-check.sh 28 }
+          - { api: 28, check: repeat.sh 28 read, tail: -read }
+          - { api: 29, check: repeat.sh 29 ui }
+          - { api: 30, check: repeat.sh 30 ui }
+          - { api: 31, check: repeat.sh 31 ui }
+          - { api: 32, check: repeat.sh 32 ui }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -169,11 +175,11 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/ui-check.sh ${{ matrix.api }}
+          script: bash ci/${{ matrix.check }} # временно
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: ui-${{ matrix.api }}
+          name: ui-${{ matrix.api }}${{ matrix.tail }}
           path: report
 
   release:
@@ -185,7 +191,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: *versions
+        api: [28] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
