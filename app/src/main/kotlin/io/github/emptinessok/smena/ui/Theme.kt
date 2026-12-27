@@ -1,6 +1,9 @@
 package io.github.emptinessok.smena.ui
 
 import android.app.Activity
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -8,6 +11,7 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -86,6 +90,13 @@ fun isDark(mode: ThemeMode): Boolean = when (mode) {
 fun SmenaTheme(mode: ThemeMode, content: @Composable () -> Unit) {
     CompositionLocalProvider(LocalPaper provides if (isDark(mode)) DarkPaper else LightPaper, content = content)
 }
+
+/**
+ * Приложение рисует и под панелями телефона. Прозрачный низ просим сами: до Android 10 библиотека подкладывает
+ * под «Назад» и «Домой» светлую полосу, и на тёмной земле этих кнопок не видно.
+ */
+fun ComponentActivity.drawBehindBars() =
+    enableEdgeToEdge(navigationBarStyle = SystemBarStyle.auto(Color.Transparent.toArgb(), Color.Transparent.toArgb()))
 
 /** Цвет значков в строке состояния и в панели навигации. */
 @Composable

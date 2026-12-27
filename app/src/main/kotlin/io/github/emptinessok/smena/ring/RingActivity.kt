@@ -9,7 +9,6 @@ import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.addCallback
 import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -18,6 +17,7 @@ import io.github.emptinessok.smena.alarm.RingService
 import io.github.emptinessok.smena.alarm.Ringing
 import io.github.emptinessok.smena.data.Store
 import io.github.emptinessok.smena.ui.SmenaTheme
+import io.github.emptinessok.smena.ui.drawBehindBars
 import io.github.emptinessok.smena.ui.isDark
 import kotlinx.coroutines.launch
 
@@ -29,7 +29,7 @@ open class RingActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         wakeUp()
-        enableEdgeToEdge()
+        drawBehindBars()
         volumeControlStream = AudioManager.STREAM_ALARM
         // «Назад» ничего не делает: сигнал не должен пропасть от случайного жеста.
         onBackPressedDispatcher.addCallback(this) { }
