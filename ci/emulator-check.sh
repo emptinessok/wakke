@@ -17,6 +17,9 @@ S settings put global hide_error_dialogs 1 >/dev/null
 S settings put system screen_off_timeout 1800000 >/dev/null
 S settings put secure lock_screen_lock_after_timeout 0 >/dev/null
 S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1
+# Эмулятор Android 9 шифрует весь диск, и с PIN он спрашивал бы его ещё до запуска системы, когда звонить некому.
+# На телефоне это отдельный выбор, «Безопасный запуск».
+((API >= 29)) || S settings put global require_password_to_decrypt 0
 # Все ползунки громкости вниз или обратно. С Android 17 их двигает только приложение, открытое на экране.
 sliders_low() { open_app; debug VOLUME --ez low "$1"; sleep 3; home; }
 gone() { S am kill "$PKG"; sleep 2; [[ -z $(S pidof "$PKG") ]]; }
@@ -234,7 +237,7 @@ if expect_alarm dnd 75; then
   dismiss_by_sun
 fi
 debug STOP; unlock
-# Плитка в Android 10 только переключает: нажать на неё при выключенном режиме значит включить его.
+# Плитка до Android 11 только переключает: нажать на неё при выключенном режиме значит включить его.
 dnd 0 || set_dnd off
 expect "«Не беспокоить» снова выключен" wait_for 15 dnd 0
 
@@ -589,7 +592,8 @@ arm 240
 # Служба звука читает этот режим при загрузке.
 S settings put global mode_ringer 0 >/dev/null
 sleep 3
-A reboot
+# Памяти, закрытой до первой разблокировки, у эмулятора Android 9 нет: команда изображает её и сама перезагружает.
+if ((API >= 29)); then A reboot; else S sm set-emulate-fbe true; fi
 sleep 15
 A wait-for-device
 wait_for 240 bash -c '[[ $(adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r") == 1 ]]'

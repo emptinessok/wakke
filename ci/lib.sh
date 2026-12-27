@@ -59,7 +59,7 @@ screen_on() { S dumpsys power | grep -q 'mWakefulness=Awake'; }
 # Окно приложения на экране и уже принимает нажатия, а не только запущено.
 app_focused() { S dumpsys window | grep -E 'mCurrentFocus=' | grep -q "$PKG/"; }
 # Ползунки громкости: cmd отвечает «volume is 6 in range [1..7]».
-MEDIA="cmd media_session"; ((API < 30)) && MEDIA=media # в Android 10 такой команды ещё нет
+MEDIA="cmd media_session"; ((API < 30)) && MEDIA=media # до Android 11 такой команды ещё нет
 stream_volume() { S $MEDIA volume --stream "$1" --get 2>/dev/null | grep -oE 'volume is [0-9]+ in range \[[0-9]+\.\.[0-9]+'; }
 # Android 11 отвечает на неё не сюда, а в свой журнал, поэтому там читаем сводку: потоки в ней идут по порядку номеров.
 ((API != 30)) || stream_volume() {
@@ -77,11 +77,18 @@ check_loudness() { # check_loudness "что проверяем" от до
 import re, sys
 path, low, high = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
 # Строка играющей дорожки: … yes … частота, поток 4 (будильник), назначение 4 (будильник), вид, G db, L dB, R dB …
+# В Android 9 после потока сразу L dB, это без ползунка. Он стоит выше, в «Stream volumes in dB: … 4:0, …».
+slider = 0
 for line in open(path, errors="replace"):
-    found = re.search(r"\syes\s.*\s\d{4,6}\s+4\s+4\s+\w+\s+(\S+)\s", line)
+    found = re.search(r"Stream volumes in dB: .* 4:([^\s,M]+)", line)
     if found:
-        print(found.group(1))
-        sys.exit(not low <= float(found.group(1)) <= high)
+        slider = float(found.group(1))
+    found = re.search(r"\syes\s.*\s\d{4,6}\s+4\s+4\s+\w+\s+(\S+)\s", line)
+    old = re.search(r"\syes\s+\d+\s+\d+\s+\S+\s+0x\w+\s+\w+\s+\w+\s+\d+\s+4\s+(\S+)\s", line)
+    if found or old:
+        db = float(found.group(1)) if found else slider + float(old.group(1))
+        print(f"{db:g}")
+        sys.exit(not low <= db <= high)
 sys.exit("не прочиталось")
 PY
 ) && pass "$1: $db дБ" || fail "$1: ${db:-не прочиталось} дБ, ждали от $2 до $3"
@@ -149,11 +156,12 @@ tap_text() { # по тексту или описанию
   S input tap $at
 }
 
-# «Не беспокоить»: priority или off. В Android 10 такой команды ещё нет, нажимаем плитку в шторке.
+# «Не беспокоить»: priority или off. До Android 11 такой команды ещё нет, нажимаем плитку в шторке.
 set_dnd() {
   if ((API >= 30)); then S cmd notification set_dnd "$1" >/dev/null 2>&1; return; fi
   S cmd statusbar expand-settings; sleep 2
-  tap_text "desc:Do Not Disturb*"; sleep 1
+  # В Android 9 она называется иначе. Точка нужна: без неё так же подписан и значок в строке состояния.
+  tap_text "desc:Do Not Disturb*" || tap_text "desc:Do not disturb.*"; sleep 1
   S cmd statusbar collapse; sleep 1
 }
 

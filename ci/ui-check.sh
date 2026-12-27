@@ -290,7 +290,7 @@ if ((API >= 30)); then
   S cmd notification set_dnd off >/dev/null 2>&1; sleep 3
   check_gone "режим выключили: предупреждение пропало" "Будильник заглушён. Исправить"
 else
-  note "НЕ ПРОВЕРЕНО: команды для полной тишины в Android 10 нет"
+  note "НЕ ПРОВЕРЕНО: команды для полной тишины до Android 11 нет"
 fi
 
 say ""
