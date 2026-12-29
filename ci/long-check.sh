@@ -288,7 +288,7 @@ life)
   S settings put secure screensaver_enabled 1 >/dev/null
   arm 60
   S am start -n com.android.systemui/.Somnambulator >/dev/null 2>&1
-  wait_for 10 dreaming || S cmd dreams start-dreaming >/dev/null 2>&1 # с Android 14 первый способ не действует
+  wait_for 10 dreaming || S cmd dreams start-dreaming >/dev/null 2>&1 # с Android 13 первый способ не действует
   if wait_for 20 dreaming; then
     shot dream
     if expect_alarm dream-ring 90; then
@@ -327,10 +327,11 @@ life)
   arm 90
   S input keyevent KEYCODE_APP_SWITCH; sleep 4
   shot recents
-  for turn in 1 2 3; do # короткий взмах эмулятор теряет, поэтому карточку ведём до самого верха
-    S input swipe $((W / 2)) $((H * 62 / 100)) $((W / 2)) $((H * 2 / 100)) 1000; sleep 3
-    in_recents || break
-  done
+  S input swipe $((W / 2)) $((H * 62 / 100)) $((W / 2)) $((H * 2 / 100)) 1000; sleep 3
+  if in_recents; then # взмах эмулятор часто теряет, тогда «Clear all» слева от карточки: убирает она так же
+    S input swipe $((W * 20 / 100)) $((H / 2)) $((W * 85 / 100)) $((H / 2)) 600; sleep 3
+    S input tap $((W * 19 / 100)) $((H * 48 / 100)); sleep 3
+  fi
   if in_recents; then note "НЕ ПРОВЕРЕНО: смахнуть не вышло"; else pass "среди недавних его больше нет"; fi
   home; lock
   if expect_alarm swiped 120; then
