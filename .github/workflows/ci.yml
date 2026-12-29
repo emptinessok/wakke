@@ -237,16 +237,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: # временно: сначала самые долгие
-          - { case: night, api: 36 }
-          - { case: music, api: 29 }
-          - { case: music, api: 33 }
-          - { case: music, api: 36 }
-          - { case: music, api: "37.0" }
-          - { case: reboot, api: 30 }
-          - { case: reboot, api: 34 }
-          - { case: reboot, api: 36 }
-          - { case: reboot, api: "37.0" }
+        case: [hour, life] # временно: остальные идут прошлым прогоном
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
