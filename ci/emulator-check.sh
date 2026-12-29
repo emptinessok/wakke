@@ -183,7 +183,7 @@ if expect_alarm in-use 60; then
   S input keyevent KEYCODE_SLEEP
   lit_ring_screen() { screen_on && ring_screen; }
   expect "экран сигнала открылся сам" wait_for 25 lit_ring_screen # Android 14 его не открывает, см. RingService.reopen
-  shot in-use-locked
+  sleep 2; shot in-use-locked
   dismiss_by_sun
 fi
 debug STOP; unlock

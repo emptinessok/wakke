@@ -17,7 +17,7 @@ permissions:
   actions: read # узнать, проходил ли этот коммит проверки раньше
 
 concurrency:
-  group: ci-${{ github.ref }}
+  group: ci-${{ github.ref }}-${{ github.run_id }} # временно: чтобы прогоны шли разом
   cancel-in-progress: true
 
 defaults:
@@ -226,18 +226,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [hour, life]
+        case: [life]
         api: *versions
-        include: # эти по два часа и дольше, поэтому не на всех версиях
-          - { case: night, api: 36 }
-          - { case: music, api: 29 }
-          - { case: music, api: 33 }
-          - { case: music, api: 36 }
-          - { case: music, api: "37.0" }
-          - { case: reboot, api: 30 }
+        include: # временно: в 1.7.1 поменялся только Android 14, долгие случаи заново только на нём
+          - { case: hour, api: 34 }
+          - { case: music, api: 34 }
           - { case: reboot, api: 34 }
-          - { case: reboot, api: 36 }
-          - { case: reboot, api: "37.0" }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -289,7 +283,7 @@ jobs:
           echo "$GITHUB_SHA" > commit.txt
           target=refs/heads/ci-results
           if [[ $GITHUB_REF != refs/heads/main ]]; then
-            target=refs/ci/$GITHUB_REF_NAME
+            target=refs/ci/$GITHUB_REF_NAME-$GITHUB_RUN_ID # временно: прогоны идут разом
             # Отладочные сборки нужны только эмулятору, и он их уже получил.
             find . -name '*.apk' ! -name smena.apk -delete
           fi

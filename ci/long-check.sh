@@ -319,7 +319,7 @@ life)
       S am force-stop "$other"; sleep 3
       expect "«Часы» выключили, а Wakke звонит дальше" playing
       expect "и экран сигнала открылся сам" wait_for 25 ring_screen
-      shot "two-apps$lag-after"
+      sleep 2; shot "two-apps$lag-after"
       dismiss_by_sun
     fi
     debug STOP; unlock
