@@ -11,8 +11,8 @@ android {
         applicationId = "io.github.emptinessok.smena"
         minSdk = 26
         targetSdk = 36
-        versionCode = 13
-        versionName = "1.7"
+        versionCode = 14
+        versionName = "1.7.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

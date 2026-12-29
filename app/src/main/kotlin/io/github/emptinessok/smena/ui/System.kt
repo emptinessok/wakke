@@ -65,7 +65,6 @@ data class Reliability(
     val notifications: Boolean,
     /** Уведомление о звонке не выключили отдельно от остальных. */
     val ringNotification: Boolean,
-    /** Разрешено ли открывать сигнал поверх экрана блокировки (Android 14+). */
     val fullScreen: Boolean,
     val exactAlarms: Boolean,
     /** «Не беспокоить» сейчас глушит и будильники. */
@@ -112,8 +111,7 @@ fun readReliability(context: Context): Reliability {
     return Reliability(
         notifications = notifications.areNotificationsEnabled(),
         ringNotification = Notifications.ringAllowed(context),
-        fullScreen = Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE ||
-            notifications.canUseFullScreenIntent(),
+        fullScreen = Notifications.screenAllowed(context),
         exactAlarms = Scheduler.canScheduleExact(context),
         silenced = alarmsSilenced(notifications),
         unrestrictedBattery = context.getSystemService(PowerManager::class.java)

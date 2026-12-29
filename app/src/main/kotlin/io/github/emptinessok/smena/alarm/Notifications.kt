@@ -25,9 +25,9 @@ import java.time.LocalTime
 object Notifications {
     /**
      * У каждого запуска приложения свой. Упало оно посреди звонка: Android сам вернёт прежнее уведомление,
-     * тихое, а экран звонка откроет только по новому.
+     * тихое, а экран звонка откроет только по новому. Меняет его и [renewRinging].
      */
-    private val RING_ID = Process.myPid()
+    private var ringId = Process.myPid()
     private const val SNOOZED_ID = 2
     private const val MISSED_ID = 3
     private const val FALLBACK_ID = 4
@@ -68,8 +68,12 @@ object Notifications {
             it == null || it.importance >= NotificationManager.IMPORTANCE_HIGH
         }
 
+    /** Разрешено ли открывать сигнал поверх экрана блокировки (Android 14+). */
+    fun screenAllowed(context: Context): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE || manager(context).canUseFullScreenIntent()
+
     /** У тихой музыки свой номер: тогда уведомление звонка новое, и Android откроет по нему экран. */
-    fun id(ringing: Ringing): Int = if (ringing.until == null) RING_ID else MUSIC_ID
+    fun id(ringing: Ringing): Int = if (ringing.until == null) ringId else MUSIC_ID
 
     /** quiet: экран сигнала уже открыт, уведомление остаётся только в шторке. */
     fun ringing(context: Context, ringing: Ringing, quiet: Boolean = false): Notification {
@@ -123,6 +127,12 @@ object Notifications {
     /** Меняет уведомление идущего сигнала, не трогая звук. */
     fun updateRinging(context: Context, ringing: Ringing, quiet: Boolean) {
         manager(context).notify(id(ringing), this.ringing(context, ringing, quiet))
+    }
+
+    /** Следующее уведомление звонка будет для Android новым, и экран по нему он откроет ещё раз. */
+    fun renewRinging(context: Context) {
+        manager(context).cancel(ringId)
+        ringId = -ringId
     }
 
     /** Уведомление звонка, показанное без службы (см. RingService.show), и его сводку система вместе с ней не уберёт. */

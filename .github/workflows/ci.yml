@@ -87,7 +87,7 @@ jobs:
           cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/out/apk/smena-old-debug.apk"
           cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/out/apk/smena-old.apk"
         env:
-          OLD_VERSION: 092ece6212e16182e8fc47b70761f4e9fcd99fb4 # 1.6.2
+          OLD_VERSION: a36eade0cf76233f550e4844e49490e908f2b02c # временно: поверх 1.7
       - name: Собрать результаты
         if: always()
         run: |
@@ -192,13 +192,13 @@ jobs:
   release:
     name: Релизная сборка, API ${{ matrix.api }}
     needs: build
-    if: false # временно: прошла на всех версиях
+    if: needs.build.outputs.release == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        api: &versions [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
+        api: [29, 33, 36, "37.0"] # временно
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -237,7 +237,7 @@ jobs:
       fail-fast: false
       matrix:
         case: [life] # временно
-        api: *versions
+        api: [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7

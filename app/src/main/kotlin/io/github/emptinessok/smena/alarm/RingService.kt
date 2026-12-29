@@ -1,6 +1,7 @@
 package io.github.emptinessok.smena.alarm
 
 import android.app.ActivityManager
+import android.app.KeyguardManager
 import android.app.Service
 import android.content.ComponentName
 import android.content.Context
@@ -130,6 +131,7 @@ class RingService : Service() {
         val ringing = next.copy(volume = maxOf(next.volume, current?.volume ?: 0))
         // Второй будильник, пока открыт экран первого: всплывать поверх него незачем.
         val quiet = screensShown > 0 && current != null
+        opened = screensShown > 0
         // Сначала состояние: экран сигнала может открыться прямо из уведомления.
         state.value = ringing
         // Не далось уведомление: звук важнее, звоним без него.
@@ -146,6 +148,7 @@ class RingService : Service() {
             it.start(ringing.sound, ringing.volume, settings.copy(rampSeconds = ramp), alreadyRinging = current != null)
         }
         handler.postDelayed({ timeout() }, settings.ringMinutes * 60_000L)
+        handler.postDelayed({ reopen(ringing) }, REOPEN_MILLIS)
         Log.i(TAG, "ringing")
         // Первый так и не выключили, а его экран уже занят вторым.
         if (current != null && current.alarmId != next.alarmId) {
@@ -158,6 +161,19 @@ class RingService : Service() {
     private fun backUp(ringing: Ringing) {
         Alarms.backUp(this, ringing)
         handler.postDelayed({ backUp(ringing) }, BACKUP_MILLIS)
+    }
+
+    /**
+     * Экран сигнала не открылся: первым успел чужой будильник. Пока его экран стоит поверх блокировки,
+     * Android показывает только наше уведомление. Когда тот закроют, новое откроет и наш экран.
+     */
+    private fun reopen(ringing: Ringing) {
+        if (opened) return
+        if (getSystemService(KeyguardManager::class.java).isKeyguardLocked && Notifications.screenAllowed(this)) {
+            Notifications.renewRinging(this)
+            runCatching { show(ringing) }.onFailure { Log.e(TAG, "cannot show the ring", it) }
+        }
+        handler.postDelayed({ reopen(ringing) }, REOPEN_MILLIS)
     }
 
     private fun snooze() {
@@ -245,6 +261,7 @@ class RingService : Service() {
         private const val EXTRA_UNTIL = "until"
         private const val LATE_MILLIS = 5_000L
         private const val BACKUP_MILLIS = 60 * 1000L
+        private const val REOPEN_MILLIS = 10_000L
 
         private val state = MutableStateFlow<Ringing?>(null)
 
@@ -257,6 +274,9 @@ class RingService : Service() {
 
         private var screensShown = 0
 
+        /** Экран этого звонка уже открывался. */
+        private var opened = false
+
         /**
          * Экран сигнала показался или скрылся. Пока он перед глазами, всплывающее уведомление о том же
          * сигнале только закрывает время. Ушли с экрана, не выключив, — оно снова на виду.
@@ -264,6 +284,7 @@ class RingService : Service() {
         fun onRingScreen(context: Context, shown: Boolean, recreating: Boolean = false) {
             // Счётчик, а не флажок: новый экран может появиться раньше, чем старый доложит, что скрылся.
             screensShown += if (shown) 1 else -1
+            if (shown) opened = true
             val ringing = state.value ?: return
             // Экран пересоздаётся (смена темы, шрифта) или дисплей гаснет: напоминать о себе незачем.
             val dark = !context.getSystemService(PowerManager::class.java).isInteractive
