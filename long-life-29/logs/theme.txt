@@ -1,0 +1,488 @@
+--------- beginning of main
+         1827551577.791  5893  5893 I Smena   : debug arm 1827551607
+         1827551577.795  5893  5893 I Smena   : armed 2027-11-30T05:13:27Z
+--------- beginning of system
+         1827551577.795  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1827551577.796  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1827551577.796  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Nov 30 05:12:57 UTC 2027 (1827551577796), nextUserAlarmTime=Tue Nov 30 05:13:27 UTC 2027 (1827551607000)
+         1827551577.796  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1827551577.797  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1827551577.797  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Nov 30 07:00:00 UTC 2027 (1827558000000), in +1h47m2s204ms, now=Tue Nov 30 05:12:57 UTC 2027 (1827551577796)
+         1827551577.802  2074  2074 D KeyguardClockSwitch: Updating clock: 512
+         1827551577.916  1787  1787 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+         1827551578.216  1804  1804 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+         1827551578.289  2057 12390 W LogUtils: [Places]: ?: Failed to download inference model weights SLS
+         1827551578.289  2057 12390 W LogUtils: ckdr: UNAVAILABLE
+         1827551578.289  2057 12390 W LogUtils: 	at ckdq.c(:com.google.android.gms@202414023@20.24.14 (040800-319035315):3)
+         1827551578.289  2057 12390 W LogUtils: 	at sjo.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):57)
+         1827551578.289  2057 12390 W LogUtils: 	at bjxj.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.289  2057 12390 W LogUtils: 	at bjvu.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+         1827551578.289  2057 12390 W LogUtils: 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+         1827551578.289  2057 12390 W LogUtils: 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+         1827551578.289  2057 12390 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827551578.289  2057 12390 W LogUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827551578.289  2057 12390 W LogUtils: 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.289  2057 12390 W LogUtils: 	at java.lang.Thread.run(Thread.java:919)
+         1827551578.289  2057 12390 W LogUtils: Caused by: java.net.ConnectException: failed to connect to semanticlocation-pa.googleapis.com/2001:4860:4846:400:: (port 443) from /:: (port 45802): connect failed: ENETUNREACH (Network is unreachable)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.IoBridge.connect(IoBridge.java:143)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.Socket.connect(Socket.java:621)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.Socket.connect(Socket.java:570)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.Socket.<init>(Socket.java:450)
+         1827551578.289  2057 12390 W LogUtils: 	at java.net.Socket.<init>(Socket.java:250)
+         1827551578.289  2057 12390 W LogUtils: 	at javax.net.DefaultSocketFactory.createSocket(SocketFactory.java:285)
+         1827551578.289  2057 12390 W LogUtils: 	at ckoz.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):4)
+         1827551578.289  2057 12390 W LogUtils: 	at cknl.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.289  2057 12390 W LogUtils: 	... 6 more
+         1827551578.289  2057 12390 W LogUtils: Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.Linux.connect(Native Method)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.ForwardingOs.connect(ForwardingOs.java:95)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:136)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.ForwardingOs.connect(ForwardingOs.java:95)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:157)
+         1827551578.289  2057 12390 W LogUtils: 	at libcore.io.IoBridge.connect(IoBridge.java:135)
+         1827551578.289  2057 12390 W LogUtils: 	... 18 more
+         1827551578.289  2057 12390 W LogUtils: 
+         1827551578.289  2057 12390 W LogUtils: [CONTEXT service_id=253 ]
+         1827551578.290  2057 12390 W PlacesLogger: [PlaceInferenceEngine]: Failed to download model weights. Status code: 7 [CONTEXT service_id=253 ]
+         1827551578.314  2057 12392 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551578.334  2057 12393 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.334  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.334  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.347  2057 11825 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551578.351 12413 12413 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+         1827551578.354 12413 12413 I AndroidRuntime: Using default boot image
+         1827551578.354 12413 12413 I AndroidRuntime: Leaving lock profiling enabled
+         1827551578.366 12413 12413 I app_process: Core platform API reporting enabled, enforcing=false
+         1827551578.402  1910  1935 E memtrack: Couldn't load memtrack module
+         1827551578.402  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
+         1827551578.472 12413 12413 D ICU     : Time zone APEX file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+         1827551578.479 12413 12413 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+         1827551578.480 12413 12413 I app_process: The ClassLoaderContext is a special shared library.
+         1827551578.499 12413 12413 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+         1827551578.508 12413 12413 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+         1827551578.525  1910  2732 I WindowManager: sleepRelease() calling goToSleep(GO_TO_SLEEP_REASON_SLEEP_BUTTON)
+         1827551578.525  1910  2732 I PowerManagerService: Going to sleep due to sleep_button (uid 1000)...
+         1827551578.526  1910  1945 I PowerManagerService: Sleeping (uid 1000)...
+         1827551578.526 12413 12413 D AndroidRuntime: Shutting down VM
+         1827551578.529  1910  1910 W UsageStatsService: Event reported without a package name, eventType:16
+         1827551578.598  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.598  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.598  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.601  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551578.607  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551578.644  1732 12257 D AF::TrackHandle: OpPlayAudio: track:115 usage:13 not muted
+         1827551578.645  2074  2212 I AudioTrack: createTrack_l(80): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 9989
+         1827551578.650  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31380460 , only wrote 31380314
+         1827551578.686  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1827551578.719  1910  1945 E EGL_emulation: eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+         1827551578.719  1910  1945 E EGL_emulation: tid 1945: eglQueryContext(1903): error 0x3004 (EGL_BAD_ATTRIBUTE)
+         1827551578.720  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551578.748  2057 11825 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.748  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.748  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.752  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551578.800  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551578.835  2057 12393 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.835  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.836  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.872  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551578.881  2057 11135 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.882  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.882  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.883  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551578.919  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551578.927  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551578.942  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551578.942  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551578.943  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551578.983  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551579.000  2057 12393 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551579.000  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551579.000  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551579.021  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551579.057  2057 11135 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551579.057  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551579.057  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551579.074  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551579.361  1910  1945 I chatty  : uid=1000(system) PowerManagerSer identical 6 lines
+         1827551579.392  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551579.442  1910  1945 I DisplayPowerController: Blocking screen off
+         1827551579.442  1910  1945 I DisplayPowerController: Unblocked screen off after 1 ms
+         1827551579.444  1910  1945 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+         1827551579.458  2559  2997 D EGL_emulation: eglMakeCurrent: 0x7eedd1a177e0: ver 3 0 (tinfo 0x7eee1d784640)
+         1827551579.460  1910  1945 D EGL_emulation: eglMakeCurrent: 0x7eedbd570080: ver 3 0 (tinfo 0x7eedbd4b26a0)
+         1827551579.464  1910  1945 E Surface : getSlotFromBufferLocked: unknown buffer: 0x0
+         1827551579.464  1910  1945 V DisplayPowerController: Brightness [0] reason changing to: 'screen_off', previous reason: 'manual'.
+         1827551579.465  1910  1930 I DisplayManagerService: Display device changed state: "Built-in Screen", OFF
+         1827551579.465  1736  1736 D SurfaceFlinger: Setting power mode 0 on display 0
+         1827551579.470  1736  1736 D SurfaceFlinger: Finished setting power mode 0 on display 0
+         1827551579.475  2970  3135 I MicroDetector: Keeping mic open: false
+         1827551579.476  2970 11786 I DeviceStateChecker: DeviceStateChecker cancelled
+         1827551579.476  2970 12015 I AudioController: internalShutdown
+         1827551579.476  2970 11785 I MicroRecognitionRunner: Stopping hotword detection.
+         1827551579.497  2970 12015 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+         1827551579.497  2970 12015 E AudioSource: Stop listening is called on already closed AudioSource
+         1827551579.502  2970 11787 I MicroRecognitionRunner: Detection finished
+         1827551579.505  1910  1930 W UsageStatsService: Event reported without a package name, eventType:17
+         1827551579.517  2970 11785 I PBSessionCacheImpl: Deleted sessionId[86994992478] from persistence.
+         1827551579.525  2970  3189 D EGL_emulation: eglMakeCurrent: 0xd651b860: ver 3 0 (tinfo 0xd650fea0)
+         1827551579.530  2970 11788 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+         1827551579.531  2970  3135 W SearchServiceCore: Abort, client detached.
+         1827551579.535  2074  2074 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1827551579.543  2074  2074 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1827551579.544  2074  2074 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1827551579.545  2074  2074 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(true)
+         1827551579.546  2074  2074 D KeyguardClockSwitch: Updating clock: 512
+         1827551579.550  2074  2074 D StatusBar: disable<e i a s b H!R!c s > disable2<q i n >
+         1827551579.552  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1827551579.558  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551579.558  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551579.561  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1827551579.562  2074  2074 W View    : requestLayout() improperly called by com.android.systemui.statusbar.notification.stack.NotificationStackScrollLayout{d082deb V.ED..... ......ID 0,0-1080,2190 #7f0a02c5 app:id/notification_stack_scroller} during layout: running second layout pass
+         1827551579.562  2074  2074 W View    : requestLayout() improperly called by com.android.keyguard.CarrierText{fb88b78 V.ED..... ......ID 42,0-732,105 #7f0a01f7 app:id/keyguard_carrier_text} during layout: running second layout pass
+         1827551579.566  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551579.591  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551579.629  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551579.640  2510  2510 I DeviceStatusMonitor: onReceive() : Action = android.intent.action.SCREEN_OFF
+         1827551580.035  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.035  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.035  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.060  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.060  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.060  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.082  2057 11825 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.082  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.082  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.107  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.107  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.107  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.142  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.142  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.142  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.164  2057 11825 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.164  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.164  2057 11825 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.187  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.187  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.187  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.210  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551580.210  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551580.210  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551580.214  1910  6070 D WificondControl: Scan result ready event
+         1827551582.023  1672  1743 W audio_hw_generic: Not supplying enough data to HAL, expected position 31676759 , only wrote 31529039
+         1827551582.661  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.661  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.661  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.684  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.684  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.684  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.706  2057 12393 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.706  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.706  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.728  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.728  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.728  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.751  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.751  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.751  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.778  2057 12393 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.778  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.778  2057 12393 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.812  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.812  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.812  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551582.835  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551582.835  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551582.835  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551584.574  2057 11825 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551584.576  2057 11135 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551584.586  2057 12390 I LogUtils: [Places]: ?: PlacesBleScanner stop() [CONTEXT service_id=253 ]
+         1827551584.586  2057  2057 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+         1827551584.586  2057  2057 I BeaconBle: Scan canceled successfully. [CONTEXT service_id=111 ]
+         1827551584.591  2057 12390 I PlacesLogger: [PlaceInferenceEngine]: [anon] Changed inference mode: 0 [CONTEXT service_id=253 ]
+         1827551584.593  2057  3403 W GCoreFlp: No location to return for getLastLocation()
+         1827551584.615  2057 12392 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551584.616  2057 12388 I LogUtils: [Places]: ?: Couldn't find platform key file. [CONTEXT service_id=253 ]
+         1827551584.656  2057  2057 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_BY_PENDING_INTENT pendingIntent=PendingIntent[creatorPackage=com.google.android.gms], packageName=com.google.android.gms]
+         1827551584.801  1910  4912 E memtrack: Couldn't load memtrack module
+         1827551584.801  1910  4912 W android.os.Debug: failed to get memory consumption info: -1
+         1827551586.583  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.583  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.583  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.606  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.606  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.606  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.629  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.629  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.629  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.651  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.651  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.651  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.675  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.675  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.675  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.701  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.701  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.701  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.726  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.726  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.726  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551586.747  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551586.747  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551586.747  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551589.535  2970  3135 I WorkerManager: dispose()
+         1827551589.535  2970  3135 W ThreadPoolDumper: Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+         1827551589.590  2057  2057 I BeaconBle: Scan : No clients left, canceling alarm. [CONTEXT service_id=111 ]
+         1827551593.581  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.581  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.582  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.605  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.605  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.605  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.631  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.631  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.631  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.653  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.653  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.653  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.675  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.675  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.675  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.700  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.700  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.700  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.729  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.729  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.729  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551593.753  2057 12389 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551593.753  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551593.753  2057 12389 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551599.606  1910  1935 E memtrack: Couldn't load memtrack module
+         1827551599.606  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
+         1827551599.608  1910  1935 E memtrack: Couldn't load memtrack module
+         1827551599.608  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
+         1827551602.147  2057 11135 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.147  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.147  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.168  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.168  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.168  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.194  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.194  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.194  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.215  2057 11135 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.215  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.215  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.237  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.237  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.237  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.279  2057 12392 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.279  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.279  2057 12392 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.300  2057 11135 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.300  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.300  2057 11135 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551602.333  2057 12388 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+         1827551602.333  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+         1827551602.333  2057 12388 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+         1827551607.005  1910  1936 I ActivityManager: Killing 8816:com.google.android.apps.photos/u0a144 (adj 985): empty #17
+         1827551607.011  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.013  5893  5893 I Smena   : fired 2027-11-30T05:13:27Z
+         1827551607.019  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1827551607.021  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1827551607.021  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Nov 30 05:13:27 UTC 2027 (1827551607000)}], now=Tue Nov 30 05:13:27 UTC 2027 (1827551607021), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1827551607.021  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1827551607.022  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Nov 30 07:00:00 UTC 2027 (1827558000000), in +1h46m32s979ms, now=Tue Nov 30 05:13:27 UTC 2027 (1827551607021)
+         1827551607.027  5893  5893 I Smena   : nothing to arm
+         1827551607.032  2241 12472 I Authzen : [DeviceStateSyncManager] The server is in sync with current state. Nothing to do
+         1827551607.039  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1827551607.040  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.041  5893  5893 I Smena   : armed 2027-11-30T05:15:17Z
+         1827551607.042  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1827551607.042  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1827551607.042  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Nov 30 05:13:27 UTC 2027 (1827551607042), nextUserAlarmTime=Tue Nov 30 05:15:17 UTC 2027 (1827551717000)
+         1827551607.042  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1827551607.043  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Nov 30 07:00:00 UTC 2027 (1827558000000), in +1h46m32s958ms, now=Tue Nov 30 05:13:27 UTC 2027 (1827551607042)
+         1827551607.044  1666  1666 I Zygote  : Process 8816 exited due to signal 9 (Killed)
+         1827551607.049  1910  1938 I libprocessgroup: Successfully killed process cgroup uid 10144 pid 8816 in 43ms
+         1827551607.067  2074  2262 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1827551607.068  1910  2917 I MediaFocusControl: requestAudioFocus() from uid/pid 10146/5893 clientId=android.media.AudioManager@aaac246 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1827551607.070  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1827551607.075  1776  3345 D NuPlayerDriver: NuPlayerDriver(0xe87a3180) created, clientPid(5893)
+         1827551607.076  1776  3345 I Codec2Client: Creating a Codec2 client to service "software"
+         1827551607.076  1776  3345 I Codec2Client: Client to Codec2 service "software" created
+         1827551607.077  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.078  1776 12478 D GenericSource: FileSource remote
+         1827551607.083  1776 12477 I GenericSource: start
+         1827551607.083  5893  5893 I Smena   : playing builtin rassvet at 0.3162278
+         1827551607.083  5893  5893 I Smena   : ringing
+         1827551607.090  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1827551607.090  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Nov 30 05:15:17 UTC 2027 (1827551717000)}], now=Tue Nov 30 05:13:27 UTC 2027 (1827551607090), nextUserAlarmTime=Tue Nov 30 05:15:17 UTC 2027 (1827551717000)
+         1827551607.090  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1827551607.090  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Nov 30 07:00:00 UTC 2027 (1827558000000), in +1h46m32s910ms, now=Tue Nov 30 05:13:27 UTC 2027 (1827551607090)
+         1827551607.092  5893  5893 I Smena   : armed 2027-11-30T05:15:17Z
+         1827551607.095  1776 12482 I OMXClient: IOmx service obtained
+         1827551607.095  1781  6513 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+         1827551607.095  1781  6513 E OMXNodeInstance: setConfig(0xea23c2a0:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+         1827551607.095  1776 12482 I ACodec  : codec does not support config priority (err -2147483648)
+         1827551607.095  1781  6513 E OMXNodeInstance: getConfig(0xea23c2a0:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+         1827551607.096  1776 12482 I MediaCodec: MediaCodec will operate in async mode
+         1827551607.103  1732  7619 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000006)
+         1827551607.103  1732  7619 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+         1827551607.104  1732  7619 D AF::TrackHandle: OpPlayAudio: track:116 usage:4 not muted
+         1827551607.109  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31529094 , only wrote 31529039
+         1827551607.119  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.170  1910  2917 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10146
+         1827551607.176  5893  5893 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@498eb5d
+         1827551607.176  1910  2917 W InputReader: Device has associated, but no associated display id.
+         1827551607.176  1910  2917 I chatty  : uid=1000(system) Binder:1910_13 identical 8 lines
+         1827551607.176  1910  2917 W InputReader: Device has associated, but no associated display id.
+         1827551607.178  1910  2917 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:turnScreenOnFlag)...
+         1827551607.179  1910  1945 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+         1827551607.183  1910  1945 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1827551607.183  1910  1945 V DisplayPowerController: Brightness [102] reason changing to: 'manual', previous reason: 'screen_off'.
+         1827551607.185  1910  1910 W UsageStatsService: Event reported without a package name, eventType:15
+         1827551607.185  1736  1736 D SurfaceFlinger: Setting power mode 2 on display 0
+         1827551607.186  1736  1736 D SurfaceFlinger: Finished setting power mode 2 on display 0
+         1827551607.195  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.198  1910  1930 I DisplayManagerService: Display device changed state: "Built-in Screen", ON
+         1827551607.200  1700  1700 W EmuHWC2 : No layers, exit, buffer 0x0
+         1827551607.211  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1827551607.211  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1827551607.385  2074  2074 D KeyguardClockSwitch: Updating clock: 513
+         1827551607.388  1910  1945 I DisplayPowerController: Unblocked screen on after 209 ms
+         1827551607.403  1910  1945 W PowerManagerService: Screen on took 225 ms
+         1827551607.512  2510  2510 I DeviceStatusMonitor: onReceive() : Action = android.intent.action.SCREEN_ON
+         1827551607.575  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/volume_alarm_speaker
+         1827551607.580  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551607.637  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551607.644  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1827551607.651  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551607.739  2074  2074 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1827551607.739  1910  1935 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.RingActivity: +558ms
+         1827551607.744  2074  2074 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1827551607.793  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1827551608.089  1732  1855 D AF::Track: interceptBuffer: took 4216us to intercept 0 tracks
+         1827551608.091  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1827551608.097  1699  1699 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+         1827551608.102  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1827551608.115  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1827551608.154  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551608.212  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1827551608.291  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(20)
+         1827551608.341  2074  2074 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1827551608.360  1910  1927 W Looper  : Slow dispatch took 105ms android.fg h=android.os.Handler c=com.android.server.Watchdog$HandlerChecker@886b8 m=0
+         1827551608.362  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(11)
+         1827551608.429  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31587255 , only wrote 31587207
+         1827551608.430  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31587248 , only wrote 31587207
+         1827551608.449  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31588050 , only wrote 31587868
+         1827551608.451  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551608.465  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1827551608.480  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31589229 , only wrote 31589190
+         1827551608.496  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31589894 , only wrote 31589851
+         1827551608.527  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31591218 , only wrote 31591173
+         1827551608.555  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31592412 , only wrote 31591834
+         1827551608.609  2074  2546 D HostConnection: HostConnection::get() New Host Connection established 0x7eedce058240, tid 2546
+         1827551608.651  2074  2546 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1827551608.678  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31597255 , only wrote 31597122
+         1827551608.687  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31597550 , only wrote 31597122
+         1827551608.706  2074  2546 D EGL_emulation: eglCreateContext: 0x7eedce2f87e0: maj 3 min 0 rcv 3
+         1827551608.707  2074  2546 D EGL_emulation: eglMakeCurrent: 0x7eedce2f87e0: ver 3 0 (tinfo 0x7eedce2890e0)
+         1827551608.713  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1827551608.723  1699  1699 I chatty  : uid=1000(system) allocator@2.0-s identical 3 lines
+         1827551608.727  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1827551608.728  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551608.758  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(6)
+         1827551608.787  1732  1855 D AF::Track: interceptBuffer: took 1832us to intercept 0 tracks
+         1827551609.044  1732  1855 D AF::Track: interceptBuffer: took 1229us to intercept 0 tracks
+         1827551609.102  2074  2103 I ndroid.systemu: NativeAlloc concurrent copying GC freed 166376(4771KB) AllocSpace objects, 0(0B) LOS objects, 45% free, 7418KB/13MB, paused 17.260ms total 379.386ms
+         1827551609.134  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(4)
+         1827551609.159  2074  2342 I OpenGLRenderer: Davey! duration=1222ms; Flags=0, IntendedVsync=1538378813003, Vsync=1538828812985, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=1538841932320, AnimationStart=1538841991810, PerformTraversalsStart=1538842261980, DrawStart=1538957810240, SyncQueued=1539224546920, SyncStart=1539279104690, IssueDrawCommandsStart=1539301044120, SwapBuffers=1539620935770, FrameCompleted=1539655881150, DequeueBufferDuration=31000, QueueBufferDuration=221000, 
+         1827551609.189  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1827551609.258  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551609.319  2074  2074 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+         1827551609.371  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1827551609.375  2074  2342 I OpenGLRenderer: Davey! duration=919ms; Flags=1, IntendedVsync=1538867580495, Vsync=1539284247145, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=1539290262160, AnimationStart=1539290307430, PerformTraversalsStart=1539296041220, DrawStart=1539685355440, SyncQueued=1539685402140, SyncStart=1539769915930, IssueDrawCommandsStart=1539822441470, SwapBuffers=1539863884830, FrameCompleted=1539871997850, DequeueBufferDuration=3928000, QueueBufferDuration=244000, 
+         1827551609.383  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1827551609.845  1732  1855 D AF::Track: interceptBuffer: took 283us to intercept 0 tracks
+         1827551609.900  1732  1855 D AF::Track: interceptBuffer: took 1848us to intercept 0 tracks
+         1827551609.950  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(6)
+         1827551609.967  1732  1855 D AF::Track: interceptBuffer: took 698us to intercept 0 tracks
+         1827551609.978  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1827551610.087  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1827551610.160  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31662040 , only wrote 31661900
+         1827551610.200  1732  1855 D AF::Track: interceptBuffer: took 243us to intercept 0 tracks
+         1827551610.211  5893  5907 I ptinessok.smen: Background concurrent copying GC freed 22582(798KB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 3566KB/7133KB, paused 803us total 229.884ms
+         1827551610.489  1732  1855 D AF::Track: interceptBuffer: took 303us to intercept 0 tracks
+         1827551610.775  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31689064 , only wrote 31689001
+         1827551610.846  1732  1855 D AF::Track: interceptBuffer: took 941us to intercept 0 tracks
+         1827551610.874  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(10)
+         1827551610.996  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(14)
+         1827551611.040  1732  1855 D AF::Track: interceptBuffer: took 340us to intercept 0 tracks
+         1827551611.160  1732  1855 D AF::Track: interceptBuffer: took 232us to intercept 0 tracks
+         1827551611.197  1732  1855 D AF::Track: interceptBuffer: took 632us to intercept 0 tracks
+         1827551611.334  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31713621 , only wrote 31713458
+         1827551611.340  1910  2740 D WificondControl: Scan result ready event
+         1827551611.590  1732  1855 D AF::Track: interceptBuffer: took 6517us to intercept 0 tracks
+         1827551611.743  1732  1855 D AF::Track: interceptBuffer: took 3030us to intercept 0 tracks
+         1827551612.277  1732  1855 D AF::Track: interceptBuffer: took 383us to intercept 0 tracks
+         1827551612.425  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(2)
+         1827551612.504  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31765052 , only wrote 31765016
+         1827551612.531  1732  1855 D AF::Track: interceptBuffer: took 277us to intercept 0 tracks
+         1827551612.696  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1827551612.717  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1827551612.937  1732  1855 D AF::Track: interceptBuffer: took 603us to intercept 0 tracks
+         1827551613.060  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31789526 , only wrote 31789473
+         1827551613.090  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1827551613.452  1732  1855 D AF::Track: interceptBuffer: took 262us to intercept 0 tracks
+         1827551613.586  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31812678 , only wrote 31812608
+         1827551613.840  1732  1855 D AF::Track: interceptBuffer: took 2343us to intercept 0 tracks
+         1827551613.863  1732  1855 D AF::Track: interceptBuffer: took 1362us to intercept 0 tracks
+         1827551614.006  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31831158 , only wrote 31831116
+         1827551614.067  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(9)
+         1827551614.459  1732  1855 D AF::Track: interceptBuffer: took 242us to intercept 0 tracks
+         1827551614.635  1732  1855 D AF::Track: interceptBuffer: took 3019us to intercept 0 tracks
+         1827551614.685  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1827551614.685  1732  1855 D AF::Track: interceptBuffer: took 314us to intercept 0 tracks
+         1827551614.724  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(9)
+         1827551614.822  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(13)
+         1827551615.085  1732  1855 D AF::Track: interceptBuffer: took 237us to intercept 0 tracks
+         1827551615.184  1732  1855 D AF::Track: interceptBuffer: took 945us to intercept 0 tracks
+         1827551615.549  1732  1855 D AF::Track: interceptBuffer: took 278us to intercept 0 tracks
+         1827551615.573  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(3)
+         1827551615.757  1732  1855 D AF::Track: interceptBuffer: took 2985us to intercept 0 tracks
+         1827551615.784  1732  1855 D AF::Track: interceptBuffer: took 316us to intercept 0 tracks
+         1827551615.975  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31917911 , only wrote 31917707
+         1827551616.170  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31926309 , only wrote 31926300
+         1827551616.185  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31926962 , only wrote 31926961
+         1827551616.239  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(4)
+         1827551616.314  1732  1855 D AF::Track: interceptBuffer: took 214us to intercept 0 tracks
+         1827551616.493  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1827551616.538  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31942533 , only wrote 31942164
+         1827551616.538  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31942175 , only wrote 31942164
+         1827551616.553  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31942827 , only wrote 31942825
+         1827551616.559  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1827551616.559 12508 12508 W Gralloc3: mapper 3.x is not supported
+         1827551616.564 12508 12508 D HostConnection: createUnique: call
+         1827551616.565 12508 12508 D HostConnection: HostConnection::get() New Host Connection established 0x798afea7c5a0, tid 12508
+         1827551616.581 12508 12508 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1827551616.586 12508 12508 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1827551616.586 12508 12508 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60b000 size 0x2000
+         1827551616.620  1776 12480 D AudioTrack: stop(89): called with 423360 frames delivered
+         1827551616.621  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(30)
+         1827551616.695 12508 12508 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+         1827551616.695 12508 12508 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec28000 size 0x9e5000
+         1827551616.750  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31951496 , only wrote 31951418
+         1827551616.765  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31952108 , only wrote 31952079
+         1827551616.862  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(5)
+         1827551616.886  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1827551617.068  1776 12480 D AudioTrack: getTimestamp_l(89): device stall time corrected using current time 1547564514250
+         1827551617.163  1910  2740 E VibratorService: vibratorOff command failed (1).
+         1827551617.170  1910 12510 E VibratorService: vibratorOn command failed (1).
+         1827551617.385  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31979390 , only wrote 31979180
+         1827551617.385  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 31979196 , only wrote 31979180

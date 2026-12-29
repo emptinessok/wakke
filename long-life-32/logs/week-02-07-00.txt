@@ -1,0 +1,672 @@
+--------- beginning of system
+         1801551585.000   544   644 E LazyAlarmStore: Removed TIME_TICK alarm
+         1801551585.001   544   585 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1801551585.002   544   544 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1801551585.005   544   544 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1801551585.006   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585005), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.006   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.007   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s995ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585005)
+         1801551585.008   544  2484 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551585.009   544  2484 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551585.009   544   584 I UsageStatsService: User[0] Time changed in by 3565 seconds
+         1801551585.009   544   584 I UsageStatsService: User[0] Flushing usage stats to disk
+         1801551585.011   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@9e26ab5
+         1801551585.015   544   584 I UsageStatsDatabase: Time changed by +59m25s669ms. files deleted: 0 files moved: 5
+         1801551585.016   544   584 I UsageStatsService: User[0] Rollover scheduled @ 2027-03-08 18:48:17(1804531697538)
+--------- beginning of main
+         1801551585.025  1442  1507 W UsageSyncManager: Last (TimeDelta{wallTime=2027-02-02T05:59:45.038Z, elapsedSinceBoot=PT2M53.717S}, boot count 1) and current (TimeDelta{wallTime=2027-02-02T06:59:45.022Z, elapsedSinceBoot=PT3M28.031S}, boot count 1) deltas are different. Increase event shift by PT59M25.67S.
+         1801551585.028  1442  1507 W UsageSyncManager: Deferring shifting events by PT829H48M17.325S
+         1801551585.047   544  1103 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10092; uidState: RCVR; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<broadcast:1000:android.intent.action.TIME_SET,reason:,reasonCode:TIME_CHANGED,duration:20000,callingUid:1000>; targetSdkVersion:31; callerTargetSdkVersion:31; startForegroundCount:0; bindFromPackage:null]
+         1801551585.051   544  1103 W ProcessStats: Tracking association SourceState{3e0584f system/1000 BTopFgs #14318} whose proc state 2 is better than process ProcessState{d87dbdc com.google.android.gms.persistent/10103 pkg=com.google.android.gms} proc state 3 (59 skipped)
+         1801551585.052   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService}
+         1801551585.055   544   544 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801551585.057   765   765 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.google.android.apps.wellbeing|174344743|null|10092
+         1801551585.057   765   765 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.google.android.apps.wellbeing|174344743|null|10092
+         1801551585.058   765   911 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.google.android.apps.wellbeing
+         1801551585.059   544   577 D ColorDisplayService: Setting saturation level: 100
+         1801551585.063   765   911 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.google.android.apps.wellbeing
+         1801551585.064  1442  1516 W WindDownScheduler: Missing wind down pause.
+         1801551585.068   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1801551585.071  6331  6331 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1801551585.073  6331  6351 I AlarmClock: Connected Dock: null
+         1801551585.083  3856  7234 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1801551585.087  3856  7250 I AlarmManager: setExactAndAllowWhileIdle [name: RemindersNSREFRESH_TIME_REMINDERS_ALARM type: 0 triggerAtMillis: 1801612800000]
+         1801551585.089  3842  3842 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+         1801551585.090   544  2243 D CompatibilityChangeReporter: Compat change id reported: 171306433; UID 10103; state: ENABLED
+         1801551585.091  4817  4817 I Smena   : resync after android.intent.action.TIME_SET
+         1801551585.094  3856  7250 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1801551585.097   544   544 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551585.097   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585097), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.097   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.097   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s903ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585097)
+         1801551585.097  3856  7250 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1801551585.098  3856  7250 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1801551585.098  4817  4817 I Smena   : armed 2027-02-02T07:00:00Z
+         1801551585.100   765   765 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$sam$android_app_AlarmManager_OnAlarmListener$0@75cbc31
+         1801551585.101   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551585.104   544   577 D ColorDisplayService: Setting saturation level: 100
+         1801551585.104   544   577 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551585.104   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551585.104   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551585.104   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551585.106  1442  1523 W WindDownScheduler: Missing wind down pause.
+         1801551585.121   544  1104 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551585.121   544  1104 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551585.121   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1801551585.121   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@605f44d
+         1801551587.001   544   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1801551587.002   544   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1801551588.130   544   577 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801551588.130   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551588.130   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551588.130   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551590.010   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551590.011   544  1104 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10133; state: DISABLED
+         1801551590.011   544  1104 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10133; state: DISABLED
+         1801551590.011   544  1104 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10133; state: DISABLED
+         1801551590.011   544  1104 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10133; state: ENABLED
+         1801551590.011   544   586 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10133; state: ENABLED
+         1801551590.017  1813  1813 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+         1801551590.018   350   350 D Zygote  : Forked child process 7263
+         1801551590.018   544   586 I ActivityManager: Start proc 7263:com.google.android.apps.wallpaper/u0a133 for broadcast {com.google.android.apps.wallpaper/com.android.wallpaper.module.DailyLoggingAlarmReceiver}
+         1801551590.022  1813  5919 W LocationOracle: getBestLocation(): no location is available
+         1801551590.022  1813  7262 I NetworkRecognitionRnr: Using pair HTTP connection
+         1801551590.024  1813  5898 I A       : [Upload] Connected
+         1801551590.024  7263  7263 W .apps.wallpape: Unexpected CPU variant for X86 using defaults: x86_64
+         1801551590.026  1813  5898 I NetworkRecognitionRnr: Using pair HTTP connection
+         1801551590.026  1813  1813 E A       : onError
+         1801551590.026  1813  1813 E A       : com.google.android.apps.gsa.shared.speech.a.n: errorCode: 65561, engine: 2
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.staticplugins.di.a.e.a(SourceFile:3)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.s3.n.gF(SourceFile:1)
+         1801551590.026  1813  1813 E A       : 	at com.google.ce.g.a.f.f(SourceFile:2)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(SourceFile:21)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.jG(SourceFile:6)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.s3.o.d(SourceFile:15)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.s3.p.run(SourceFile:1)
+         1801551590.026  1813  1813 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+         1801551590.026  1813  1813 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(SourceFile:2)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ay.run(SourceFile:1)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ay.run(SourceFile:1)
+         1801551590.026  1813  1813 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1801551590.026  1813  1813 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1801551590.026  1813  1813 E A       : 	at java.lang.Thread.run(Thread.java:920)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.h.run(SourceFile:4)
+         1801551590.026  1813  1813 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.p: errorCode: 65586, engine: 2
+         1801551590.026  1813  1813 E A       : 	... 15 more
+         1801551590.026  1813  1813 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.l: errorCode: 401, engine: 2
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.assistant.shared.m.h.a(SourceFile:5)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.s3.producers.j.gX(SourceFile:2)
+         1801551590.026  1813  1813 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(SourceFile:15)
+         1801551590.026  1813  1813 E A       : 	... 12 more
+         1801551590.027  1813  2136 I A       : [Upload] Connected
+         1801551590.027  1813  1813 W A       : Failed to sync device settings.
+         1801551590.027  1813  1813 I A       : Retrying to sync device settings.
+         1801551590.030  1813  1937 W CronetNetworkRqstWrppr: Upload request without a content type.
+         1801551590.031  1899  1923 I adbd    : jdwp connection from 7263
+         1801551590.034  1813  1940 W CronetNetworkRqstWrppr: Upload request without a content type.
+         1801551590.037   544   821 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10133; state: DISABLED
+         1801551590.041  7263  7263 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10133; state: ENABLED
+         1801551590.046  7263  7263 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.apps.wallpaper' set to: 'default'
+         1801551590.047  7263  7263 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.apps.wallpaper: false
+         1801551590.047  7263  7263 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+         1801551590.047  7263  7263 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+         1801551590.047  7263  7263 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+         1801551590.089  7263  7263 W UnsafeUtil: platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+         1801551590.093  7263  7285 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
+         1801551590.114  3856  7234 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+         1801551590.121  3842  6713 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService started execution. cause:4 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+         1801551590.126  3842  7248 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.indexapi.OneoffRebuildIndexService finished executing. cause:4 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+         1801551590.129  1813  1813 I A       : Received index update request from Icing
+         1801551590.143  3856  7234 I GmsDebugLogger: [73] 1801
+         1801551590.144  3856  7234 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+         1801551590.144  3856  7234 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+         1801551590.148  3856  7234 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+         1801551590.148  3856  7234 I GmsDebugLogger: [83] 1 [vision.ocr]
+         1801551590.149  3856  7250 W Vision  : Request for optional module download of ocr failed. Request again.
+         1801551590.149  3856  7250 I Vision  : Schedule retrying download ocr at 213159 with backoff 80 seconds
+         1801551592.075   544  1103 D ConnectivityService: requestNetwork for uid/pid:10102/1813 activeRequest: null callbackRequest: 183 [NetworkRequest [ REQUEST id=183, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10102 RequestorUid: 10102 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+         1801551592.075   544   719 D ConnectivityService: NetReassign [183 : null → 101]
+         1801551592.076   346   409 I netd    : networkSetPermissionForNetwork(101, 0) <0.83ms>
+         1801551592.077   544   719 D ConnectivityService: reportNetworkConnectivity(100, false) by 10102
+         1801551592.077   544   719 D ConnectivityService: reportNetworkConnectivity(100, false) by 10102
+         1801551592.078   922  1812 D NetworkMonitor/100: Forcing reevaluation for UID 10102. Dns signal count: 0
+         1801551592.080   346  7295 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1801551592.080   346  7295 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.080   346  7295 D resolv  : res_nsend
+         1801551592.080   346  7295 I resolv  : resolv_cache_lookup: lookup
+         1801551592.080   346  7295 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7cca6ab58510DISCARDED)
+         1801551592.080   346  7295 I resolv  : _cache_remove_p: entry 80 removed (count=58)
+         1801551592.080   346  7295 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.080   346  7295 I resolv  : res_stats_usable_server: NS stats: S 64 + E 0 + T 0 + I 0 = 64, rtt = 16, min_samples = 8
+         1801551592.080   346  7295 I resolv  : res_stats_usable_server: success rate 100
+         1801551592.080   346  7295 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1801551592.080   346  7295 D resolv  : send_dg: new DG socket
+         1801551592.080   346  7295 I resolv  : get_timeout: using timeout of 5000 msec
+         1801551592.080   346  7295 I resolv  : retrying_poll: 56 retrying_poll
+         1801551592.080   346  7294 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1801551592.080   346  7294 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.080   346  7294 D resolv  : res_nsend
+         1801551592.080   346  7294 I resolv  : resolv_cache_lookup: lookup
+         1801551592.080   346  7294 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7cca3ab53150DISCARDED)
+         1801551592.080   346  7294 I resolv  : _cache_remove_p: entry 81 removed (count=57)
+         1801551592.080   346  7294 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.080   346  7294 I resolv  : res_stats_usable_server: NS stats: S 64 + E 0 + T 0 + I 0 = 64, rtt = 16, min_samples = 8
+         1801551592.080   346  7294 I resolv  : res_stats_usable_server: success rate 100
+         1801551592.080   346  7294 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1801551592.080   346  7294 D resolv  : send_dg: new DG socket
+         1801551592.081   346  7294 I resolv  : get_timeout: using timeout of 5000 msec
+         1801551592.081   346  7294 I resolv  : retrying_poll: 58 retrying_poll
+         1801551592.082   346  7296 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1801551592.082   346  7296 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.082   346  7296 D resolv  : res_nsend
+         1801551592.082   346  7296 I resolv  : resolv_cache_lookup: lookup
+         1801551592.082   346  7296 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7cca3ab52dd0DISCARDED)
+         1801551592.082   346  7296 I resolv  : _cache_remove_p: entry 83 removed (count=56)
+         1801551592.082   346  7296 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.082   346  7296 I resolv  : res_stats_usable_server: NS stats: S 64 + E 0 + T 0 + I 0 = 64, rtt = 16, min_samples = 8
+         1801551592.082   346  7296 I resolv  : res_stats_usable_server: success rate 100
+         1801551592.082   346  7296 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1801551592.082   346  7296 D resolv  : send_dg: new DG socket
+         1801551592.082   346  7297 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1801551592.082   346  7296 I resolv  : get_timeout: using timeout of 5000 msec
+         1801551592.082   346  7296 I resolv  : retrying_poll: 60 retrying_poll
+         1801551592.082   346  7297 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.082   346  7297 D resolv  : res_nsend
+         1801551592.082   346  7297 I resolv  : resolv_cache_lookup: lookup
+         1801551592.082   346  7297 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7cca4ab5d570DISCARDED)
+         1801551592.082   346  7297 I resolv  : _cache_remove_p: entry 82 removed (count=55)
+         1801551592.082   346  7297 I resolv  : resolv_populate_res_for_net: netid=100
+         1801551592.082   346  7297 I resolv  : res_stats_usable_server: NS stats: S 64 + E 0 + T 0 + I 0 = 64, rtt = 16, min_samples = 8
+         1801551592.082   346  7297 I resolv  : res_stats_usable_server: success rate 100
+         1801551592.082   346  7297 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1801551592.082   346  7294 I resolv  : retrying_poll: 58 retrying_poll returning 1
+         1801551592.082   346  7294 I resolv  : res_nsend: used send_dg 75 terrno: 0
+         1801551592.082   346  7294 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1801551592.082   346  7294 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 27, count = 64
+         1801551592.082   346  7294 D resolv  : res_nsend: got answer:
+         1801551592.082   346  7294 I resolv  : answer_getTTL: TTL = 115
+         1801551592.082   346  7294 I resolv  : _cache_add_p: entry 92 added (count=56)
+         1801551592.082   346  7294 I resolv  : cache_dump_mru_locked: MRU LIST (56):  92 91 90 89 88 87 86 85 84 77 76 75 74 73 72 71 70 69 68 67 66 56 57 61 60 59 58 13 14 33 34 53 52 51 50 49 48 47 46 44 43 42 41 40 39 36 35 38 37 30 29 28 27 12 11 1
+         1801551592.083   346  7297 D resolv  : send_dg: new DG socket
+         1801551592.083   346  7297 I resolv  : get_timeout: using timeout of 5000 msec
+         1801551592.083   346  7297 I resolv  : retrying_poll: 54 retrying_poll
+         1801551592.084   346  7296 I resolv  : retrying_poll: 60 retrying_poll returning 1
+         1801551592.084   346  7296 I resolv  : res_nsend: used send_dg 63 terrno: 0
+         1801551592.084   346  7296 I resolv  : res_stats_set_sample: rcode = 0, sec = 2
+         1801551592.084   346  7296 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 28, count = 64
+         1801551592.084   346  7296 D resolv  : res_nsend: got answer:
+         1801551592.084   346  7296 I resolv  : answer_getTTL: TTL = 101
+         1801551592.084   346  7296 I resolv  : _cache_add_p: entry 93 added (count=57)
+         1801551592.084   346  7296 I resolv  : cache_dump_mru_locked: MRU LIST (57):  93 92 91 90 89 88 87 86 85 84 77 76 75 74 73 72 71 70 69 68 67 66 56 57 61 60 59 58 13 14 33 34 53 52 51 50 49 48 47 46 44 43 42 41 40 39 36 35 38 37 30 29 28 27 12 11 1
+         1801551592.085   346  7297 I resolv  : retrying_poll: 54 retrying_poll returning 1
+         1801551592.085   346  7297 I resolv  : res_nsend: used send_dg 160 terrno: 0
+         1801551592.085   346  7297 I resolv  : res_stats_set_sample: rcode = 0, sec = 2
+         1801551592.085   346  7297 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 29, count = 64
+         1801551592.085   346  7297 D resolv  : res_nsend: got answer:
+         1801551592.085   346  7297 I resolv  : answer_getTTL: TTL = 44
+         1801551592.085   346  7297 I resolv  : _cache_add_p: entry 94 added (count=58)
+         1801551592.085   346  7297 I resolv  : cache_dump_mru_locked: MRU LIST (58):  94 93 92 91 90 89 88 87 86 85 84 77 76 75 74 73 72 71 70 69 68 67 66 56 57 61 60 59 58 13 14 33 34 53 52 51 50 49 48 47 46 44 43 42 41 40 39 36 35 38 37 30 29 28 27 12 11 1
+         1801551592.086   922  7293 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 7ms OK 142.251.150.120,2001:4860:4826:7800::
+         1801551592.087   346  7298 D resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+         1801551592.087   346  7298 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1801551592.087   346  7300 D resolv  : doQuery: (1, 1)
+         1801551592.087   346  7299 D resolv  : doQuery: (1, 28)
+         1801551592.087   346  7299 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1801551592.087   346  7299 D resolv  : res_nsend
+         1801551592.087   346  7299 I resolv  : resolv_cache_lookup: lookup
+         1801551592.087   346  7299 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7cca3ab53150
+         1801551592.087   346  7299 D resolv  : doQuery: rcode=0, ancount=1
+         1801551592.087   346  7300 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1801551592.087   346  7300 D resolv  : res_nsend
+         1801551592.087   346  7300 I resolv  : resolv_cache_lookup: lookup
+         1801551592.087   346  7300 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7cca3ab52dd0
+         1801551592.087   346  7300 D resolv  : doQuery: rcode=0, ancount=1
+         1801551592.104   346  7295 I resolv  : retrying_poll: 56 retrying_poll returning 1
+         1801551592.104   346  7295 I resolv  : res_nsend: used send_dg 256 terrno: 0
+         1801551592.104   346  7295 I resolv  : res_stats_set_sample: rcode = 0, sec = 24
+         1801551592.104   346  7295 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 30, count = 64
+         1801551592.104   346  7295 D resolv  : res_nsend: got answer:
+         1801551592.104   346  7295 I resolv  : answer_getTTL: TTL = 228
+         1801551592.104   346  7295 I resolv  : _cache_add_p: entry 95 added (count=59)
+         1801551592.104   346  7295 I resolv  : cache_dump_mru_locked: MRU LIST (59):  95 93 92 94 91 90 89 88 87 86 85 84 77 76 75 74 73 72 71 70 69 68 67 66 56 57 61 60 59 58 13 14 33 34 53 52 51 50 49 48 47 46 44 43 42 41 40 39 36 35 38 37 30 29 28 27 12 11 1
+         1801551592.111   922  7292 D NetworkMonitor/100: PROBE_DNS www.google.com 31ms OK 142.251.155.119,142.251.150.119,142.251.157.119,142.251.152.119,142.251.153.119,142.251.151.119,142.251.154.119,142.251.156.119,2001:4860:4829:7700::,2001:4860:482a:7700::,2001:4860:482b:7700::,2001:4860:482c:7700::,2001:4860:4828:7700::,2001:4860:482d:7700::,2001:4860:4826:7700::,2001:4860:4827:7700::
+         1801551592.111   346  7301 D resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+         1801551592.111   346  7301 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1801551592.112   346  7302 D resolv  : doQuery: (1, 28)
+         1801551592.112   346  7303 D resolv  : doQuery: (1, 1)
+         1801551592.112   346  7302 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1801551592.112   346  7303 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1801551592.112   346  7303 D resolv  : res_nsend
+         1801551592.112   346  7302 D resolv  : res_nsend
+         1801551592.112   346  7302 I resolv  : resolv_cache_lookup: lookup
+         1801551592.112   346  7303 I resolv  : resolv_cache_lookup: lookup
+         1801551592.112   346  7302 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7cca6ab58510
+         1801551592.112   346  7302 D resolv  : doQuery: rcode=0, ancount=8
+         1801551592.112   346  7303 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7cca4ab5d570
+         1801551592.112   346  7303 D resolv  : doQuery: rcode=0, ancount=8
+         1801551592.114   922  7293 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=27ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Tue, 29 Dec 2026 17:11:35 GMT], X-Android-Received-Millis=[1801551592114], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1801551592104]}
+         1801551592.636   922  7292 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=525ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Tue, 29 Dec 2026 17:11:36 GMT], X-Android-Received-Millis=[1801551592636], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1801551592624]}
+         1801551592.637   922  7291 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=559ms
+         1801551592.637   544   719 D ConnectivityService: [100 WIFI] validation passed
+         1801551600.001   544   585 I ActivityManager: Killing 790:com.google.android.permissioncontroller/u0a141 (adj 985): empty #17
+         1801551600.002   544   544 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.002   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600002), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801551600.002   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.002   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s998ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600002)
+         1801551600.003   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551600.003  6578  6578 W PeriodicJobReceiver: refresh periodic job from action=settings.intelligence.battery.action.PERIODIC_JOB_UPDATE
+         1801551600.005  6578  6578 W PeriodicJobManager: schedule next alarm job at Feb 02,2027 08:00:00
+         1801551600.006   544   587 I libprocessgroup: Successfully killed process cgroup uid 10141 pid 790 in 5ms
+         1801551600.006  4817  4817 I Smena   : fired 2027-02-02T07:00:00Z
+         1801551600.008   544   544 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.008   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600008), nextUserAlarmTime=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)
+         1801551600.008   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.008   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s992ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600008)
+         1801551600.009  4817  4817 I Smena   : armed 2027-02-03T07:00:00Z
+         1801551600.011   544   577 D ColorDisplayService: Setting saturation level: 100
+         1801551600.014   350   350 I Zygote  : Process 790 exited due to signal 9 (Killed)
+         1801551600.015   544  1103 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.emptinessok.smena; callingUid: 10149; uidState: RCVR; intent: Intent { act=io.github.emptinessok.smena.RING cmp=io.github.emptinessok.smena/.alarm.RingService (has extras) }; code:ALARM_MANAGER_WHILE_IDLE; tempAllowListReason:<broadcast:u0a149:io.github.emptinessok.smena.FIRE,reason:,reasonCode:ALARM_MANAGER_WHILE_IDLE,duration:10000,callingUid:10149>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null]
+         1801551600.017  1442  1523 W WindDownScheduler: Missing wind down pause.
+         1801551600.019  4817  4817 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.020   544   544 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.020   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600020), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.020   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.020   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s980ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600020)
+         1801551600.021   544   584 I UsageStatsService: Time changed in by 3565 seconds
+         1801551600.022  6283  6283 D BatteryBroadcastReceiver: onReceive:settings.intelligence.battery.action.FETCH_BATTERY_USAGE_DATA
+         1801551600.022  6283  6395 D BatteryUsageLoaderService: loadUsageDataSafely() in the AsyncTask
+         1801551600.023  6283  6395 W BatteryUsageLoaderService: getBatteryEntryList() returns null or empty content
+         1801551600.024  6283  6395 D BatteryUsageLoaderService: getBatteryUsageStats() in 1/ms
+         1801551600.026  6283  6395 D DatabaseUtils: sendBatteryEntryData() size=1 in 2/ms
+         1801551600.027   544   577 D ColorDisplayService: Setting saturation level: 100
+         1801551600.027   544   577 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551600.027   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551600.027   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551600.027   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551600.028   544  1002 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1801551600.030   544   544 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801551600.031   765  1042 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1801551600.031  1442  1523 W WindDownScheduler: Missing wind down pause.
+         1801551600.032   544  1103 I MediaFocusControl: requestAudioFocus() from uid/pid 10149/4817 AA=USAGE_ALARM/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@1e3e60 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1801551600.032   544  1103 I AudioService.FadeOutManager: unfadeOutUid() uid:10149
+         1801551600.033   544  1103 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.033   544  1103 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.035   765   765 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$sam$android_app_AlarmManager_OnAlarmListener$0@b1cc097
+         1801551600.036  1520  1534 W MediaProvider: Failed to fetch original file descriptor
+         1801551600.036  1520  1534 W MediaProvider: java.io.FileNotFoundException: Input file descriptor is already original
+         1801551600.036  1520  1534 W MediaProvider: 	at com.android.providers.media.MediaProvider.getOriginalMediaFormatFileDescriptor(MediaProvider.java:5822)
+         1801551600.036  1520  1534 W MediaProvider: 	at com.android.providers.media.MediaProvider.openTypedAssetFileCommon(MediaProvider.java:7279)
+         1801551600.036  1520  1534 W MediaProvider: 	at com.android.providers.media.MediaProvider.openTypedAssetFile(MediaProvider.java:7260)
+         1801551600.036  1520  1534 W MediaProvider: 	at android.content.ContentProvider$Transport.openTypedAssetFile(ContentProvider.java:548)
+         1801551600.036  1520  1534 W MediaProvider: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:327)
+         1801551600.036  1520  1534 W MediaProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1179)
+         1801551600.036  1520  1534 W MediaProvider: 	at android.os.Binder.execTransact(Binder.java:1143)
+         1801551600.036   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551600.037   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@69bc2d4
+         1801551600.037   765   765 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$sam$android_app_AlarmManager_OnAlarmListener$0@c0fea6d
+         1801551600.037   485  2804 D NuPlayerDriver: NuPlayerDriver(0x6fffe2266030) created, clientPid(4817)
+         1801551600.037   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551600.037   197   197 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+         1801551600.038   485  2804 D MediaPlayerService: OMX service is not available
+         1801551600.038   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1801551600.039   765   765 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$sam$android_app_AlarmManager_OnAlarmListener$0@c62cf33
+         1801551600.039   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551600.041   485  7320 D GenericSource: FileSource remote
+         1801551600.044  4817  4817 I Smena   : playing builtin rassvet at 0.3162278
+         1801551600.044   485  7319 I GenericSource: start
+         1801551600.045  4817  4817 I Smena   : ringing
+         1801551600.047  4817  4817 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.048   544   544 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.049   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1801551600.049   544   544 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600048), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.049   544   544 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.049   544   544 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s952ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600048)
+         1801551600.051   544  1506 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.051   544  1506 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.052   544  1002 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.052   544  1002 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.052   544  2107 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.053   544  2107 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.054   765   765 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.emptinessok.smena|4817|null|10149
+         1801551600.054   765   765 D InterruptionStateProvider: FullScreenIntent: Device is not interactive: 0|io.github.emptinessok.smena|4817|null|10149
+         1801551600.055   544  3032 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10149
+         1801551600.055   544  3032 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=15 attached=false
+         1801551600.056   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@2ec986c
+         1801551600.056   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@6ef92ca
+         1801551600.057   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@4f73c3b
+         1801551600.057   544  3032 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (188750)
+         1801551600.057   544  3032 I PowerManagerService: Powering on display group fromAsleep (groupId=0, uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1801551600.057   544  3032 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1801551600.058   544   600 I DisplayPowerController[0]: Blocking screen on until initial contents have been drawn.
+         1801551600.059   485  7324 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+         1801551600.059   544  3032 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1801551600.061   544   600 D ActivityTaskManager: awakeFromSleeping: previously pausing activity didn't pause
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   544   600 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+         1801551600.061   765   765 D InterruptionStateProvider: No alerting: recent fullscreen: 0|io.github.emptinessok.smena|4817|null|10149
+         1801551600.062   765   911 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.emptinessok.smena
+         1801551600.062   544   600 V DisplayPowerController[0]: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1801551600.063   401   401 D SurfaceFlinger: Setting power mode 2 on display 4619827259835644672
+         1801551600.063   401   401 D SurfaceFlinger: Finished setting power mode 2 on display 4619827259835644672
+         1801551600.064   544   577 D ColorDisplayService: Setting saturation level: 100
+         1801551600.064   544   577 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551600.064   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551600.064   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551600.064   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551600.065   544   577 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", ON
+         1801551600.065   544   577 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+         1801551600.065   544   652 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1801551600.065   544   652 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Device reconfigured: id=10, name='virtio_input_multi_touch_1', size 1080x2400, orientation 0, mode 1, display id 0
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.066   544   652 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.071   765   765 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$sam$android_app_AlarmManager_OnAlarmListener$0@e53f820
+         1801551600.072  1442  1516 W WindDownScheduler: Missing wind down pause.
+         1801551600.079   765   878 D EGL_emulation: app_time_stats: avg=34281.42ms min=34281.42ms max=34281.42ms count=1
+         1801551600.080   765   878 D EGL_emulation: app_time_stats: avg=34179.91ms min=34179.91ms max=34179.91ms count=1
+         1801551600.066  3842  3842 I NearbyDirect: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=49 ]
+         1801551600.082   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551600.084   485  7324 I CCodec  : setting up 'default' as default (vendor) store
+         1801551600.084   493   825 V C2Store : in init
+         1801551600.084   493   825 V C2Store : loading dll
+         1801551600.085   485  7324 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1801551600.085   485  7324 D CCodecConfig: read media type: audio/vorbis
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1801551600.085   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1801551600.086   485  7324 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1801551600.086   485  7324 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1801551600.086   485  7324 D CCodecConfig: c2 config diff is Dict {
+         1801551600.086   485  7324 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1801551600.086   485  7324 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1801551600.086   485  7324 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1801551600.086   485  7324 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1801551600.086   485  7324 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1801551600.086   485  7324 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1801551600.086   485  7324 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1801551600.086   485  7324 D CCodecConfig: }
+         1801551600.088   485  7324 D MediaCodec: flushMediametrics
+         1801551600.088   485  7324 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1801551600.088   485  7324 D CCodecConfig: no c2 equivalents for durationUs
+         1801551600.088   485  7324 D CCodecConfig: no c2 equivalents for csd-1
+         1801551600.088   485  7324 D CCodecConfig: no c2 equivalents for channel-mask
+         1801551600.088   485  7324 D CCodecConfig: no c2 equivalents for flags
+         1801551600.089   485  7324 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 86000
+         1801551600.089   485  7324 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+         1801551600.089   485  7324 W Codec2Client: query -- param skipped: index = 1107298332.
+         1801551600.089   485  7324 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1801551600.089   485  7324 D CCodec  :   int32_t bitrate = 86000
+         1801551600.089   485  7324 D CCodec  :   int32_t channel-count = 1
+         1801551600.089   485  7324 D CCodec  :   int32_t max-input-size = 32768
+         1801551600.089   485  7324 D CCodec  :   string mime = "audio/vorbis"
+         1801551600.089   485  7324 D CCodec  :   int32_t sample-rate = 44100
+         1801551600.089   485  7324 D CCodec  : }
+         1801551600.089   485  7324 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1801551600.089   485  7324 D CCodec  :   int32_t channel-count = 1
+         1801551600.089   485  7324 D CCodec  :   string mime = "audio/raw"
+         1801551600.089   485  7324 D CCodec  :   int32_t sample-rate = 44100
+         1801551600.089   485  7324 D CCodec  :   int32_t channel-mask = 1
+         1801551600.089   485  7324 D CCodec  : }
+         1801551600.089   485  7324 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1801551600.090  3842  4047 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1801551600.090  3842  4047 D BluetoothAdapter: isLeEnabled(): ON
+         1801551600.108   764  1156 E bt_btm  : system/bt/main/bte_logmsg.cc:191 LogMsg: BTM_BleObserve Observe not active
+         1801551600.117   764  1156 I bt_stack: [INFO:gatt_api.cc(1042)] GATT_Deregister gatt_if=5
+         1801551600.117  3842  4047 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
+         1801551600.117  3842  4047 D BluetoothAdapter: isLeEnabled(): ON
+         1801551600.118   764  1156 I bluetooth: system/bt/stack/gatt/gatt_api.cc:1019 GATT_Register: Allocated name:GattClient uuid:eeef0f2e-9b0b-b7e4-bdad-9ef35610aa28 gatt_if:5 eatt_support:0
+         1801551600.118  3842  4242 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1801551600.126  3842  3842 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+         1801551600.127   544  3032 D WifiNl80211Manager: Scan result ready event
+         1801551600.127   544  3032 D WifiNative: Scan result ready event
+         1801551600.152  1396  1716 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():123 onReceive() : Action = android.intent.action.SCREEN_ON
+         1801551600.155  1396  1716 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():139 updateCountryInfo(), notifyAnyway = false
+         1801551600.161  3842  5224 I NearbySharing: Screen is locked [CONTEXT service_id=194 ]
+         1801551600.162  3842  5224 I NearbySharing: Stopping scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1801551600.162  3842  5224 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+         1801551600.165  3842  5224 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+         1801551600.165  3842  5224 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+         1801551600.167  3842  5224 I NearbySharing: Stopping advertising because the screen is locked. [CONTEXT service_id=194 ]
+         1801551600.168  3842  5224 I NearbySharing: Stopping FastInitiation scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1801551600.168  3842  5224 I NearbySharing: Can't stop scanning for FastInitiation. Not scanning. [CONTEXT service_id=194 ]
+         1801551600.169  3842  5224 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1801551600.169  3842  5224 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
+         1801551600.169  3842  5224 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+         1801551600.170  3842  5224 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1801551600.176  4879  4954 I BugleRcsEngine: [74] arwd.c: Connected state: [1], networkType: [WIFI]
+         1801551600.187  4879  4954 I BugleRcsEngine: [74] arwd.c: Connected state: [1], networkType: [WIFI]
+         1801551600.188  4879  4953 I BugleRcsEngine: [73] asnb.f: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20]
+         1801551600.195   485  7324 I MediaCodec: MediaCodec will operate in async mode
+         1801551600.195   485  7323 D MediaCodec: keep callback message for reclaim
+         1801551600.204   485  7324 W Codec2Client: query -- param skipped: index = 1342179345.
+         1801551600.204   485  7324 W Codec2Client: query -- param skipped: index = 2415921170.
+         1801551600.205  4879  5191 I BugleRcsEngine: [80] asnb.f: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20]
+         1801551600.233   485  7324 D CCodecBufferChannel: [c2.android.vorbis.decoder#651] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+         1801551600.233   493   826 D BufferPoolAccessor2.0: bufferpool2 0x763f6ab6f378 : 0(0 size) total buffers - 0(0 size) used buffers - 516/520 (recycle/alloc) - 4/516 (fetch/transfer)
+         1801551600.234   493   826 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x763f6ab6f378 cached: 0/0M, 0/0% in use; allocs: 520, 99% recycled; transfers: 516, 99% unfetched
+         1801551600.234   485  6650 D BufferPoolAccessor2.0: bufferpool2 0x70000226a7b8 : 0(0 size) total buffers - 0(0 size) used buffers - 516/525 (recycle/alloc) - 10/1044 (fetch/transfer)
+         1801551600.234   485  6650 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70000226a7b8 cached: 0/0M, 0/0% in use; allocs: 525, 98% recycled; transfers: 1044, 99% unfetched
+         1801551600.234   485  7324 I CCodecBufferChannel: [c2.android.vorbis.decoder#651] Created output block pool with allocatorID 16 => poolID 29 - OK
+         1801551600.234   485  7324 D CCodecBufferChannel: [c2.android.vorbis.decoder#651] Configured output block pool ids 29 => OK
+         1801551600.236   493  7327 D SimpleC2Component: Using output block pool with poolID 29 => got 29 - 0
+         1801551600.251   397   503 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1801551600.256   397   503 D AudioFlinger: Client defaulted notificationFrames to 11224 for frameCount 22448
+         1801551600.256   397   503 D AF::TrackHandle: OpPlayAudio: track:59 usage:4 not muted
+         1801551600.274   765   878 D EGL_emulation: app_time_stats: avg=21361.13ms min=21361.13ms max=21361.13ms count=1
+         1801551600.279   765   878 D EGL_emulation: app_time_stats: avg=11351.23ms min=147.77ms max=22554.68ms count=2
+         1801551600.279   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551600.280   485  7322 D AudioTrack: getTimestamp_l(19): device stall time corrected using current time 223289419096
+         1801551600.281   544  1506 W ServiceManager: Permission failure: android.permission.HIGH_SAMPLING_RATE_SENSORS from uid=10139 pid=765
+         1801551600.281   544  1626 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.281   544  1626 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.281   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@5603d5d
+         1801551600.282   765   765 W KeyguardSliceViewCtrl: Keyguard slice not bound yet?
+         1801551600.282   765   878 D EGL_emulation: app_time_stats: avg=4242.18ms min=7.20ms max=21114.48ms count=5
+         1801551600.303   765   765 D StatusBar: Received new disable state. Old: enaihbcRso.qingr | New: enaihbcRso.qingr
+         1801551600.303   765   765 D StatusBar: Received new disable state. Old: enaihbcRso.qingr | New: enaihbcRso.qingr
+         1801551600.303   765   765 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1801551600.318   544   553 I system_server: JIT allocated 97KB for compiled code of boolean android.app.admin.IDevicePolicyManager$Stub.onTransact(int, android.os.Parcel, android.os.Parcel, int)
+         1801551600.318   544   553 I system_server: Compiler allocated 5100KB to compile boolean android.app.admin.IDevicePolicyManager$Stub.onTransact(int, android.os.Parcel, android.os.Parcel, int)
+         1801551600.345   544  1626 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.345   544  1626 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.346   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@e20f391
+         1801551600.348  3842  4242 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+         1801551600.351   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551600.424   544   600 I DisplayPowerController[0]: Unblocked screen on after 366 ms
+         1801551600.425   544   600 W PowerManagerService: Screen on took 368 ms
+         1801551600.425   544   757 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1801551600.425   544   757 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1801551600.430   765   765 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1801551600.432   765   765 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1801551600.433   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(45)
+         1801551600.480   544   585 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1801551600.484   765   765 D ProxSensor: [FalsingManager] unregistering sensor listener
+         1801551600.485   544   585 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1801551600.530   765   765 D StatusBar: Received new disable state. Old: enaihbcRso.qingr | New: enaihbcRso.qingr
+         1801551600.532   544  1626 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.532   544  1626 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.532   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@cc80def
+         1801551600.535   765   765 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1801551600.536   544  1626 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.536   544  1626 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.536   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@9899385
+         1801551600.537   544  1626 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+         1801551600.537   544  1626 W RemoteSmartspaceService: could not bind to Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } using flags 67112961
+         1801551600.537   544   544 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@4319a0b
+         1801551600.538   765   765 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801551600.539   765   765 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801551600.539   765   911 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.emptinessok.smena
+         1801551600.544   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(4)
+         1801551600.592   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551600.694   765   765 D StatusBar: Received new disable state. Old: enaihbcRso.qingr | New: enaihbcrso.qingr (r.)
+         1801551600.748   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(35)
+         1801551600.751  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3316 
+         1801551600.756  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = false, unlocked = false
+         1801551600.756  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1989 
+         1801551600.769  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551600.788   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(18)
+         1801551600.825   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551600.982   765   765 D StatusBar: Received new disable state. Old: enaihbcrso.qingr | New: enaihbcrso.qingr
+         1801551600.989   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551601.113   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551601.148   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551601.274   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(37)
+         1801551601.309   765   878 D EGL_emulation: app_time_stats: avg=171.03ms min=28.25ms max=610.29ms count=6
+--------- beginning of kernel
+         1801548035.836     0     0 I logd    : logdr: UID=0 GID=0 PID=7337 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1801551601.354   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551601.387   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(3)
+         1801548035.950     0     0 I logd    : logdr: UID=0 GID=0 PID=7340 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1801551601.535   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(22)
+         1801551601.585   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(28)
+         1801551601.615  4817  4844 D EGL_emulation: app_time_stats: avg=73.06ms min=29.25ms max=124.84ms count=15
+         1801551601.664   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551601.699   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(2)
+         1801551601.829  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551601.916   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551602.185   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551602.205   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(30)
+         1801551602.359   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(13)
+         1801551602.452   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(1)
+         1801551602.471   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551602.484   544   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1801551602.484   544   585 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1801551602.513   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(25)
+         1801551602.646  4817  4844 D EGL_emulation: app_time_stats: avg=47.23ms min=32.21ms max=72.70ms count=19
+         1801551602.715   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551602.832   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(21)
+         1801551602.869  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551603.029   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551603.069   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551603.072   544   577 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801551603.072   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551603.072   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551603.072   544   577 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551603.189   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(14)
+         1801551603.245   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(22)
+         1801551603.267   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551603.311   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(34)
+         1801551603.516   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(33)
+         1801551603.554   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551603.577   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(10)
+         1801551603.665   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(6)
+         1801551603.683  4817  4844 D EGL_emulation: app_time_stats: avg=44.94ms min=22.86ms max=71.39ms count=21
+         1801551603.843   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551603.854   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(6)
+         1801551603.911  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551603.955   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(8)
+         1801551604.109   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(18)
+         1801551604.153   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551604.241   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(8)
+         1801551604.368   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(1)
+         1801551604.419   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551604.508   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(72)
+         1801551604.631   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551604.731  4817  4844 D EGL_emulation: app_time_stats: avg=42.07ms min=27.01ms max=66.95ms count=22
+         1801551604.875   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551604.952  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551605.037   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551605.039   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551605.040   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551605.082   765   765 E BcSmartspaceCard: No tap action can be set up
+         1801551605.109   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551605.256   485  7324 D BufferPoolAccessor2.0: bufferpool2 0x7000022682b8 : 8(262144 size) total buffers - 5(163840 size) used buffers - 231/239 (recycle/alloc) - 8/474 (fetch/transfer)
+         1801551605.256   493  7327 D BufferPoolAccessor2.0: bufferpool2 0x763f6ab6f5c8 : 4(65536 size) total buffers - 1(16384 size) used buffers - 232/236 (recycle/alloc) - 4/234 (fetch/transfer)
+         1801551605.282   493   812 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1801551605.282   485  6622 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1801551605.361   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551605.641   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551605.748  4817  4844 D EGL_emulation: app_time_stats: avg=40.55ms min=22.84ms max=58.76ms count=22
+         1801551605.782   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(63)
+         1801551605.817   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(2)
+         1801551605.917   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551605.979  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551606.003   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(10)
+         1801551606.087  3842  4047 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1801551606.088  3842  4047 D BluetoothAdapter: isLeEnabled(): ON
+         1801551606.094   764  1156 I bt_stack: [INFO:gatt_api.cc(1042)] GATT_Deregister gatt_if=5
+         1801551606.095  3842  4047 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+         1801551606.095  3842  4047 D BluetoothAdapter: isLeEnabled(): ON
+         1801551606.099   764  1156 I bluetooth: system/bt/stack/gatt/gatt_api.cc:1019 GATT_Register: Allocated name:GattClient uuid:04b84cd5-b257-4586-9781-71306c54abc1 gatt_if:5 eatt_support:0
+         1801551606.099  3842  3882 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1801551606.189   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551606.189   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(5)
+         1801551606.234   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551606.367   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(4)
+         1801551606.435   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551606.479   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551606.522   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(13)
+         1801551606.707   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551606.754  4817  4844 D EGL_emulation: app_time_stats: avg=41.22ms min=25.29ms max=61.18ms count=22
+         1801551606.965   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551607.021  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551607.063  3842  7248 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+         1801551607.217   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551607.348   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(11)
+         1801551607.452   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(42)
+         1801551607.452   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551607.699   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551607.773  4817  4844 D EGL_emulation: app_time_stats: avg=44.55ms min=21.24ms max=64.59ms count=21
+         1801551607.864   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(22)
+         1801551608.010   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551608.018   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(33)
+         1801551608.023   197   197 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+         1801551608.048  7359  7360 I Gralloc4: mapper 4.x is not supported
+         1801551608.078  1396  1396 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2181 checkRepeatedly = true, unlocked = false
+         1801551608.082  7359  7360 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801551608.153   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(67)
+         1801551608.281   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551608.397   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(39)
+         1801551608.534   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(22)
+         1801551608.561   352   517 E android.hardware.audio@7.0-impl.ranchu: device/generic/goldfish/audio/stream_out.cpp:updateSourceMetadata:389 failure: Result::NOT_SUPPORTED
+         1801551608.600   397   506 D AudioFlinger: mixer(0x79b67d6bda60) throttle end: throttle time(31)
+         1801548043.323     0     0 I logd    : logdr: UID=0 GID=0 PID=7361 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

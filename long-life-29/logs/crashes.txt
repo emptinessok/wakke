@@ -1,0 +1,154 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: Process: com.google.android.music:main, PID: 15131
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: java.lang.RuntimeException: Unable to create application com.google.android.music.ui.PhoneMusicApplication: android.database.sqlite.SQLiteCantOpenDatabaseException: unknown error (code 14 SQLITE_CANTOPEN): Could not open database
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6465)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.ActivityThread.access$1300(ActivityThread.java:219)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1859)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:214)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7356)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:492)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:930)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteCantOpenDatabaseException: unknown error (code 14 SQLITE_CANTOPEN): Could not open database
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativeOpen(Native Method)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:215)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:197)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:915)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:895)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:759)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:748)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:374)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getWritableDatabase(SQLiteOpenHelper.java:317)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.BaseStore.getDatabaseWrapper(BaseStore.java:146)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.BaseStore.getDatabase(BaseStore.java:116)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.BaseStore.beginRead(BaseStore.java:70)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.ConfigStore.beginRead(ConfigStore.java:21)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.config.backends.ConfigDatabaseConfigBackend.getEntry(ConfigDatabaseConfigBackend.java:71)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.ConfigContentProvider.queryKeyByName(ConfigContentProvider.java:148)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.store.ConfigContentProvider.queryImpl(ConfigContentProvider.java:119)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.provider.LazyInitializedContentProvider.query(LazyInitializedContentProvider.java:313)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentProvider.query(ContentProvider.java:1214)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.provider.LazyInitializedContentProvider.queryImpl(LazyInitializedContentProvider.java:139)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.provider.LazyInitializedContentProvider.query(LazyInitializedContentProvider.java:128)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentProvider.query(ContentProvider.java:1307)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.provider.LazyInitializedContentProvider.queryImpl(LazyInitializedContentProvider.java:158)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.provider.LazyInitializedContentProvider.query(LazyInitializedContentProvider.java:150)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:267)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentResolver.query(ContentResolver.java:944)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentResolver.query(ContentResolver.java:880)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.content.ContentResolver.query(ContentResolver.java:836)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.config.ConfigManager.getRawValue(ConfigManager.java:175)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.config.ConfigManager.getString(ConfigManager.java:272)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.utils.ConfigUtils.getString(ConfigUtils.java:1347)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.utils.ConfigUtils.getBoolean(ConfigUtils.java:1361)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.utils.ConfigUtils.shouldEnableThriller(ConfigUtils.java:505)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.Feature.isAdaptiveHomeEnabled(Feature.java:390)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.Feature.isAdaptiveHomePreflightingEnabled(Feature.java:404)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.plugins.AdaptiveHomePreflightingPlugin.onApplicationCreated(AdaptiveHomePreflightingPlugin.java:31)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.plugins.framework.ApplicationLifecyclePluginRegistry.onCreate(ApplicationLifecyclePluginRegistry.java:37)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.MusicApplication.onCreate(MusicApplication.java:169)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at com.google.android.music.ui.PhoneMusicApplication.onCreate(PhoneMusicApplication.java:34)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1182)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6460)
+12-01 07:11:31.668 15131 15131 E AndroidRuntime: 	... 8 more
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: FATAL EXCEPTION: pool-1-thread-1
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: Process: com.google.android.apps.photos, PID: 15175
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLong(Native Method)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForLong(SQLiteConnection.java:691)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteSession.executeForLong(SQLiteSession.java:654)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteStatement.simpleQueryForLong(SQLiteStatement.java:109)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.DatabaseUtils.longForQuery(DatabaseUtils.java:935)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.DatabaseUtils.longForQuery(DatabaseUtils.java:923)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.getVersion(SQLiteDatabase.java:991)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:390)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:341)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ahxh.getReadableDatabase(PG:56)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at itp.getReadableDatabase(PG:22)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ahwx.b(PG:4)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ili.a(PG:290)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at doc.a(PG:27)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at hxl.a(PG:13)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at _515.a(PG:49)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at _515.a(PG:47)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at psg.call(PG:6)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at pse.call(PG:14)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ahkn.call(PG:2)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ahju.run(PG:88)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:919)
+12-01 07:11:34.865 15175 15252 E AndroidRuntime: 	at ahjb.run(PG:7)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: FATAL EXCEPTION: pool-1-thread-1
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: Process: com.google.android.apps.photos, PID: 15274
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLong(Native Method)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForLong(SQLiteConnection.java:691)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteSession.executeForLong(SQLiteSession.java:654)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteStatement.simpleQueryForLong(SQLiteStatement.java:109)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.DatabaseUtils.longForQuery(DatabaseUtils.java:935)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.DatabaseUtils.longForQuery(DatabaseUtils.java:923)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.getVersion(SQLiteDatabase.java:991)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:390)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:341)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ahxh.getReadableDatabase(PG:56)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at itp.getReadableDatabase(PG:22)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ahwx.b(PG:4)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ili.a(PG:290)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at doc.a(PG:27)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at hxl.a(PG:13)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at _515.a(PG:49)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at _515.a(PG:47)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at psg.call(PG:6)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at pse.call(PG:14)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ahkn.call(PG:2)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ahju.run(PG:88)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:919)
+12-01 07:11:41.169 15274 15325 E AndroidRuntime: 	at ahjb.run(PG:7)
+

@@ -1,0 +1,610 @@
+--------- beginning of kernel
+         1801638023.897     0     0 D logd    : logdr: UID=0 GID=0 PID=6971 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801638023.925     0     0 D logd    : logdr: UID=0 GID=0 PID=6974 n tail=0 logMask=10 pid=0 start=0ns timeout=0ns
+         1801638023.940     0     0 D logd    : logdr: UID=0 GID=0 PID=6977 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+--------- beginning of system
+         1801675785.003   498   498 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1801675785.003   498   498 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1801675785.008   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 07:01:50 UTC 2027 (1801638110000)}], now=Wed Feb 03 17:29:45 UTC 2027 (1801675785003), nextUserAlarmTime=Wed Feb 03 17:30:00 UTC 2027 (1801675800000)
+         1801675785.008   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675785.008   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h30m14s997ms, now=Wed Feb 03 17:29:45 UTC 2027 (1801675785003)
+         1801675785.027   498   548 I UsageStatsService: User[0] Time changed in by 37761 seconds
+         1801675785.027   498   548 I UsageStatsService: User[0] Flushing usage stats to disk
+--------- beginning of main
+         1801638019.436  5626  5640 I chatty  : uid=10167(io.github.emptinessok.smena) FinalizerDaemon expire 1 line
+         1801638019.436  5626  5640 W System  : A resource failed to call release. 
+         1801675785.029   759   759 D KeyguardClockSwitch: Updating clock: 529
+         1801675785.031  1355  1382 W UsageSyncManager: Last (TimeDelta{wallTime=2027-02-03T06:59:45.051Z, elapsedSinceBoot=PT5M7.165S}, boot count 1) and current (TimeDelta{wallTime=2027-02-03T17:29:45.030Z, elapsedSinceBoot=PT5M45.533S}, boot count 1) deltas are different. Increase event shift by PT10H29M21.611S.
+         1801675785.031  1355  1382 W UsageSyncManager: Deferring shifting events by PT864H16M8.559S
+         1801675785.036   498   612 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1801675785.042   498   548 I UsageStatsDatabase: Time changed by +10h29m21s612ms. files deleted: 0 files moved: 4
+         1801675785.043   498   548 I UsageStatsService: User[0] Rollover scheduled @ 2027-02-04 17:25:29(1801761929947)
+         1801675785.053   759  1007 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1801675785.054   498  3540 I MediaFocusControl: requestAudioFocus() from uid/pid 10167/5626 clientId=android.media.AudioManager@23d16f1 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1801675785.056   447  3432 D NuPlayerDriver: NuPlayerDriver(0xecbc0490) created, clientPid(5626)
+         1801675785.063   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675785.063  1355  1403 W WindDownScheduler: Missing wind down pause.
+         1801675785.072   447  6987 D GenericSource: FileSource remote
+         1801675785.076  5910  5910 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1801675785.077  5910  5937 I AlarmClock: Connected Dock: null
+         1801675785.078  5910  5937 I AlarmClock: Removing AlarmClockInfo
+         1801675785.078  5910  5910 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1801675785.081  5910  5910 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 2 ms
+         1801675785.087  5626  5626 I Smena   : playing builtin tihoe at 0.3162278
+         1801675785.087   447  6986 I GenericSource: start
+         1801675785.087  5626  5626 I Smena   : music until 2027-02-03T17:30:00Z
+         1801675785.098  5626  5626 I Smena   : resync after android.intent.action.TIME_SET
+         1801675785.102   447  6996 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1801675785.102   454   985 V C2Store : in init
+         1801675785.102   454   985 V C2Store : loading dll
+         1801675785.103   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801675785.103   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 17:30:00 UTC 2027 (1801675800000)}], now=Wed Feb 03 17:29:45 UTC 2027 (1801675785103), nextUserAlarmTime=Wed Feb 03 17:30:00 UTC 2027 (1801675800000)
+         1801675785.103   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675785.104   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h30m14s897ms, now=Wed Feb 03 17:29:45 UTC 2027 (1801675785103)
+         1801675785.105  5626  5626 I Smena   : armed 2027-02-03T17:30:00Z
+         1801675785.105  1455  6991 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1801675785.115   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675785.115   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801675785.115   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675785.115   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675785.115   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675785.116  1455  6992 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1801675785.116  1355  1403 W WindDownScheduler: Missing wind down pause.
+         1801675785.116   447  6996 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1801675785.116   447  6996 D CCodecConfig: read media type: audio/vorbis
+         1801675785.118   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1801675785.118   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1801675785.118   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1801675785.119   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1801675785.119   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1801675785.120   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1801675785.120   447  6996 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1801675785.120   759   759 D KeyguardClockSwitch: Updating clock: 529
+         1801675785.121   447  6996 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1801675785.122   447  6996 D CCodecConfig: c2 config diff is Dict {
+         1801675785.122   447  6996 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1801675785.122   447  6996 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1801675785.122   447  6996 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1801675785.122   447  6996 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1801675785.122   447  6996 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1801675785.122   447  6996 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1801675785.122   447  6996 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1801675785.122   447  6996 D CCodecConfig: }
+         1801675785.122   447  6996 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1801675785.122   447  6996 D CCodecConfig: no c2 equivalents for durationUs
+         1801675785.122   447  6996 D CCodecConfig: no c2 equivalents for csd-1
+         1801675785.122   447  6996 D CCodecConfig: no c2 equivalents for channel-mask
+         1801675785.122   447  6996 D CCodecConfig: no c2 equivalents for flags
+         1801675785.122  1455  6992 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1801675785.123   447  6996 D CCodecConfig: c2 config diff is   c2::u32 raw.sample-rate.value = 44100
+         1801675785.123   447  6996 W Codec2Client: query -- param skipped: index = 1107298332.
+         1801675785.123   447  6996 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1801675785.123   447  6996 D CCodec  :   int32_t channel-count = 1
+         1801675785.123   447  6996 D CCodec  :   int32_t max-input-size = 32768
+         1801675785.123   447  6996 D CCodec  :   string mime = "audio/vorbis"
+         1801675785.123   447  6996 D CCodec  :   int32_t sample-rate = 44100
+         1801675785.123   447  6996 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+         1801675785.123   447  6996 D CCodec  :   int32_t channel-count = 1
+         1801675785.123   447  6996 D CCodec  :   string mime = "audio/raw"
+         1801675785.123   447  6996 D CCodec  :   int32_t sample-rate = 44100
+         1801675785.123   447  6996 D CCodec  :   int32_t channel-mask = 1
+         1801675785.123   447  6996 D CCodec  : }
+         1801675785.123   447  6996 I MediaCodec: MediaCodec will operate in async mode
+         1801675785.124   447  6996 W Codec2Client: query -- param skipped: index = 1342179345.
+         1801675785.124   447  6996 W Codec2Client: query -- param skipped: index = 2415921170.
+         1801675785.124   447  6996 E FMQ     : grantorIdx must be less than 3
+         1801675785.124   447  6996 E FMQ     : grantorIdx must be less than 3
+         1801675785.124   454   985 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70da7d85c728 cached: 0/0M, 0/0% in use; allocs: 642, 99% recycled; transfers: 638, 98% unfetched
+         1801675785.124   447  6996 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] Created input block pool with allocatorID 16 => poolID 25 - OK (0)
+         1801675785.124   454   985 E FMQ     : grantorIdx must be less than 3
+         1801675785.124   454   985 E FMQ     : grantorIdx must be less than 3
+         1801675785.124   447  6996 I CCodecBufferChannel: [c2.android.vorbis.decoder#602] Created output block pool with allocatorID 16 => poolID 34 - OK
+         1801675785.125   447  6996 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] Configured output block pool ids 34 => OK
+         1801675785.125   447   801 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xe9243cb8 cached: 0/0M, 0/0% in use; allocs: 647, 98% recycled; transfers: 1288, 99% unfetched
+         1801675785.125   454  6997 D SimpleC2Component: Using output block pool with poolID 34 => got 34 - 0
+         1801675785.126   447  6996 E FMQ     : grantorIdx must be less than 3
+         1801675785.126   454   985 E FMQ     : grantorIdx must be less than 3
+         1801675785.128   454  6997 E FMQ     : grantorIdx must be less than 3
+         1801675785.129   447  6104 E FMQ     : grantorIdx must be less than 3
+         1801675785.130  1455  6992 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1801675785.132   374  1253 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1801675785.132   374  1253 D AudioFlinger: Client defaulted notificationFrames to 11224 for frameCount 22448
+         1801675785.133   374  1253 D AF::TrackHandle: OpPlayAudio: track:65 usage:4 not muted
+         1801675785.137   447  6990 D AudioTrack: getTimestamp_l(25): device stall time corrected using current time 345639692205
+         1801675785.138   498  3540 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1801675785.138   498  3540 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1801675785.226   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(34)
+         1801675785.245   498   498 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801675785.250   759   759 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.emptinessok.smena|6|null|10167
+         1801675785.250   759   759 D InterruptionStateProvider: No heads up: not in use: 0|io.github.emptinessok.smena|6|null|10167
+         1801675785.251   498  1899 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.QuietActivity} from uid 10167
+         1801675785.252   498   543 D EventSequenceValidator: Transition from ACTIVITY_CANCELLED to INTENT_STARTED
+         1801675785.252   498   698 D NotificationSQLiteLog: Pruned event entries: 0
+         1801675785.253   431   431 I perfetto: ing_service_impl.cc:758 Configured tracing session 11, #sources:1, duration:5000 ms, #buffers:1, total buffer size:4096 KB, total sessions:1, uid:1071 session name: ""
+         1801675785.254   430   430 I perfetto: probes_producer.cc:230  Ftrace setup (target_buf=11)
+         1801675785.254   498  1899 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (322381)
+         1801675785.255   498  1899 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:turnScreenOnFlag)...
+         1801675785.258   498   562 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+         1801675785.261   759   759 D InterruptionStateProvider: No alerting: recent fullscreen: 0|io.github.emptinessok.smena|6|null|10167
+         1801675785.267   498   562 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1801675785.267   498   562 V DisplayPowerController: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1801675785.267   759   804 D KeyguardViewMediator: notifyScreenOn
+         1801675785.270   759   759 D KeyguardViewMediator: handleNotifyScreenTurningOn
+         1801675785.271   759   759 D KeyguardClockSwitch: Updating clock: 529
+         1801675785.272   369   369 D SurfaceFlinger: Setting power mode 2 on display 8141241408256768
+         1801675785.272   369   369 D SurfaceFlinger: Finished setting power mode 2 on display 8141241408256768
+         1801675785.276   430   430 I perfetto: ftrace_procfs.cc:176    enabled ftrace
+         1801638024.259     0     0 W perfetto: enabled ftrace
+         1801675785.278   759  2313 D KeyguardViewMediator: onStartedWakingUp, seq = 7
+         1801675785.278   759  2313 D KeyguardViewMediator: notifyStartedWakingUp
+         1801675785.278   759   759 D KeyguardViewMediator: handleNotifyWakingUp
+         1801675785.280   498   543 D EventSequenceValidator: Transition from INTENT_STARTED to ACTIVITY_LAUNCHED
+         1801675785.281   498   543 I DisplayManagerService: Display device changed state: "Built-in Screen", ON
+         1801675785.281   498   543 I InputManager-JNI: Viewport [0] to add: local:8141241408256768, isActive: true
+         1801675785.282   498   498 D NotificationService: 0|com.google.android.apps.wellbeing|174344743|null|10114: granting content://settings/system/notification_sound
+         1801675785.282   498   498 I chatty  : uid=1000(system) Binder:498_3 identical 2 lines
+         1801675785.282   498   498 D NotificationService: 0|com.google.android.apps.wellbeing|174344743|null|10114: granting content://settings/system/notification_sound
+         1801675785.283   498   498 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801675785.286   320  4276 W EmuHWC2 : No layers, exit, buffer 0x0
+         1801675785.287   498   633 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Device reconfigured: id=7, name='virtio_input_multi_touch_1', size 1080x2400, orientation 0, mode 1, display id 0
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.287   498   633 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801675785.331  3266  3352 I CarrierServices: [59] dji.a: FiST: Wifi connectivity status true
+         1801675785.336  3266  3733 I CarrierServices: [89] drv.a: (PEv2-SM): DisabledState: event Connectivity event
+         1801675785.345  3266  3352 I CarrierServices: [59] djm.d: Connected state: [1], networkType: [WIFI]
+         1801675785.376   498   537 D WifiNl80211Manager: Scan result ready event
+         1801675785.376   498   537 D WifiNative: Scan result ready event
+         1801675785.425   759   759 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801675785.438   498   562 I DisplayPowerController: Unblocked screen on after 180 ms
+         1801675785.425   759   759 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801675785.443   759  1107 D KeyguardViewMediator: notifyScreenTurnedOn
+         1801675785.489   498   612 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{6aa6998 u0 io.github.emptinessok.smena/io.github.emptinessok.smena.ring.QuietActivity}, surfaceController Surface(name=io.github.emptinessok.smena/io.github.emptinessok.smena.ring.QuietActivity)/@0x725d2ba
+         1801675785.490   759  4924 D KeyguardViewMediator: setOccluded true
+         1801675785.663   759   759 D KeyguardViewMediator: handleNotifyScreenTurnedOn
+         1801675785.666   759   759 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1801675785.703  1640  1640 I DeviceStatusMonitor: DeviceStatusMonitor$1.onReceive():51 onReceive() : Action = android.intent.action.SCREEN_ON
+         1801675785.703  1640  1640 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():111 updateCountryInfo(), notifyAnyway = false
+         1801675785.711   759   759 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1801675785.725   759   759 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801675785.727   759   759 D KeyguardViewMediator: adjustStatusBarLocked: mShowing=true mOccluded=true isSecure=true force=false --> flags=0x0
+         1801675785.727   759   759 D KeyguardViewMediator: adjustStatusBarLocked: mShowing=true mOccluded=true isSecure=true force=false --> flags=0x0
+         1801675785.741   759   759 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.google.android.apps.wellbeing|174344743|null|10114
+         1801675785.741   759   759 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.google.android.apps.wellbeing|174344743|null|10114
+         1801675785.763   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675785.844   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(33)
+         1801675785.896   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675785.937   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(16)
+         1801675785.952   759   759 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1801675785.976   759   759 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801675785.976   759   759 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801675785.977  5626  5626 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+         1801675785.991  1228  1535 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=LOW_LATENCY, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+         1801675785.991  1228  1535 I BeaconBle: 'L' hardware scan: 5 filters, scanMode=2, reportdelay=0, callback type=1, #clients=1, workSource=WorkSource{10121 com.google.android.gms} [CONTEXT service_id=111 ]
+         1801675785.992  1228  1535 I BeaconBle: Starting scan on OS scanner. BT state: 12 [CONTEXT service_id=111 ]
+         1801675785.992  1228  1535 D BluetoothAdapter: isLeEnabled(): ON
+         1801675786.085   741  1223 I bt_stack: [INFO:gatt_api.cc(947)] GATT_Register c8f64f40-e578-6547-d6c4-18721b6312cd
+         1801675786.085   741  1223 I bt_stack: [INFO:gatt_api.cc(967)] allocated gatt_if=5
+         1801675786.086  1228  1244 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1801675786.118  5626  5650 I OpenGLRenderer: Davey! duration=708ms; Flags=0, IntendedVsync=345903991770, Vsync=346470658414, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=346480148597, AnimationStart=346480149776, PerformTraversalsStart=346484981938, DrawStart=346485022147, SyncQueued=346489024923, SyncStart=346497313990, IssueDrawCommandsStart=346498549320, SwapBuffers=346580287523, FrameCompleted=346620900549, DequeueBufferDuration=53633, QueueBufferDuration=10080827, GpuCompleted=332737361630, 
+         1801675786.130   759  1510 D HostConnection: HostConnection::get() New Host Connection established 0x715721aea450, tid 1510
+         1801675786.147   759  1510 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801675786.206   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(44)
+         1801675786.213   759  1510 D EGL_emulation: eglCreateContext: 0x715711b38b00: maj 3 min 0 rcv 3
+         1801675786.220   759  1510 D EGL_emulation: eglMakeCurrent: 0x715711b38b00: ver 3 0 (tinfo 0x7156b1b17b70) (first time)
+         1801675786.363   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(77)
+         1801675786.508   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(17)
+         1801675786.567   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675786.633   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(36)
+         1801675786.902  6578  6605 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
+         1801675786.986  1455  6991 I Vision  : Requesting optional module download of ocr.
+         1801675786.986  1455  6991 I Vision  : Checking for download completion for 357489 -- ocr
+         1801675787.012   759   759 D KeyguardClockSwitch: Updating clock: 529
+         1801675787.013   759   759 I Choreographer: Skipped 61 frames!  The application may be doing too much work on its main thread.
+         1801675787.077   759  1227 I OpenGLRenderer: Davey! duration=1241ms; Flags=0, IntendedVsync=346262350677, Vsync=346479017335, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=346482331709, AnimationStart=346482332384, PerformTraversalsStart=346482660978, DrawStart=346616215006, SyncQueued=347409649393, SyncStart=347486082859, IssueDrawCommandsStart=347520613345, SwapBuffers=347529753494, FrameCompleted=347580211778, DequeueBufferDuration=6922281, QueueBufferDuration=801750, GpuCompleted=164002904042, 
+         1801638026.157     0     0 D logd    : logdr: UID=0 GID=0 PID=7012 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675787.183   759  1227 W OpenGLRenderer: Incorrectly called buildLayer on View: LinearLayout, destroying layer...
+         1801675787.186   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(5)
+         1801675787.204   759  1227 I OpenGLRenderer: Davey! duration=1199ms; Flags=1, IntendedVsync=346487249370, Vsync=347503915996, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=347516054690, AnimationStart=347516056169, PerformTraversalsStart=347598094390, DrawStart=347664603853, SyncQueued=347664657103, SyncStart=347685514610, IssueDrawCommandsStart=347686323288, SwapBuffers=347690536438, FrameCompleted=347707336870, DequeueBufferDuration=1748615, QueueBufferDuration=4283987, GpuCompleted=159766259192, 
+         1801675787.284   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675787.294   759  1227 I OpenGLRenderer: Davey! duration=1212ms; Flags=1, IntendedVsync=346487249370, Vsync=347503915996, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=347516054690, AnimationStart=347516056169, PerformTraversalsStart=347598094390, DrawStart=347686064262, SyncQueued=347686311606, SyncStart=347783073846, IssueDrawCommandsStart=347783357287, SwapBuffers=347792418571, FrameCompleted=347796760027, DequeueBufferDuration=42471, QueueBufferDuration=303613, GpuCompleted=164348704003, 
+         1801675787.350   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(41)
+         1801675787.382   759  1227 I OpenGLRenderer: Davey! duration=1300ms; Flags=1, IntendedVsync=346487249370, Vsync=347503915996, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=347516054690, AnimationStart=347516056169, PerformTraversalsStart=347598094390, DrawStart=347783183430, SyncQueued=347783345870, SyncStart=347879848703, IssueDrawCommandsStart=347880544969, SwapBuffers=347883105654, FrameCompleted=347884526067, DequeueBufferDuration=39558, QueueBufferDuration=142453, GpuCompleted=150805503445, 
+         1801675787.553   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(45)
+         1801675787.718   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(21)
+         1801675787.790   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(21)
+         1801675787.876   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(46)
+         1801675788.032   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(19)
+         1801675788.154   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801675788.154   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675788.154   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675788.154   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675788.258   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(44)
+         1801675788.634   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(72)
+         1801675788.737   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675788.801   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(40)
+         1801675789.005   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(10)
+         1801675789.079   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675789.355   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801638028.517     0     0 D logd    : logdr: UID=0 GID=0 PID=7019 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675789.540   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(32)
+         1801675789.632   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675789.821   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675789.910   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(19)
+         1801675790.075   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(5)
+         1801675790.126   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675790.171   447  6063 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1801675790.171   454   878 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1801675790.173   447  6996 D BufferPoolAccessor2.0: bufferpool2 0xe9243dc8 : 11(360448 size) total buffers - 8(262144 size) used buffers - 215/226 (recycle/alloc) - 12/448 (fetch/transfer)
+         1801675790.173   454  6997 D BufferPoolAccessor2.0: bufferpool2 0x70da7d85c728 : 7(114688 size) total buffers - 1(16384 size) used buffers - 216/223 (recycle/alloc) - 9/221 (fetch/transfer)
+         1801675790.199   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(18)
+         1801675790.261   430   430 I perfetto: probes_producer.cc:329  Producer stop (id=11)
+         1801675790.265   431   431 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+         1801675790.266   431   431 I perfetto: ng_service_impl.cc:1948 Tracing session 11 ended, total sessions:0
+         1801675790.266   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(35)
+         1801675790.270   430   430 I perfetto: ftrace_procfs.cc:183    disabled ftrace
+         1801638029.252     0     0 W perfetto: disabled ftrace
+         1801675790.334   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(7)
+         1801675790.478   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675790.523   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675790.587   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(33)
+         1801675790.612   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(8)
+         1801675790.862   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675791.054  1640  1699 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+         1801675791.054  1640  1699 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+         1801675791.145   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(69)
+         1801638030.734     0     0 D logd    : logdr: UID=0 GID=0 PID=7026 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675791.999  1228  1535 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+         1801675792.001  1228  1535 I BeaconBle: Stopping scan on delegate scanner. BT state: 12 [CONTEXT service_id=111 ]
+         1801675792.001  1228  1535 D BluetoothAdapter: isLeEnabled(): ON
+         1801675792.007  1228  1535 I BeaconBle: Resetting - new scanner available: true [CONTEXT service_id=111 ]
+         1801675792.007  1228  1535 I BeaconBle: ZERO_POWER is disabled. [CONTEXT service_id=111 ]
+         1801675792.007  1228  1535 I BeaconBle: 'L' hardware scan: scan stopped, no powered clients [CONTEXT service_id=111 ]
+         1801675792.053   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(43)
+         1801675792.188   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(16)
+         1801675792.253   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675792.322   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675792.450   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675792.474   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(8)
+         1801675792.694   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675792.744   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675792.894   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(9)
+         1801675792.959   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675793.038   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(7)
+         1801675793.136   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(2)
+         1801675793.291   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(10)
+         1801675793.455   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675793.538   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(51)
+         1801675793.786   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675793.852   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(35)
+         1801638032.877     0     0 D logd    : logdr: UID=0 GID=0 PID=7032 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675794.305   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675794.383   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(13)
+         1801675794.508   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675794.560   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(23)
+         1801675794.752   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(10)
+         1801675794.774   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675794.974   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(45)
+         1801675795.030   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675795.173   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(47)
+         1801675795.286   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(26)
+         1801675795.383   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(8)
+         1801675795.485   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(12)
+         1801675795.563   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(5)
+         1801675795.609   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675795.705   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(32)
+         1801675795.853   447  6996 D BufferPoolAccessor2.0: bufferpool2 0xe9243dc8 : 11(360448 size) total buffers - 8(262144 size) used buffers - 451/462 (recycle/alloc) - 12/920 (fetch/transfer)
+         1801675795.885   454  6997 D BufferPoolAccessor2.0: bufferpool2 0x70da7d85c728 : 7(114688 size) total buffers - 1(16384 size) used buffers - 452/459 (recycle/alloc) - 9/457 (fetch/transfer)
+         1801675795.964   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(13)
+         1801675796.045   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(31)
+         1801638035.030     0     0 D logd    : logdr: UID=0 GID=0 PID=7041 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675796.133   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675796.331   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(62)
+         1801675796.594   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(12)
+         1801675796.797   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(32)
+         1801675796.838   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675796.971   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675797.043  1455  7045 I Vision  : Requesting optional module download of ocr.
+         1801675797.043  1455  7045 I Vision  : Checking for download completion for 367546 -- ocr
+         1801675797.326   446   456 D AudioAnalytics: gc(1700, 2000): log size:1700 item map size:13, item map items:1700
+         1801675797.347   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675797.502   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(2)
+         1801675797.638   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(43)
+         1801675797.924   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(40)
+         1801675798.077   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(7)
+         1801675798.125   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675798.172   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(29)
+         1801638037.225     0     0 D logd    : logdr: UID=0 GID=0 PID=7049 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675798.248   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(9)
+         1801675798.634   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(92)
+         1801675798.840   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(56)
+         1801675799.018   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(36)
+         1801675799.090   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(6)
+         1801675799.500   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675799.551   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(32)
+         1801675799.725   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675800.012   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801675800.012   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 17:30:00 UTC 2027 (1801675800000)}], now=Wed Feb 03 17:30:00 UTC 2027 (1801675800012), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801675800.012   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675800.013   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h29m59s988ms, now=Wed Feb 03 17:30:00 UTC 2027 (1801675800012)
+         1801675800.038   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(100)
+         1801675800.042   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675800.042  1355  1404 W WindDownScheduler: Missing wind down pause.
+         1801675800.102  5626  5626 I Smena   : fired 2027-02-03T17:30:00Z
+         1801675800.116  5626  5626 I Smena   : armed 2027-02-04T07:00:00Z
+         1801675800.130   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675800.132   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801675800.132   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Feb 03 17:30:00 UTC 2027 (1801675800132), nextUserAlarmTime=Thu Feb 04 07:00:00 UTC 2027 (1801724400000)
+         1801675800.132   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675800.137   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h29m59s868ms, now=Wed Feb 03 17:30:00 UTC 2027 (1801675800132)
+         1801675800.139   759   759 D KeyguardClockSwitch: Updating clock: 530
+         1801675800.142   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675800.142   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801675800.142   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675800.142   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675800.142   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675800.142  1355  1403 W WindDownScheduler: Missing wind down pause.
+         1801675800.143   759   759 D KeyguardClockSwitch: Updating clock: 530
+         1801675800.171   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801675800.171   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Feb 04 07:00:00 UTC 2027 (1801724400000)}], now=Wed Feb 03 17:30:00 UTC 2027 (1801675800171), nextUserAlarmTime=Wed Feb 03 17:31:50 UTC 2027 (1801675910000)
+         1801675800.171   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675800.171   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h29m59s829ms, now=Wed Feb 03 17:30:00 UTC 2027 (1801675800171)
+         1801675800.167   759   759 D KeyguardClockSwitch: Updating clock: 530
+         1801675800.172  5626  5626 I Smena   : armed 2027-02-03T17:31:50Z
+         1801675800.181   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675800.181   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801675800.181   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675800.181   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675800.181   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675800.187  1355  1404 W WindDownScheduler: Missing wind down pause.
+         1801675800.194   498  3540 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10167
+         1801675800.292  5626  5638 I ptinessok.smen: Background young concurrent copying GC freed 23269(816KB) AllocSpace objects, 8(416KB) LOS objects, 44% free, 5239KB/9371KB, paused 13us total 138.030ms
+         1801675800.320   759   759 D KeyguardClockSwitch: Updating clock: 530
+         1801675800.337   447  6301 D NuPlayerDriver: stop(0xecbc0490)
+         1801675800.337  5626  5626 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+         1801675800.337  5626  5626 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+         1801675800.337   447  6301 D NuPlayerDriver: reset(0xecbc0490) at state 8
+         1801675800.340   447  6996 D CCodecBuffers: [c2.android.vorbis.decoder#602:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+         1801675800.340   447  6996 D CCodecBuffers: [c2.android.vorbis.decoder#602:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+         1801675800.340   447  6996 D CCodecBuffers: [c2.android.vorbis.decoder#602:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+         1801675800.340   447  6996 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] Discard frames from previous generation.
+         1801675800.340   447  6996 D PipelineWatcher: onWorkDone: frameIndex not found (664); ignored
+         1801675800.348   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(19)
+         1801675800.349   454   495 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+         1801675800.349   447  7057 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+         1801675800.349   447  6986 D NuPlayerDriver: notifyResetComplete(0xecbc0490)
+         1801675800.349   447  6301 W AMessage: failed to post message as target looper for handler 0 is gone.
+         1801675800.351   454   495 V C2Store : in ~ComponentModule
+         1801675800.351   454   495 V C2Store : unloading dll
+         1801675800.352   498  1046 I MediaFocusControl: abandonAudioFocus() from uid/pid 10167/5626 clientId=android.media.AudioManager@23d16f1
+         1801675800.365   759  1007 I vol.Events: writeEvent level_changed STREAM_ALARM 6
+         1801675800.392   759  1007 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1801675800.395   498  1046 I MediaFocusControl: requestAudioFocus() from uid/pid 10167/5626 clientId=android.media.AudioManager@23d16f1 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1801675800.397   447  6301 D NuPlayerDriver: NuPlayerDriver(0xecbc00a0) created, clientPid(5626)
+         1801675800.414   447  7061 D GenericSource: FileSource remote
+         1801675800.467  5626  5626 I Smena   : playing builtin rassvet at 0.3162278
+         1801675800.467   447  7060 I GenericSource: start
+         1801675800.474  5626  5626 I Smena   : ringing
+         1801675800.509   447  7068 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1801675800.509   454   495 V C2Store : in init
+         1801675800.509   454   495 V C2Store : loading dll
+         1801675800.524   447  7068 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1801675800.532   498   498 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801675800.534   447  7068 D CCodecConfig: read media type: audio/vorbis
+         1801675800.541  5626  5626 I Smena   : armed 2027-02-03T17:31:50Z
+         1801675800.545   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1801675800.548   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1801675800.548   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1801675800.548   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1801675800.548   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1801675800.549   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1801675800.549   447  7068 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1801675800.553   447  7068 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1801675800.553   447  7068 D CCodecConfig: c2 config diff is Dict {
+         1801675800.553   447  7068 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1801675800.553   447  7068 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1801675800.553   447  7068 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1801675800.553   447  7068 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1801675800.553   447  7068 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1801675800.553   447  7068 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1801675800.553   447  7068 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1801675800.553   447  7068 D CCodecConfig: }
+         1801675800.554   447  7068 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1801675800.554   447  7068 D CCodecConfig: no c2 equivalents for durationUs
+         1801675800.554   447  7068 D CCodecConfig: no c2 equivalents for csd-1
+         1801675800.554   447  7068 D CCodecConfig: no c2 equivalents for channel-mask
+         1801675800.554   447  7068 D CCodecConfig: no c2 equivalents for flags
+         1801675800.554   447  7068 D CCodecConfig: c2 config diff is   c2::u32 raw.sample-rate.value = 44100
+         1801675800.555   447  7068 W Codec2Client: query -- param skipped: index = 1107298332.
+         1801675800.555   447  7068 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1801675800.555   447  7068 D CCodec  :   int32_t channel-count = 1
+         1801675800.555   447  7068 D CCodec  :   int32_t max-input-size = 32768
+         1801675800.555   447  7068 D CCodec  :   string mime = "audio/vorbis"
+         1801675800.555   447  7068 D CCodec  :   int32_t sample-rate = 44100
+         1801675800.555   447  7068 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+         1801675800.555   447  7068 D CCodec  :   int32_t channel-count = 1
+         1801675800.555   447  7068 D CCodec  :   string mime = "audio/raw"
+         1801675800.555   447  7068 D CCodec  :   int32_t sample-rate = 44100
+         1801675800.555   447  7068 D CCodec  :   int32_t channel-mask = 1
+         1801675800.555   447  7068 D CCodec  : }
+         1801675800.558   447  7068 I MediaCodec: MediaCodec will operate in async mode
+         1801675800.564   447  7068 W Codec2Client: query -- param skipped: index = 1342179345.
+         1801675800.564   447  7068 W Codec2Client: query -- param skipped: index = 2415921170.
+         1801675800.565   447  7068 E FMQ     : grantorIdx must be less than 3
+         1801675800.565   447  7068 E FMQ     : grantorIdx must be less than 3
+         1801675800.565   447  7068 D CCodecBufferChannel: [c2.android.vorbis.decoder#981] Created input block pool with allocatorID 16 => poolID 26 - OK (0)
+         1801675800.565   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801675800.565   454   454 E FMQ     : grantorIdx must be less than 3
+         1801675800.565   454   454 E FMQ     : grantorIdx must be less than 3
+         1801675800.566   447  7068 I CCodecBufferChannel: [c2.android.vorbis.decoder#981] Created output block pool with allocatorID 16 => poolID 35 - OK
+         1801675800.566   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 17:31:50 UTC 2027 (1801675910000)}], now=Wed Feb 03 17:30:00 UTC 2027 (1801675800565), nextUserAlarmTime=Wed Feb 03 17:31:50 UTC 2027 (1801675910000)
+         1801675800.566   447  7068 D CCodecBufferChannel: [c2.android.vorbis.decoder#981] Configured output block pool ids 35 => OK
+         1801675800.566   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801675800.566   454  7069 D SimpleC2Component: Using output block pool with poolID 35 => got 35 - 0
+         1801675800.567   447  7068 E FMQ     : grantorIdx must be less than 3
+         1801675800.567   454   950 E FMQ     : grantorIdx must be less than 3
+         1801675800.573   454  7069 E FMQ     : grantorIdx must be less than 3
+         1801675800.573   447  6106 E FMQ     : grantorIdx must be less than 3
+         1801675800.577   374   374 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1801675800.577   374   374 D AudioFlinger: Client defaulted notificationFrames to 11224 for frameCount 22448
+         1801675800.578   374   374 D AF::TrackHandle: OpPlayAudio: track:66 usage:4 not muted
+         1801675800.580   447  7066 D AudioTrack: getTimestamp_l(26): device stall time corrected using current time 361083446712
+         1801675800.582   498  1821 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1801675800.593   498   543 D ColorDisplayService: Setting saturation level: 100
+         1801675800.593   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801675800.593   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675800.593   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675800.593   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675800.594  1355  1403 W WindDownScheduler: Missing wind down pause.
+         1801638039.599     0     0 D logd    : logdr: UID=0 GID=0 PID=7063 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675800.610   498  1821 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1801675800.618   759   759 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.emptinessok.smena|5626|null|10167
+         1801675800.620   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Feb 03 22:00:00 UTC 2027 (1801692000000), in +4h29m59s435ms, now=Wed Feb 03 17:30:00 UTC 2027 (1801675800565)
+         1801675800.621   759   759 W NotifBindPipeline: Row is not set so pipeline will not run. notif = 0|io.github.emptinessok.smena|5626|null|10167
+         1801675800.634   759   759 D KeyguardClockSwitch: Updating clock: 530
+         1801675800.690   498  1903 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (345757)
+         1801675800.698  5626  5626 W MediaPlayer: mediaplayer went away with unhandled events
+         1801675800.699   348   348 I android.hardware.vibrator-service.example: Vibrator off
+         1801675800.778   759   759 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+         1801675800.780   759   759 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1801675800.792   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675800.793   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801638039.804     0     0 D logd    : logdr: UID=0 GID=0 PID=7072 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1801675800.835   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675801.233   498  1046 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{91d9ca6 u0 io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity}, surfaceController Surface(name=io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity)/@0xd0e400
+         1801675801.374   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(33)
+         1801675801.379   498   543 W system_server: Long monitor contention with owner Binder:498_9 (1046) at void com.android.server.wm.ActivityTaskManagerService$LocalService.notifyKeyguardFlagsChanged(java.lang.Runnable, int)(ActivityTaskManagerService.java:6233) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 149ms
+         1801675801.405   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(5)
+         1801675801.516   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675801.735   498   542 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+         1801675801.653   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675801.806  5626  5650 I OpenGLRenderer: Davey! duration=1014ms; Flags=1, IntendedVsync=361287508621, Vsync=361487508613, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=361497524028, AnimationStart=361497526080, PerformTraversalsStart=361507550519, DrawStart=362017229873, SyncQueued=362066722606, SyncStart=362073272974, IssueDrawCommandsStart=362073331349, SwapBuffers=362239158833, FrameCompleted=362308446100, DequeueBufferDuration=36122, QueueBufferDuration=211308, GpuCompleted=25, 
+         1801675801.811   498   548 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.emptinessok.smena/13/io.github.emptinessok.smena.ring.RingActivity/compiled_traces/compiled_trace.pb doesn't exist
+         1801675801.815   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(8)
+         1801675801.820  5626  5626 I Choreographer: Skipped 49 frames!  The application may be doing too much work on its main thread.
+         1801675801.847   498   543 D EventSequenceValidator: Transition from ACTIVITY_LAUNCHED to ACTIVITY_FINISHED
+         1801675801.965   498   548 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.RingActivity: +16s559ms
+         1801675801.970   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(34)
+         1801675802.044  5626  5650 I OpenGLRenderer: Davey! duration=1041ms; Flags=0, IntendedVsync=361504031029, Vsync=362320697663, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362323029632, AnimationStart=362323031222, PerformTraversalsStart=362333990329, DrawStart=362334055838, SyncQueued=362335625367, SyncStart=362336811889, IssueDrawCommandsStart=362343287976, SwapBuffers=362412897180, FrameCompleted=362546692345, DequeueBufferDuration=33684, QueueBufferDuration=172249, GpuCompleted=1715495144385413120, 
+         1801675802.058   439   627 E IPCThreadState: binder thread pool (1 threads) starved for 211 ms
+         1801675802.103   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(44)
+         1801675802.113   759   938 D EglHelper: createEglContext start
+         1801675802.118   759   759 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+         1801675802.205   498  5850 D HostConnection: HostConnection::get() New Host Connection established 0x715721ab8890, tid 5850
+         1801675802.209   759   938 D EGL_emulation: eglCreateContext: 0x715711b19e10: maj 3 min 0 rcv 3
+         1801675802.209   759   938 D EglHelper: createEglContext done
+         1801675802.209   759   938 D EglHelper: createEglSurface start
+         1801675802.258   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(47)
+         1801675802.259   498  5850 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801675802.274   759  1227 I OpenGLRenderer: Davey! duration=956ms; Flags=0, IntendedVsync=361670656069, Vsync=362003989389, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362020384287, AnimationStart=362020384711, PerformTraversalsStart=362020635297, DrawStart=362455297722, SyncQueued=362455319051, SyncStart=362604560178, IssueDrawCommandsStart=362632244587, SwapBuffers=362669537997, FrameCompleted=362776568304, DequeueBufferDuration=4293392, QueueBufferDuration=5711046, GpuCompleted=175004556631, 
+         1801675802.333   498  5850 D EGL_emulation: eglCreateContext: 0x715711b29430: maj 3 min 0 rcv 3
+         1801675802.379   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675802.388   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801675802.439  5626  5650 I OpenGLRenderer: Davey! duration=1012ms; Flags=0, IntendedVsync=361504031029, Vsync=362320697663, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362323029632, AnimationStart=362323031222, PerformTraversalsStart=362333990329, DrawStart=362338239263, SyncQueued=362343269750, SyncStart=362768577739, IssueDrawCommandsStart=362808871812, SwapBuffers=362924242392, FrameCompleted=362941491919, DequeueBufferDuration=46455, QueueBufferDuration=185635, GpuCompleted=353139121860, 
+         1801675802.460   498  5850 D EGL_emulation: eglMakeCurrent: 0x715711b29430: ver 3 0 (tinfo 0x7156b1b46370) (first time)
+         1801675802.539   759   759 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801675802.540   759   759 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1801675802.587   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(27)
+         1801675802.776   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675802.843   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(35)
+         1801675802.936   759   778 I ndroid.systemu: NativeAlloc concurrent copying GC freed 75268(3005KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 8285KB/16MB, paused 29us total 815.463ms
+         1801675802.999   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(33)
+         1801675803.000  5626  5650 I OpenGLRenderer: Davey! duration=1110ms; Flags=1, IntendedVsync=362337163485, Vsync=362770496801, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362775021559, AnimationStart=362775023078, PerformTraversalsStart=362808651323, DrawStart=363283688469, SyncQueued=363288330771, SyncStart=363343966989, IssueDrawCommandsStart=363344233435, SwapBuffers=363426112510, FrameCompleted=363503019098, DequeueBufferDuration=2092630, QueueBufferDuration=398435, GpuCompleted=8933532461713579012, 
+         1801675803.016   759   938 D EglHelper: createEglSurface done
+         1801675803.050   759  1227 I OpenGLRenderer: Davey! duration=1069ms; Flags=0, IntendedVsync=362070525109, Vsync=362620525087, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362621563600, AnimationStart=362621564397, PerformTraversalsStart=362622565428, DrawStart=362623527086, SyncQueued=362623597810, SyncStart=363036062140, IssueDrawCommandsStart=363145961142, SwapBuffers=363527367135, FrameCompleted=363552962624, DequeueBufferDuration=42892, QueueBufferDuration=194882, GpuCompleted=175073701364, 
+         1801675803.064   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(30)
+         1801675803.216   759   759 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+         1801675803.256   759  1227 I OpenGLRenderer: Davey! duration=971ms; Flags=0, IntendedVsync=362628860269, Vsync=363045526919, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=363046048442, AnimationStart=363046049394, PerformTraversalsStart=363046049663, DrawStart=363553332635, SyncQueued=363553480009, SyncStart=363712226088, IssueDrawCommandsStart=363752263796, SwapBuffers=363753706020, FrameCompleted=363758689340, DequeueBufferDuration=40707, QueueBufferDuration=116397, GpuCompleted=175101430056, 
+         1801675803.264  5626  5650 I OpenGLRenderer: Davey! duration=1332ms; Flags=1, IntendedVsync=362337163485, Vsync=362770496801, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=362775021559, AnimationStart=362775023078, PerformTraversalsStart=362808651323, DrawStart=363508277103, SyncQueued=363510229039, SyncStart=363607037353, IssueDrawCommandsStart=363611548959, SwapBuffers=363710204573, FrameCompleted=363766517366, DequeueBufferDuration=125403, QueueBufferDuration=7965200, GpuCompleted=353207131355, 
+         1801675803.281  5626  5626 I Choreographer: Skipped 59 frames!  The application may be doing too much work on its main thread.
+         1801675803.351   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(10)
+         1801675803.416   759   759 W View    : requestLayout() improperly called by com.android.internal.widget.NotificationExpandButton{1a74655 VFED..C.. ......ID 958,35-1016,96 #1020295 android:id/expand_button} during layout: running second layout pass
+         1801675803.416   759   759 W View    : requestLayout() improperly called by com.android.internal.widget.NotificationExpandButton{63cd22d VFED..C.. ......ID 958,35-1016,96 #1020295 android:id/expand_button} during layout: running second layout pass
+         1801675801.780   498   542 I chatty  : uid=1000(system) android.io identical 8 lines
+         1801675801.952   498   542 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+         1801675803.619   498   543 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801675803.619   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801675803.619   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801675803.619   498   543 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801675803.652  5626  5650 I OpenGLRenderer: Davey! duration=1283ms; Flags=0, IntendedVsync=362787194951, Vsync=363770528245, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=363784505896, AnimationStart=363784507232, PerformTraversalsStart=363834553436, DrawStart=363834611488, SyncQueued=363836737772, SyncStart=363920161832, IssueDrawCommandsStart=363920226346, SwapBuffers=363999691171, FrameCompleted=364154468630, DequeueBufferDuration=47419728, QueueBufferDuration=71925101, GpuCompleted=6395284094191665157, 
+         1801675803.714   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(70)
+         1801675803.751   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(13)
+         1801675803.759   498   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1801675803.759   498   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1801675803.843   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(14)
+         1801675803.914   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675803.916   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801675804.065   759   759 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+         1801675804.190   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675804.280   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675804.407   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675804.472   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(36)
+         1801675804.584   759  1227 I OpenGLRenderer: Davey! duration=1052ms; Flags=1, IntendedVsync=363920655077, Vsync=364553988385, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=364567753932, AnimationStart=364567754538, PerformTraversalsStart=364606068191, DrawStart=364674060425, SyncQueued=364674092732, SyncStart=364787528716, IssueDrawCommandsStart=364788229265, SwapBuffers=364792143204, FrameCompleted=365086845066, DequeueBufferDuration=50848, QueueBufferDuration=286066, GpuCompleted=178326517748, 
+         1801675804.609   481   481 W livelock: sample 2.904s
+         1801675804.682   759   759 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1801675804.683   759   759 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+         1801675804.700   759  1227 I OpenGLRenderer: Davey! duration=905ms; Flags=1, IntendedVsync=363920655077, Vsync=364553988385, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=364567753932, AnimationStart=364567754538, PerformTraversalsStart=364606068191, DrawStart=364787968332, SyncQueued=364788213337, SyncStart=365165193061, IssueDrawCommandsStart=365187555168, SwapBuffers=365201334090, FrameCompleted=365203059226, DequeueBufferDuration=54974, QueueBufferDuration=260919, GpuCompleted=178271282909, 
+         1801675804.991   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675805.124   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(2)
+         1801675805.207   454   878 D BufferPoolAccessor2.0: bufferpool2 0x70da7d85c728 : 0(0 size) total buffers - 0(0 size) used buffers - 655/662 (recycle/alloc) - 9/661 (fetch/transfer)
+         1801675805.207   454   878 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+         1801675805.309   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675805.329   447  6063 D BufferPoolAccessor2.0: bufferpool2 0xe9243dc8 : 0(0 size) total buffers - 0(0 size) used buffers - 655/666 (recycle/alloc) - 12/1330 (fetch/transfer)
+         1801675805.329   447  6063 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+         1801675805.410   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675805.419   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675805.424   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801675805.501   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(34)
+         1801675805.615   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675805.680   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(38)
+         1801675805.752   447  7068 D BufferPoolAccessor2.0: bufferpool2 0xe9246d98 : 11(360448 size) total buffers - 8(262144 size) used buffers - 205/216 (recycle/alloc) - 11/428 (fetch/transfer)
+         1801675805.786   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(1)
+         1801675805.810   454  7069 D BufferPoolAccessor2.0: bufferpool2 0x70da7d85ee78 : 7(114688 size) total buffers - 1(16384 size) used buffers - 206/213 (recycle/alloc) - 9/211 (fetch/transfer)
+         1801675805.810   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675805.944   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(26)
+         1801675806.299   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(23)
+         1801675806.523   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(19)
+         1801675806.651   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(12)
+         1801675806.741   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675806.875   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(6)
+         1801675806.916   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(11)
+         1801675806.925   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675806.925   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801675806.962   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(5)
+         1801675807.073  1455  7045 I Vision  : Requesting optional module download of ocr.
+         1801675807.073  1455  7045 I Vision  : Checking for download completion for 377576 -- ocr
+         1801675807.119   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(42)
+         1801675807.139   498  1903 D WifiNl80211Manager: Scan result ready event
+         1801675807.140   498  1903 D WifiNative: Scan result ready event
+         1801675807.287   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(28)
+         1801675807.320  1640  1699 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+         1801675807.320  1640  1699 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+         1801675807.382   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(52)
+         1801675807.572   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675807.589   498   508 I system_server: Background young concurrent copying GC freed 328498(15MB) AllocSpace objects, 33(660KB) LOS objects, 35% free, 18MB/28MB, paused 27.450ms total 392.175ms
+         1801675807.639   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(23)
+         1801675807.672   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1801675807.711   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+         1801675807.712  7088  7088 I Gralloc4: mapper 4.x is not supported
+         1801675807.801  7088  7088 D HostConnection: createUnique: call
+         1801675807.802  7088  7088 D HostConnection: HostConnection::get() New Host Connection established 0x75a0b88552d0, tid 7088
+         1801675807.837   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(32)
+         1801675807.885  7088  7088 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801675808.046   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(26)
+         1801675808.311   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(4)
+         1801675808.427   348   348 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1801675808.428   348   348 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1801675808.570   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675808.759   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(15)
+         1801675808.908   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(36)
+         1801675809.143   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1801675809.264   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(38)
+         1801638048.300     0     0 D logd    : logdr: UID=0 GID=0 PID=7090 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

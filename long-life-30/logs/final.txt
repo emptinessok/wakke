@@ -1,0 +1,733 @@
+--------- beginning of main
+         1827645114.239   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(20)
+         1827645114.304   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(22)
+         1827645114.342   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(20)
+         1827645114.452   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(3)
+         1827645114.718   374   466 D AudioFlinger: mixer(0x79062a135040) throttle end: throttle time(17)
+         1827645114.721   498   543 D EventSequenceValidator: dec AccIntentStartedEvents to 1
+         1827645114.728 13240 13240 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645114.728 13240 13240 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.data.Store.write(Store.kt:56)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.Alarms.update(Alarms.kt:14)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.Alarms.tryUpdate(Alarms.kt:21)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.dismiss(RingService.kt:190)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.onStartCommand(RingService.kt:81)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4326)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.access$1800(ActivityThread.java:237)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1951)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.os.Looper.loop(Looper.java:223)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.728 13240 13240 W SharedPreferencesImpl: 	... 25 more
+--------- beginning of system
+         1827645114.736   498   498 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1827645114.740   498   498 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 01 07:13:29 UTC 2027 (1827645209000)}], now=Wed Dec 01 07:11:54 UTC 2027 (1827645114736), nextUserAlarmTime=Thu Dec 02 07:11:39 UTC 2027 (1827731499000)
+         1827645114.740   498   498 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1827645114.741   498   498 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 01 22:00:00 UTC 2027 (1827698400000), in +14h48m5s264ms, now=Wed Dec 01 07:11:54 UTC 2027 (1827645114736)
+         1827645114.747 13240 13240 I Smena   : armed 2027-12-02T07:11:39Z
+         1827645114.749 13240 13240 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645114.749 13240 13240 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.data.Store.setArmed(Store.kt:71)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.Scheduler.sync(Scheduler.kt:77)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.Alarms.update(Alarms.kt:15)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.Alarms.tryUpdate(Alarms.kt:21)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.dismiss(RingService.kt:190)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.onStartCommand(RingService.kt:81)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4326)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.access$1800(ActivityThread.java:237)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1951)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.os.Looper.loop(Looper.java:223)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.749 13240 13240 W SharedPreferencesImpl: 	... 26 more
+         1827645114.767   759   759 D KeyguardClockSwitch: Updating clock: 711
+         1827645114.783 13240 13240 I Smena   : dismissed
+         1827645114.784   447  3432 D NuPlayerDriver: stop(0xecbc1600)
+         1827645114.785 13240 13240 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+         1827645114.785 13240 13240 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+         1827645114.785   447  3432 D NuPlayerDriver: reset(0xecbc1600) at state 8
+         1827645114.789   447 14722 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+         1827645114.789   454   985 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+         1827645114.790   454   985 V C2Store : in ~ComponentModule
+         1827645114.790   454   985 V C2Store : unloading dll
+         1827645114.791   498   543 D ColorDisplayService: Setting saturation level: 100
+         1827645114.792   447 14717 D NuPlayerDriver: notifyResetComplete(0xecbc1600)
+         1827645114.793 14913 14948 W WindDownScheduler: Missing wind down pause.
+         1827645114.794   447  3432 W AMessage: failed to post message as target looper for handler 0 is gone.
+         1827645114.796   348   348 I android.hardware.vibrator-service.example: Vibrator off
+         1827645114.797   498  1055 I MediaFocusControl: abandonAudioFocus() from uid/pid 10167/13240 clientId=android.media.AudioManager@b49f2bb
+         1827645114.798   446  8515 D AudioAnalytics: gc(1700, 2000): log size:1700 item map size:13, item map items:1700
+         1827645114.799   759  1007 I vol.Events: writeEvent level_changed STREAM_ALARM 6
+         1827645114.804 13240 13240 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645114.804 13240 13240 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.data.Store.setVolumeToRestore(Store.kt:110)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.AlarmSound$Companion.restoreVolume(AlarmSound.kt:270)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.AlarmSound.stop(AlarmSound.kt:87)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.finishRinging(RingService.kt:212)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.dismiss(RingService.kt:193)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at io.github.emptinessok.smena.alarm.RingService.onStartCommand(RingService.kt:81)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4326)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.access$1800(ActivityThread.java:237)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1951)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.os.Looper.loop(Looper.java:223)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.804 13240 13240 W SharedPreferencesImpl: 	... 26 more
+         1827645114.807   498  1814 W ActivityManager: stopServiceToken startId 2 is last, but have 1 remaining args
+         1827645114.874   498  1319 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP_SLEEPING
+         1827645114.891   759  1441 D KeyguardViewMediator: setOccluded false
+         1827645114.907 14913 14913 D AndroidRuntime: Shutting down VM
+         1827645114.913  1024  1038 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 18295(980KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4147KB/8294KB, paused 11us total 187.961ms
+         1827645114.915 14913 14948 W LauncherApi: Encountered an error getting actions for launcher
+         1827645114.915 14913 14948 W LauncherApi: kir: Failed to open database.
+         1827645114.915 14913 14948 W LauncherApi: 	at kiw.a(PG:69)
+         1827645114.915 14913 14948 W LauncherApi: 	at kiw.a(PG:23)
+         1827645114.915 14913 14948 W LauncherApi: 	at kik.a(Unknown Source:14)
+         1827645114.915 14913 14948 W LauncherApi: 	at mrx.a(PG:3)
+         1827645114.915 14913 14948 W LauncherApi: 	at njl.a(PG:3)
+         1827645114.915 14913 14948 W LauncherApi: 	at njm.run(PG:23)
+         1827645114.915 14913 14948 W LauncherApi: 	at nme.run(PG:2)
+         1827645114.915 14913 14948 W LauncherApi: 	at nmo.run(PG:6)
+         1827645114.915 14913 14948 W LauncherApi: 	at lmx.run(PG:2)
+         1827645114.915 14913 14948 W LauncherApi: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.915 14913 14948 W LauncherApi: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.915 14913 14948 W LauncherApi: 	at lku.run(Unknown Source:4)
+         1827645114.915 14913 14948 W LauncherApi: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.915 14913 14948 W LauncherApi: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1045)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:788)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:405)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:335)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:258)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+         1827645114.915 14913 14948 W LauncherApi: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:789)
+         1827645114.915 14913 14948 W LauncherApi: 	at kiw.a(PG:68)
+         1827645114.915 14913 14948 W LauncherApi: 	... 12 more
+--------- beginning of crash
+         1827645114.926 14913 14913 E AndroidRuntime: FATAL EXCEPTION: main
+         1827645114.926 14913 14913 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 14913
+         1827645114.926 14913 14913 E AndroidRuntime: msk: 
+         1827645114.926 14913 14913 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+         1827645114.926 14913 14913 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16793600] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+         1827645114.926 14913 14913 E AndroidRuntime: 	at kho.a(PG:19)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at mry.a(PG:3)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at njk.a(PG:3)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at njm.run(PG:23)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at nme.run(PG:2)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at nmn.run(PG:2)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at nmo.run(PG:6)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at lmx.run(PG:2)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.926 14913 14913 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at kgd.write(PG:3)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.d(PG:29)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.u(PG:31)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.a(PG:39)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oev.a(PG:3)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.b(PG:1560)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.a(PG:1789)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.a(PG:70)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oev.a(PG:16)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.b(PG:1557)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.a(PG:1789)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.a(PG:70)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oev.a(PG:16)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.b(PG:1557)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.a(PG:1789)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oer.a(PG:70)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at oev.a(PG:16)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.b(PG:1557)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ohc.a(PG:1789)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at ofn.a(PG:144)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at odo.a(PG:16)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+         1827645114.926 14913 14913 E AndroidRuntime: 	... 11 more
+         1827645114.926 14913 14913 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.926 14913 14913 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.926 14913 14913 E AndroidRuntime: 	... 34 more
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: Encountered uncaught exception.
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: msk: 
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16793600] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at kho.a(PG:19)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at kha.a(Unknown Source:17)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at mry.a(PG:3)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at njk.a(PG:3)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at njm.run(PG:23)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at nme.run(PG:2)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at nmn.run(PG:2)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at nmo.run(PG:6)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at lmx.run(PG:2)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at lku.run(Unknown Source:4)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at kgd.write(PG:3)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.d(PG:29)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.u(PG:31)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.a(PG:39)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oev.a(PG:3)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.b(PG:1560)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.a(PG:1789)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.a(PG:70)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oev.a(PG:16)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.b(PG:1557)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.a(PG:1789)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.a(PG:70)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oev.a(PG:16)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.b(PG:1557)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.a(PG:1789)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oer.a(PG:70)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at oev.a(PG:16)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.b(PG:1557)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ohc.a(PG:1789)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at ofn.a(PG:144)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at odo.a(PG:16)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at kha.a(Unknown Source:9)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	... 11 more
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.952 14913 14913 E UncaughtExceptionHandle: 	... 34 more
+         1827645114.960 14913 14913 I trace_manager: The following traces were active when the app crashed:
+         1827645114.960 14913 14913 I trace_manager: Trace: 0
+         1827645114.961 14913 14913 I trace_manager: 000000	api_call > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000099	api_call > Update AppSyncPreferences > 10 ms
+         1827645114.961 14913 14913 I trace_manager: 000108	api_call > Update AppSyncPreferences > Write AppSyncPreferences > 1 ms
+         1827645114.961 14913 14913 I trace_manager: Trace: 1
+         1827645114.961 14913 14913 I trace_manager: 000000	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000000	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > getEntryPoint > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000000	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > 163 ms
+         1827645114.961 14913 14913 I trace_manager: 000002	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DeviceEncryptedWindDownPreferences > 2 ms
+         1827645114.961 14913 14913 I trace_manager: 000002	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DeviceEncryptedWindDownPreferences > Initialize DeviceEncryptedWindDownPreferences > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000002	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DeviceEncryptedWindDownPreferences > Read DeviceEncryptedWindDownPreferences > 2 ms
+         1827645114.961 14913 14913 I trace_manager: 000017	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DndPreferences > 27 ms
+         1827645114.961 14913 14913 I trace_manager: 000017	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DndPreferences > Initialize DndPreferences > 2 ms
+         1827645114.961 14913 14913 I trace_manager: 000019	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get DndPreferences > Read DndPreferences > 25 ms
+         1827645114.961 14913 14913 I trace_manager: 000047	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get ScreenPreferences > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000047	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get ScreenPreferences > Initialize ScreenPreferences > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000047	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Get ScreenPreferences > Read ScreenPreferences > 0 ms
+         1827645114.961 14913 14913 I trace_manager: 000054	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Update DeviceEncryptedWindDownPreferences > 18 ms
+         1827645114.961 14913 14913 I trace_manager: 000056	Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED > handleBroadcast > Update DeviceEncryptedWindDownPreferences > Write DeviceEncryptedWindDownPreferences > 15 ms
+         1827645114.963  1228  9707 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645114.963  1228  9707 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):154)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):20)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.963  1228  9707 W SharedPreferencesImpl: 	... 22 more
+         1827645114.963  1228  9707 E FlatFileLogStore: Failed to record 1dropped logs
+         1827645114.964  1228  9707 E AsyncOperation: serviceID=40, operation=LogOperation
+         1827645114.964  1228  9707 E AsyncOperation: OperationException[Status{statusCode=Error writing log, resolution=null}]
+         1827645114.964  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645114.964  1228  9707 E AsyncOperation: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645114.964  1228  9707 E AsyncOperation: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645114.964  1228  9707 E AsyncOperation: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645114.964  1228  9707 E AsyncOperation: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645114.964  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.964  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.964  1228  9707 E AsyncOperation: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645114.964  1228  9707 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.964  1228  9707 E AsyncOperation: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.964  1228  9707 E AsyncOperation: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.964  1228  9707 E AsyncOperation: 	at bybb.d(:com.google.android.gms@201817023@20.18.17 (040800-311416286):1)
+         1827645114.964  1228  9707 E AsyncOperation: 	at bybb.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+         1827645114.964  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):36)
+         1827645114.964  1228  9707 E AsyncOperation: 	at byar.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645114.964  1228  9707 E AsyncOperation: 	at byer.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):13)
+         1827645114.964  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):22)
+         1827645114.964  1228  9707 E AsyncOperation: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):222)
+         1827645114.964  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):342)
+         1827645114.964  1228  9707 E AsyncOperation: 	... 8 more
+         1827645114.964  1228  9707 E AsyncOperation: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.964  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.964  1228  9707 E AsyncOperation: 	... 17 more
+         1827645114.966  1228  9707 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645114.966  1228  9707 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):154)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):20)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.966  1228  9707 W SharedPreferencesImpl: 	... 22 more
+         1827645114.966  1228  9707 E FlatFileLogStore: Failed to record 1dropped logs
+         1827645114.966  1228  9707 E AsyncOperation: serviceID=40, operation=LogOperation
+         1827645114.966  1228  9707 E AsyncOperation: OperationException[Status{statusCode=Error writing log, resolution=null}]
+         1827645114.966  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645114.966  1228  9707 E AsyncOperation: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645114.966  1228  9707 E AsyncOperation: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645114.966  1228  9707 E AsyncOperation: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645114.966  1228  9707 E AsyncOperation: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645114.966  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645114.966  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645114.966  1228  9707 E AsyncOperation: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645114.966  1228  9707 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:923)
+         1827645114.966  1228  9707 E AsyncOperation: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645114.966  1228  9707 E AsyncOperation: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645114.966  1228  9707 E AsyncOperation: 	at bybb.d(:com.google.android.gms@201817023@20.18.17 (040800-311416286):1)
+         1827645114.966  1228  9707 E AsyncOperation: 	at bybb.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+         1827645114.966  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):36)
+         1827645114.966  1228  9707 E AsyncOperation: 	at byar.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645114.966  1228  9707 E AsyncOperation: 	at byer.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):13)
+         1827645114.966  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):22)
+         1827645114.966  1228  9707 E AsyncOperation: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):222)
+         1827645114.966  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):342)
+         1827645114.966  1228  9707 E AsyncOperation: 	... 8 more
+         1827645114.966  1228  9707 E AsyncOperation: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645114.966  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645114.966  1228  9707 E AsyncOperation: 	... 17 more
+         1827645114.975   498 14993 I DropBoxManagerService: add tag=system_app_crash isTagEnabled=true flags=0x2
+         1827645114.978   498 14993 W DropBoxManagerService: Dropping: system_app_crash (2155 > 0 bytes)
+         1827645114.986 14913 14913 I Process : Sending signal. PID: 14913 SIG: 9
+         1827645114.993 13240 13255 W System  : A resource failed to call close. 
+         1827645114.993 13240 13255 I chatty  : uid=10167(io.github.emptinessok.smena) FinalizerDaemon identical 5 lines
+         1827645114.993 13240 13255 W System  : A resource failed to call close. 
+         1827645114.996   759   759 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1827645115.085   759   759 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1827645115.099   759   759 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1827645115.100   759   759 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(true)
+         1827645115.125   759   759 D KeyguardClockSwitch: Updating clock: 711
+         1827645115.130 14783 14995 W gF_HttpHelper: Log message : failed to create reports directory [CONTEXT service_id=29 ]
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: Error saving report. [CONTEXT service_id=29 ]
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: java.io.IOException: failed to create reports directory
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at wtb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at com.google.android.gms.feedback.FeedbackAsyncChimeraService.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):24)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at wqw.run(Unknown Source:24)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.136 14783 14995 E gf_FeedbackAsyncService: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.144   759   759 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1827645115.145   759   778 I ndroid.systemu: NativeAlloc concurrent copying GC freed 72252(2749KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 9658KB/18MB, paused 19us total 418.439ms
+         1827645115.145   759   759 D KeyguardViewMediator: adjustStatusBarLocked: mShowing=true mOccluded=false isSecure=true force=false --> flags=0x1200000
+         1827645115.153   498   727 W System.err: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.153   498   727 W System.err: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.153   498   727 W System.err: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.153   498   727 W System.err: 	at android.graphics.Bitmap.nativeCompress(Native Method)
+         1827645115.153   498   727 W System.err: 	at android.graphics.Bitmap.compress(Bitmap.java:1440)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645115.156  1228  6754 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):154)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):20)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.156  1228  6754 W SharedPreferencesImpl: 	... 22 more
+         1827645115.158  1228  6754 E FlatFileLogStore: Failed to record 1dropped logs
+         1827645115.158  1228  6754 E AsyncOperation: serviceID=40, operation=LogOperation
+         1827645115.158  1228  6754 E AsyncOperation: OperationException[Status{statusCode=Error writing log, resolution=null}]
+         1827645115.158  1228  6754 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.158  1228  6754 E AsyncOperation: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.158  1228  6754 E AsyncOperation: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.158  1228  6754 E AsyncOperation: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.158  1228  6754 E AsyncOperation: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.158  1228  6754 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.158  1228  6754 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.158  1228  6754 E AsyncOperation: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.158  1228  6754 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.158  1228  6754 E AsyncOperation: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.158  1228  6754 E AsyncOperation: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.158  1228  6754 E AsyncOperation: 	at bybb.d(:com.google.android.gms@201817023@20.18.17 (040800-311416286):1)
+         1827645115.158  1228  6754 E AsyncOperation: 	at bybb.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+         1827645115.158  1228  6754 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):36)
+         1827645115.158  1228  6754 E AsyncOperation: 	at byar.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645115.158  1228  6754 E AsyncOperation: 	at byer.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):13)
+         1827645115.158  1228  6754 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):22)
+         1827645115.158  1228  6754 E AsyncOperation: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):222)
+         1827645115.158  1228  6754 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):342)
+         1827645115.158  1228  6754 E AsyncOperation: 	... 8 more
+         1827645115.158  1228  6754 E AsyncOperation: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.158  1228  6754 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.158  1228  6754 E AsyncOperation: 	... 17 more
+         1827645115.159   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$StoreWriteQueueItem.writeBuffer(TaskSnapshotPersister.java:418)
+         1827645115.159   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$StoreWriteQueueItem.write(TaskSnapshotPersister.java:365)
+         1827645115.159   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$1.run(TaskSnapshotPersister.java:284)
+         1827645115.159   498   727 W System.err: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.159   498   727 W System.err: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.159   498   727 W System.err: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.159   498   727 W System.err: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.159   498   727 W System.err: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.159   498   727 W System.err: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: Logging to Clearcut failed.
+         1827645115.159 14868 14868 E ClientLoggingReceiver: ida: 31005: Error writing log
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at jjk.a(Unknown Source:7)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at iek.handleMessage(PG:9)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at android.os.Looper.loop(Looper.java:223)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645115.159 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645115.159   498   727 W System.err: 	... 6 more
+         1827645115.159   498   727 D skia    : ------- write threw an exception
+         1827645115.167  1228  9707 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645115.167  1228  9707 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):154)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):20)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.167  1228  9707 W SharedPreferencesImpl: 	... 22 more
+         1827645115.167  1228  9707 E FlatFileLogStore: Failed to record 1dropped logs
+         1827645115.167  1228  9707 E AsyncOperation: serviceID=40, operation=LogOperation
+         1827645115.167  1228  9707 E AsyncOperation: OperationException[Status{statusCode=Error writing log, resolution=null}]
+         1827645115.167  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.167  1228  9707 E AsyncOperation: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.167  1228  9707 E AsyncOperation: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.167  1228  9707 E AsyncOperation: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.167  1228  9707 E AsyncOperation: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.167  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.167  1228  9707 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.167  1228  9707 E AsyncOperation: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.167  1228  9707 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.167  1228  9707 E AsyncOperation: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.167  1228  9707 E AsyncOperation: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.167  1228  9707 E AsyncOperation: 	at bybb.d(:com.google.android.gms@201817023@20.18.17 (040800-311416286):1)
+         1827645115.167  1228  9707 E AsyncOperation: 	at bybb.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+         1827645115.167  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):36)
+         1827645115.167  1228  9707 E AsyncOperation: 	at byar.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645115.167  1228  9707 E AsyncOperation: 	at byer.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):13)
+         1827645115.167  1228  9707 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):22)
+         1827645115.167  1228  9707 E AsyncOperation: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):222)
+         1827645115.167  1228  9707 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):342)
+         1827645115.167  1228  9707 E AsyncOperation: 	... 8 more
+         1827645115.167  1228  9707 E AsyncOperation: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.167  1228  9707 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.167  1228  9707 E AsyncOperation: 	... 17 more
+         1827645115.170 14868 14868 E ClientLoggingReceiver: Logging to Clearcut failed.
+         1827645115.170 14868 14868 E ClientLoggingReceiver: ida: 31005: Error writing log
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at jjk.a(Unknown Source:7)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at iek.handleMessage(PG:9)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at android.os.Looper.loop(Looper.java:223)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645115.170 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645115.175   498  1054 I ActivityManager: Process com.google.android.apps.wellbeing (pid 14913) has died: fg  BFGS
+         1827645115.175  1024  1024 I ActivityThread: Removing dead content provider:android.content.ContentProviderProxy@9c31547
+         1827645115.177  1228  6754 W SharedPreferencesImpl: writeToFile: Got exception:
+         1827645115.177  1228  6754 W SharedPreferencesImpl: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:202)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$900(SharedPreferencesImpl.java:59)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl.access$100(SharedPreferencesImpl.java:59)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):154)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):20)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.177  1228  6754 W SharedPreferencesImpl: 	... 22 more
+         1827645115.178  1228  6754 E FlatFileLogStore: Failed to record 1dropped logs
+         1827645115.178  1228  6754 E AsyncOperation: serviceID=40, operation=LogOperation
+         1827645115.178  1228  6754 E AsyncOperation: OperationException[Status{statusCode=Error writing log, resolution=null}]
+         1827645115.178  1228  6754 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):358)
+         1827645115.178  1228  6754 E AsyncOperation: 	at zus.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):10)
+         1827645115.178  1228  6754 E AsyncOperation: 	at blot.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):2)
+         1827645115.178  1228  6754 E AsyncOperation: 	at sji.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):12)
+         1827645115.178  1228  6754 E AsyncOperation: 	at sji.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):7)
+         1827645115.178  1228  6754 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1827645115.178  1228  6754 E AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1827645115.178  1228  6754 E AsyncOperation: 	at spj.run(:com.google.android.gms@201817023@20.18.17 (040800-311416286):0)
+         1827645115.178  1228  6754 E AsyncOperation: 	at java.lang.Thread.run(Thread.java:923)
+         1827645115.178  1228  6754 E AsyncOperation: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.178  1228  6754 E AsyncOperation: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.178  1228  6754 E AsyncOperation: 	at bybb.d(:com.google.android.gms@201817023@20.18.17 (040800-311416286):1)
+         1827645115.178  1228  6754 E AsyncOperation: 	at bybb.b(:com.google.android.gms@201817023@20.18.17 (040800-311416286):11)
+         1827645115.178  1228  6754 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):36)
+         1827645115.178  1228  6754 E AsyncOperation: 	at byar.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):8)
+         1827645115.178  1228  6754 E AsyncOperation: 	at byer.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):13)
+         1827645115.178  1228  6754 E AsyncOperation: 	at bybb.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):22)
+         1827645115.178  1228  6754 E AsyncOperation: 	at qym.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):222)
+         1827645115.178  1228  6754 E AsyncOperation: 	at qxi.a(:com.google.android.gms@201817023@20.18.17 (040800-311416286):342)
+         1827645115.178  1228  6754 E AsyncOperation: 	... 8 more
+         1827645115.178  1228  6754 E AsyncOperation: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.178  1228  6754 E AsyncOperation: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.178  1228  6754 E AsyncOperation: 	... 17 more
+         1827645115.179   287   287 I Zygote  : Process 14913 exited due to signal 9 (Killed)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: Logging to Clearcut failed.
+         1827645115.195 14868 14868 E ClientLoggingReceiver: ida: 31005: Error writing log
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at jjk.a(Unknown Source:7)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at iek.handleMessage(PG:9)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at android.os.Looper.loop(Looper.java:223)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at java.lang.reflect.Method.invoke(Native Method)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+         1827645115.195 14868 14868 E ClientLoggingReceiver: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+         1827645115.195   498  1054 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1827645115.196   498   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1827645115.210   498   727 W System.err: java.io.IOException: write failed: ENOSPC (No space left on device)
+         1827645115.210   498   727 W System.err: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+         1827645115.210   498   727 W System.err: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+         1827645115.210   498   727 W System.err: 	at android.graphics.Bitmap.nativeCompress(Native Method)
+         1827645115.210   498   727 W System.err: 	at android.graphics.Bitmap.compress(Bitmap.java:1440)
+         1827645115.210   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$StoreWriteQueueItem.writeBuffer(TaskSnapshotPersister.java:438)
+         1827645115.210   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$StoreWriteQueueItem.write(TaskSnapshotPersister.java:365)
+         1827645115.210   498   727 W System.err: 	at com.android.server.wm.TaskSnapshotPersister$1.run(TaskSnapshotPersister.java:284)
+         1827645115.210   498   727 W System.err: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+         1827645115.210   498   727 W System.err: 	at libcore.io.Linux.writeBytes(Native Method)
+         1827645115.210   498   727 W System.err: 	at libcore.io.Linux.write(Linux.java:293)
+         1827645115.210   498   727 W System.err: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+         1827645115.210   498   727 W System.err: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+         1827645115.210   498   727 W System.err: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+         1827645115.210   498   727 W System.err: 	... 6 more
+         1827645115.210   498   727 D skia    : ------- write threw an exception
+         1827645115.219   498   551 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 14913 in 43ms
+         1827645115.221   759   759 D StatusBar: disable<e i a s b H!R!c s > disable2<q i n >
+         1827645115.686   759   759 D ProxSensor: ProxListener registered multiple times: com.android.systemui.classifier.brightline.-$$Lambda$BrightLineFalsingManager$DCb2WK5QgVL78Az07qEbZU0x84o@49e17ef
+--------- beginning of kernel
+         1827645117.122     0     0 D logd    : logdr: UID=0 GID=0 PID=15004 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1827645117.175     0     0 D logd    : logdr: UID=0 GID=0 PID=15010 n tail=0 logMask=10 pid=0 start=0ns timeout=0ns
+         1827645117.192     0     0 D logd    : logdr: UID=0 GID=0 PID=15013 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1827645116.637 15018 15018 I check   : state
+         1827645116.660 13240 13240 I Smena   : state smena 5;alarm 1 07:11:39 1 WEEKLY 1234567 - 8 0 rassvet 0:tihoe - Проверка;settings 10 30 1 SYSTEM 8 rassvet 5:tihoe 10;
+         1827645116.662 15022 15024 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+         1827645118.279     0     0 D logd    : logdr: UID=0 GID=0 PID=15025 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1827645117.718 15030 15032 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+         1827645118.338     0     0 D logd    : logdr: UID=0 GID=0 PID=15033 n tail=0 logMask=10 pid=0 start=0ns timeout=0ns
+         1827645118.354     0     0 D logd    : logdr: UID=0 GID=0 PID=15036 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

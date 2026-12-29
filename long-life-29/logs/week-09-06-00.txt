@@ -1,0 +1,372 @@
+--------- beginning of system
+         1802152785.008  1910  1910 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1802152785.010  1910  1910 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+--------- beginning of main
+         1802152785.014  2074  2074 D KeyguardClockSwitch: Updating clock: 559
+         1802152785.027  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Mon Feb 08 07:01:50 UTC 2027 (1802070110000)}], now=Tue Feb 09 05:59:45 UTC 2027 (1802152785010), nextUserAlarmTime=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)
+         1802152785.027  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1802152785.027  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +1h0m14s990ms, now=Tue Feb 09 05:59:45 UTC 2027 (1802152785010)
+         1802152785.028  1910  1910 D ConditionProviders.SCP: onReceive ScheduleConditionProvider.EVALUATE
+         1802152785.029  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)}], now=Tue Feb 09 05:59:45 UTC 2027 (1802152785028), nextUserAlarmTime=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)
+         1802152785.029  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1802152785.032  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +1h0m14s972ms, now=Tue Feb 09 05:59:45 UTC 2027 (1802152785028)
+         1802152785.038  1910  1935 I UsageStatsService: Time changed in UsageStats by 82764 seconds
+         1802152785.038  1910  1935 I UsageStatsService: User[0] Flushing usage stats to disk
+         1802152785.052  1910  1910 V SettingsProvider: Notifying for 0: content://settings/global/zen_mode_config_etag
+         1802152785.052  1732  1987 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152785.053  1732  1851 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152785.055  1732  1851 I chatty  : uid=1041(audioserver) Binder:1732_1 identical 13 lines
+         1802152785.055  1732  1851 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152785.062  6303  6303 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1802152785.066  2074  2262 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1802152785.068  1910  2735 I MediaFocusControl: requestAudioFocus() from uid/pid 10146/5893 clientId=android.media.AudioManager@bfd7302 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1802152785.071  1910  1935 I UsageStatsDatabase: Time changed by +22h59m24s52ms. files deleted: 0 files moved: 4
+         1802152785.073  1776  3345 D NuPlayerDriver: NuPlayerDriver(0xede22880) created, clientPid(5893)
+         1802152785.074  1776  3345 I Codec2Client: Creating a Codec2 client to service "software"
+         1802152785.074  1776  3345 I Codec2Client: Client to Codec2 service "software" created
+         1802152785.079  1776  8539 D GenericSource: FileSource remote
+         1802152785.083  1910  1935 I UsageStatsService: User[0] Rollover scheduled @ 2027-02-10 05:51:24(1802238684435)
+         1802152785.084  1776  8538 I GenericSource: start
+         1802152785.084  5893  5893 I Smena   : playing builtin tihoe at 0.3162278
+         1802152785.084  5893  5893 I Smena   : music until 2027-02-09T06:00:00Z
+         1802152785.085  6303  8265 I AlarmClock: Connected Dock: null
+         1802152785.086  1776  8543 I OMXClient: IOmx service obtained
+         1802152785.086  1781  1781 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+         1802152785.087  6303  8265 I AlarmClock: Removing AlarmClockInfo
+         1802152785.087  1781  1781 E OMXNodeInstance: setConfig(0xec418c00:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+         1802152785.087  1776  8543 I ACodec  : codec does not support config priority (err -2147483648)
+         1802152785.087  1781  1781 E OMXNodeInstance: getConfig(0xec418c00:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+         1802152785.088  1776  8543 I MediaCodec: MediaCodec will operate in async mode
+         1802152785.089  6303  6303 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1802152785.091  6303  6303 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 1 ms
+         1802152785.100  1732  1851 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000006)
+         1802152785.100  1732  1851 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+         1802152785.100  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152785.104  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10730680 , only wrote 10730674
+         1802152785.105  2241  8534 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1802152785.121  5893  5893 I Smena   : resync after android.intent.action.TIME_SET
+         1802152785.124  2241  8546 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1802152785.127  2241  8536 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1802152785.127  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1802152785.127  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)}], now=Tue Feb 09 05:59:45 UTC 2027 (1802152785127), nextUserAlarmTime=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)
+         1802152785.127  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1802152785.129  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +1h0m14s873ms, now=Tue Feb 09 05:59:45 UTC 2027 (1802152785127)
+         1802152785.130  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1802152785.132  5893  5893 I Smena   : armed 2027-02-09T06:00:00Z
+         1802152785.134  2074  2074 D KeyguardClockSwitch: Updating clock: 559
+         1802152785.136  2241  8536 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1802152785.163  1910  2026 D NotificationSQLiteLog: Pruned event entries: 3
+         1802152785.174  1910  3091 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.QuietActivity} from uid 10146
+         1802152785.182  1910  3091 W InputReader: Device has associated, but no associated display id.
+         1802152785.182  5893  5893 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@1437650
+         1802152785.182  1910  3091 W InputReader: Device has associated, but no associated display id.
+         1802152785.182  1910  3091 I chatty  : uid=1000(system) Binder:1910_17 identical 7 lines
+         1802152785.182  1910  3091 W InputReader: Device has associated, but no associated display id.
+         1802152785.184  1910  3091 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:turnScreenOnFlag)...
+         1802152785.184  1910  1910 W UsageStatsService: Event reported without a package name, eventType:15
+         1802152785.190  1910  1945 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+         1802152785.198  1910  1945 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1802152785.199  1910  1945 V DisplayPowerController: Brightness [102] reason changing to: 'manual', previous reason: 'screen_off'.
+         1802152785.200  1736  1736 D SurfaceFlinger: Setting power mode 2 on display 0
+         1802152785.200  1736  1736 D SurfaceFlinger: Finished setting power mode 2 on display 0
+         1802152785.204  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1802152785.204  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1802152785.211  1700  2675 W EmuHWC2 : No layers, exit, buffer 0x0
+         1802152785.212  2074  2074 D KeyguardClockSwitch: Updating clock: 559
+         1802152785.212  1910  1930 I DisplayManagerService: Display device changed state: "Built-in Screen", ON
+         1802152785.219  2074  2074 D KeyguardClockSwitch: Updating clock: 559
+         1802152785.319  1910  1945 I DisplayPowerController: Unblocked screen on after 129 ms
+         1802152785.330  2510  2510 I DeviceStatusMonitor: onReceive() : Action = android.intent.action.SCREEN_ON
+         1802152785.416  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152785.420  1699  1699 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152785.486  2074  2074 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1802152785.518  2074  2074 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1802152785.529  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1802152785.535  2074  2074 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1802152785.568  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/volume_alarm_speaker
+         1802152785.569  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152785.676  1910  1935 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.QuietActivity: +424ms
+         1802152785.796  1910  1945 V DisplayPowerController: Brightness [2] reason changing to: 'override', previous reason: 'manual'.
+         1802152785.811  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1802152785.895  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1802152785.896  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152785.915  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1802152785.974  2074  2074 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1802152785.976  1910  1935 E memtrack: Couldn't load memtrack module
+         1802152785.976  1910  1935 W android.os.Debug: failed to get memory consumption info: -1
+         1802152786.102  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152786.178  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10778052 , only wrote 10777605
+         1802152786.178  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.182  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10777801 , only wrote 10777605
+         1802152786.195  2074  2546 D HostConnection: HostConnection::get() New Host Connection established 0x7eedce058240, tid 2546
+         1802152786.203  2074  2546 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1802152786.204  2074  2546 D EGL_emulation: eglCreateContext: 0x7eedce2f87e0: maj 3 min 0 rcv 3
+         1802152786.212  2074  2546 D EGL_emulation: eglMakeCurrent: 0x7eedce2f87e0: ver 3 0 (tinfo 0x7eedce2890e0)
+         1802152786.219  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(5)
+         1802152786.433  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152786.502  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.508  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.566  1732  1855 D AF::Track: interceptBuffer: took 2305us to intercept 0 tracks
+         1802152786.589  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.620  1732  1855 D AF::Track: interceptBuffer: took 10988us to intercept 0 tracks
+         1802152786.650  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10798239 , only wrote 10798096
+         1802152786.651  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10798112 , only wrote 10798096
+         1802152786.671  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10798969 , only wrote 10798757
+         1802152786.696  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.702  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1802152786.724  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152786.777  2074  2074 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+         1802152786.947  2074  2342 I OpenGLRenderer: Davey! duration=1301ms; Flags=0, IntendedVsync=511145725666, Vsync=511612392314, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=511626818730, AnimationStart=511626861120, PerformTraversalsStart=511627179890, DrawStart=511744215340, SyncQueued=512271912580, SyncStart=512339840580, IssueDrawCommandsStart=512358435520, SwapBuffers=512482049610, FrameCompleted=512515459760, DequeueBufferDuration=39000, QueueBufferDuration=459000, 
+         1802152787.018  1732  1855 D AF::Track: interceptBuffer: took 3082us to intercept 0 tracks
+         1802152787.040  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1802152787.045  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152787.078  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1802152787.079  2074  2342 I OpenGLRenderer: Davey! duration=1010ms; Flags=1, IntendedVsync=511628738115, Vsync=512345404753, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=512346179400, AnimationStart=512346221380, PerformTraversalsStart=512357521720, DrawStart=512606099080, SyncQueued=512608891870, SyncStart=512617057910, IssueDrawCommandsStart=512620290370, SwapBuffers=512645879320, FrameCompleted=512647454210, DequeueBufferDuration=802000, QueueBufferDuration=216000, 
+         1802152787.096  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1802152787.136  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10819300 , only wrote 10819248
+         1802152787.631  1732  1855 D AF::Track: interceptBuffer: took 227us to intercept 0 tracks
+         1802152787.694  1732  1855 D AF::Track: interceptBuffer: took 4941us to intercept 0 tracks
+         1802152787.752  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10846383 , only wrote 10846349
+         1802152787.753  1732  1855 D AF::Track: interceptBuffer: took 295us to intercept 0 tracks
+         1802152787.766  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(7)
+         1802152787.770  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152787.867  1732  1855 D AF::Track: interceptBuffer: took 429us to intercept 0 tracks
+         1802152788.012  1732  1855 D AF::Track: interceptBuffer: took 2350us to intercept 0 tracks
+         1802152788.043  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(3)
+         1802152788.145  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(11)
+         1802152788.629  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(19)
+         1802152788.728  1732  1855 D AF::Track: interceptBuffer: took 289us to intercept 0 tracks
+         1802152789.238  1732  1855 D AF::Track: interceptBuffer: took 819us to intercept 0 tracks
+         1802152789.261  1910  2913 D WificondControl: Scan result ready event
+         1802152790.437  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152790.573  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10970752 , only wrote 10970617
+         1802152790.583  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10971077 , only wrote 10970617
+         1802152790.600  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10971349 , only wrote 10971278
+         1802152790.925  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(8)
+         1802152790.987  1732  1855 D AF::Track: interceptBuffer: took 335us to intercept 0 tracks
+         1802152791.146  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 10995382 , only wrote 10995074
+         1802152791.220  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152791.311  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11002357 , only wrote 11002345
+         1802152791.356  1732  1855 D AF::Track: interceptBuffer: took 318us to intercept 0 tracks
+         1802152791.372  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11005034 , only wrote 11004989
+         1802152791.403  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11006318 , only wrote 11006311
+         1802152791.477  1732  1855 D AF::Track: interceptBuffer: took 218us to intercept 0 tracks
+         1802152791.592  1732  1855 D AF::Track: interceptBuffer: took 3253us to intercept 0 tracks
+         1802152791.714  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(3)
+         1802152791.734  1732  1855 D AF::Track: interceptBuffer: took 384us to intercept 0 tracks
+         1802152791.945  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11030249 , only wrote 11030107
+         1802152792.450  1732  1855 D AF::Track: interceptBuffer: took 754us to intercept 0 tracks
+         1802152792.588  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(5)
+         1802152792.654  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11061373 , only wrote 11061174
+         1802152792.657  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11061305 , only wrote 11061174
+         1802152792.673  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11061856 , only wrote 11061835
+         1802152792.759  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(2)
+         1802152792.827  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(10)
+         1802152792.993  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(5)
+         1802152793.630  1732  1855 D AF::Track: interceptBuffer: took 556us to intercept 0 tracks
+         1802152793.713  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152794.143  1732  1855 D AF::Track: interceptBuffer: took 998us to intercept 0 tracks
+         1802152794.183  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(3)
+         1802152794.238  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(14)
+         1802152794.254  2383  2394 I m.android.phon: Background young concurrent copying GC freed 20539(1683KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 1819KB/3615KB, paused 538us total 126.502ms
+         1802152794.414  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11138631 , only wrote 11138511
+         1802152794.430  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11139214 , only wrote 11139172
+         1802152794.456  1732  1855 D AF::Track: interceptBuffer: took 998us to intercept 0 tracks
+         1802152795.334  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11179045 , only wrote 11178832
+         1802152795.338  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11178996 , only wrote 11178832
+         1802152795.522  5893  5907 I ptinessok.smen: Background young concurrent copying GC freed 18011(680KB) AllocSpace objects, 2(104KB) LOS objects, 19% free, 3612KB/4497KB, paused 14.145ms total 41.773ms
+         1802152795.785  1732  1855 D AF::Track: interceptBuffer: took 5746us to intercept 0 tracks
+         1802152796.044  1732  1855 D AF::Track: interceptBuffer: took 4123us to intercept 0 tracks
+         1802152796.208  1732  1855 D AF::Track: interceptBuffer: took 290us to intercept 0 tracks
+         1802152796.330  1732  1855 D AF::Track: interceptBuffer: took 2733us to intercept 0 tracks
+         1802152796.367  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11224191 , only wrote 11223780
+         1802152796.384  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11224536 , only wrote 11224441
+         1802152796.750  1732  1855 D AF::Track: interceptBuffer: took 434us to intercept 0 tracks
+         1802152796.768  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(5)
+         1802152796.963  1732  1855 D AF::Track: interceptBuffer: took 207us to intercept 0 tracks
+         1802152797.374  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11268127 , only wrote 11268067
+         1802152797.394  1732  1855 D AF::Track: interceptBuffer: took 394us to intercept 0 tracks
+         1802152797.421  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(4)
+         1802152797.711  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11282888 , only wrote 11282609
+         1802152797.761  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152797.971  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(4)
+         1802152799.150  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11346092 , only wrote 11346065
+         1802152799.331  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(8)
+         1802152799.473  1732  1855 D AF::Track: interceptBuffer: took 3300us to intercept 0 tracks
+         1802152799.721  1732  1855 D AF::Track: interceptBuffer: took 1748us to intercept 0 tracks
+         1802152799.763  1732  1855 D AF::Track: interceptBuffer: took 7195us to intercept 0 tracks
+         1802152799.899  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(10)
+         1802152800.015  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1802152800.019  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1802152800.019  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 09 06:00:00 UTC 2027 (1802152800000)}], now=Tue Feb 09 06:00:00 UTC 2027 (1802152800019), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1802152800.019  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=alarmCanceled
+         1802152800.025  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +59m59s981ms, now=Tue Feb 09 06:00:00 UTC 2027 (1802152800019)
+         1802152800.026  1910  1910 V SettingsProvider: Notifying for 0: content://settings/secure/snoozed_schedule_condition_provider
+         1802152800.032  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1802152800.089  5893  5893 I Smena   : fired 2027-02-09T06:00:00Z
+         1802152800.094  5893  5893 I Smena   : armed 2027-02-09T07:00:00Z
+         1802152800.101  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11388017 , only wrote 11387708
+         1802152800.103  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11387774 , only wrote 11387708
+         1802152800.122  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11388536 , only wrote 11388369
+         1802152800.127  2074  2074 D KeyguardClockSwitch: Updating clock: 600
+         1802152800.135  1910  1910 W Looper  : Slow dispatch took 109ms main h=com.android.server.notification.NotificationManagerService$WorkerHandler c=com.android.server.notification.NotificationManagerService$10$1@aead163 m=0
+         1802152800.154  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152800.156  5893  5893 I Smena   : armed 2027-02-09T06:01:50Z
+         1802152800.162  2074  2074 D KeyguardClockSwitch: Updating clock: 600
+         1802152800.164  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152800.164  1732  1851 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152800.165  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152800.165  1732  1851 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152800.165  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152800.165  1732  1851 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152800.166  1732  1987 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152800.169  1732  1987 I chatty  : uid=1041(audioserver) Binder:1732_3 identical 11 lines
+         1802152800.169  1732  1987 D AF::TrackHandle: OpPlayAudio: track:58 usage:13 not muted
+         1802152800.170  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1802152800.170  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1802152800.170  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 09 06:00:00 UTC 2027 (1802152800170), nextUserAlarmTime=Tue Feb 09 06:01:50 UTC 2027 (1802152910000)
+         1802152800.170  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1802152800.171  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152800.181  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +59m59s830ms, now=Tue Feb 09 06:00:00 UTC 2027 (1802152800170)
+         1802152800.195  1732  1851 I chatty  : uid=1041(audioserver) Binder:1732_1 identical 11 lines
+         1802152800.197  1732  1851 D AF::TrackHandle: OpPlayAudio: track:74 usage:4 not muted
+         1802152800.207  1910  1926 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10146
+         1802152800.218  1910  1931 E system_server: Invalid ID 0x00000000.
+         1802152800.220  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1802152800.232  1910  1910 V SettingsProvider: Notifying for 0: content://settings/global/zen_mode_config_etag
+         1802152800.236  1910  1910 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1802152800.241  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1802152800.241  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 09 06:01:50 UTC 2027 (1802152910000)}], now=Tue Feb 09 06:00:00 UTC 2027 (1802152800241), nextUserAlarmTime=Tue Feb 09 06:01:50 UTC 2027 (1802152910000)
+         1802152800.241  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1802152800.243  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +59m59s759ms, now=Tue Feb 09 06:00:00 UTC 2027 (1802152800241)
+         1802152800.254  1776  3345 D NuPlayerDriver: stop(0xede22880)
+         1802152800.254  5893  5893 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+         1802152800.254  5893  5893 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+         1802152800.254  1776  3345 D NuPlayerDriver: reset(0xede22880) at state 8
+         1802152800.254  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152800.274  1776  8538 D NuPlayerDriver: notifyResetComplete(0xede22880)
+         1802152800.274  1776  3345 W AMessage: failed to post message as target looper for handler 0 is gone.
+         1802152800.278  1910  2913 I MediaFocusControl: abandonAudioFocus() from uid/pid 10146/5893 clientId=android.media.AudioManager@bfd7302
+         1802152800.280  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1802152800.285  2074  2262 I vol.Events: writeEvent level_changed STREAM_ALARM 6
+         1802152800.285  2074  2074 D KeyguardClockSwitch: Updating clock: 600
+         1802152800.290  2074  2262 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1802152800.291  1910  1926 I MediaFocusControl: requestAudioFocus() from uid/pid 10146/5893 clientId=android.media.AudioManager@bfd7302 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1802152800.294  1776  3345 D NuPlayerDriver: NuPlayerDriver(0xede22b00) created, clientPid(5893)
+         1802152800.294  1776  3345 I Codec2Client: Creating a Codec2 client to service "software"
+         1802152800.295  1776  3345 I Codec2Client: Client to Codec2 service "software" created
+         1802152800.298  1776  8598 D GenericSource: FileSource remote
+         1802152800.300  2074  2074 D KeyguardClockSwitch: Updating clock: 600
+         1802152800.313  5893  5907 I ptinessok.smen: Background concurrent copying GC freed 12205(501KB) AllocSpace objects, 10(520KB) LOS objects, 49% free, 3799KB/7598KB, paused 617us total 155.671ms
+         1802152800.331  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152800.380  1776  8597 I GenericSource: start
+         1802152800.380  5893  5893 I Smena   : playing builtin rassvet at 0.3162278
+         1802152800.381  5893  5893 I Smena   : ringing
+         1802152800.386  5893  5893 I Smena   : armed 2027-02-09T06:01:50Z
+         1802152800.388  1776  8602 I OMXClient: IOmx service obtained
+         1802152800.388  1781  1838 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+         1802152800.388  1781  1838 E OMXNodeInstance: setConfig(0xec4191a0:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+         1802152800.388  1776  8602 I ACodec  : codec does not support config priority (err -2147483648)
+         1802152800.388  1781  1838 E OMXNodeInstance: getConfig(0xec4191a0:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+         1802152800.388  1910  1910 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1802152800.389  1910  1910 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 09 06:01:50 UTC 2027 (1802152910000)}], now=Tue Feb 09 06:00:00 UTC 2027 (1802152800388), nextUserAlarmTime=Tue Feb 09 06:01:50 UTC 2027 (1802152910000)
+         1802152800.389  1910  1910 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1802152800.389  1776  8602 I MediaCodec: MediaCodec will operate in async mode
+         1802152800.390  1910  1910 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 09 07:00:00 UTC 2027 (1802156400000), in +59m59s612ms, now=Tue Feb 09 06:00:00 UTC 2027 (1802152800388)
+         1802152800.410  1732  1852 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000006)
+         1802152800.410  1732  1852 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+         1802152800.422  1732  1852 D AF::TrackHandle: OpPlayAudio: track:75 usage:4 not muted
+         1802152800.426  1910  1926 W InputReader: Device has associated, but no associated display id.
+         1802152800.426  1910  1926 I chatty  : uid=1000(system) Binder:1910_2 identical 8 lines
+         1802152800.426  1910  1926 W InputReader: Device has associated, but no associated display id.
+         1802152800.446  2074  2074 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@f8731fc
+         1802152800.456  1776  8600 D AudioTrack: getTimestamp_l(34): device stall time corrected using current time 526025206950
+         1802152800.471  1910  1926 E VibratorService: vibratorOff command failed (1).
+         1802152800.476  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152800.485  1910  1945 V DisplayPowerController: Brightness [102] reason changing to: 'manual', previous reason: 'override'.
+         1802152800.549  1732  1855 D AF::Track: interceptBuffer: took 647us to intercept 0 tracks
+         1802152800.636  2074  2074 D KeyguardClockSwitch: Updating clock: 600
+         1802152800.684  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 6639616
+         1802152800.724  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152800.726  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152800.729  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152800.742  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1802152800.748  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152800.993  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1802152801.008  1672  6411 I chatty  : uid=1041(audioserver) writer identical 1 line
+         1802152801.023  1672  6411 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1802152801.044  1732  1855 D AF::Track: interceptBuffer: took 2095us to intercept 0 tracks
+         1802152801.054  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1802152801.060  2074  2103 I ndroid.systemu: NativeAlloc concurrent copying GC freed 93339(3098KB) AllocSpace objects, 0(0B) LOS objects, 46% free, 7085KB/12MB, paused 535us total 320.311ms
+         1802152801.139  2559  2570 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 2263(193KB) AllocSpace objects, 1(80KB) LOS objects, 49% free, 2984KB/5969KB, paused 527us total 417.596ms
+         1802152801.156  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152801.181  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1802152801.278  5893  5920 I chatty  : uid=10146(io.github.emptinessok.smena) RenderThread identical 1 line
+         1802152801.448  5893  5920 D EGL_emulation: eglMakeCurrent: 0x7eee1d84cec0: ver 3 0 (tinfo 0x7eeead7ad860)
+         1802152801.491  2074  2342 D EGL_emulation: eglMakeCurrent: 0x7eedd1b89140: ver 3 0 (tinfo 0x7eedcfb9f680)
+         1802152801.526  1910  6001 D HostConnection: HostConnection::get() New Host Connection established 0x7eee1dc96b60, tid 6001
+         1802152801.544  1910  6001 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1802152801.550  1910  6001 D EGL_emulation: eglCreateContext: 0x7eedbd4192c0: maj 3 min 0 rcv 3
+         1802152801.553  1910  6001 D EGL_emulation: eglMakeCurrent: 0x7eedbd4192c0: ver 3 0 (tinfo 0x7eee1ddac700)
+         1802152801.667  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11456504 , only wrote 11456452
+         1802152801.667  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11456477 , only wrote 11456452
+         1802152801.956  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11469191 , only wrote 11469011
+         1802152801.976  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11469867 , only wrote 11469672
+         1802152801.994  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152802.084  1732  1855 D AF::Track: interceptBuffer: took 307us to intercept 0 tracks
+         1802152802.248  1910  1921 I system_server: NativeAlloc concurrent copying GC freed 55404(3392KB) AllocSpace objects, 26(680KB) LOS objects, 34% free, 11MB/17MB, paused 3.834ms total 137.858ms
+         1802152802.426  1732  1855 D AF::Track: interceptBuffer: took 555us to intercept 0 tracks
+         1802152802.682  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152802.725  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11502740 , only wrote 11502722
+         1802152803.091  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(1)
+         1802152803.500  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152803.519  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(17)
+         1802152803.574  1732  1855 D AF::Track: interceptBuffer: took 264us to intercept 0 tracks
+         1802152803.790  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11549686 , only wrote 11549653
+         1802152803.791  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11549666 , only wrote 11549653
+         1802152803.795  1732  1855 D AF::Track: interceptBuffer: took 662us to intercept 0 tracks
+         1802152803.815  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11550746 , only wrote 11550314
+         1802152804.257  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11569801 , only wrote 11569483
+         1802152804.783  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11592644 , only wrote 11592618
+         1802152804.846  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11595398 , only wrote 11595262
+         1802152804.846  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11595278 , only wrote 11595262
+         1802152804.861  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11595942 , only wrote 11595923
+         1802152805.008  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152805.411  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11620152 , only wrote 11619719
+         1802152805.747  1910  1925 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3864 uid=10131 pkg=com.google.android.apps.messaging startFg?=false
+         1802152805.828  1910  1925 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3864 uid=10131 pkg=com.google.android.apps.messaging startFg?=false
+         1802152805.832  3864  3864 I BugleRcs: RcsAvailability: updating
+         1802152805.832  3864  7985 I BugleRcs: RcsAvailability: No minimum Cs.apk version is set, not checking Cs.apk version
+         1802152805.922  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11642266 , only wrote 11642193
+         1802152805.922  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11642203 , only wrote 11642193
+         1802152805.935  7046  7072 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
+         1802152805.950  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11643397 , only wrote 11642854
+         1802152805.979  3864  8621 I BugleRcs: MCCMNC is NOT RCS enabled
+         1802152805.979  3864  8621 I BugleRcs: Prod Fi device disabled - Not a Fi device
+         1802152805.984  3864  7985 I BugleRcs: RcsAvailability: config server url unavailable - Carrier is not RCS enabled
+         1802152806.095  1732  1855 D AF::Track: interceptBuffer: took 236us to intercept 0 tracks
+         1802152806.183  1910  1910 W Looper  : Slow dispatch took 126ms main h=com.android.server.job.JobSchedulerService$JobHandler c=null m=0
+         1802152806.434  1664  1664 I netd    : trafficSwapActiveStatsMap() <35.65ms>
+         1802152806.439  1664  1664 I netd    : tetherGetStats() <0.50ms>
+         1802152806.510  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152806.678  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11674985 , only wrote 11674582
+         1802152806.686  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11674904 , only wrote 11674582
+         1802152806.830  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(11)
+         1802152806.837  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11681244 , only wrote 11681192
+         1802152806.838  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11681232 , only wrote 11681192
+         1802152807.031  1732  1855 D AF::Track: interceptBuffer: took 12592us to intercept 0 tracks
+         1802152807.492  1732  1855 D AF::Track: interceptBuffer: took 806us to intercept 0 tracks
+         1802152808.019  1910  8606 E VibratorService: vibratorOn command failed (1).
+         1802152808.224  1699  2483 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1802152808.288  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1802152808.289  8630  8630 W Gralloc3: mapper 3.x is not supported
+         1802152808.305  8630  8630 D HostConnection: createUnique: call
+         1802152808.305  8630  8630 D HostConnection: HostConnection::get() New Host Connection established 0x75e4873675a0, tid 8630
+         1802152808.311  8630  8630 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1802152808.311  8630  8630 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1802152808.311  8630  8630 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60b000 size 0x2000
+         1802152808.358  8630  8630 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+         1802152808.359  8630  8630 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec28000 size 0x9e5000
+         1802152808.448  1672  6411 W audio_hw_generic: Not supplying enough data to HAL, expected position 11752199 , only wrote 11751919
+         1802152808.756  1732  1855 D AF::Track: interceptBuffer: took 911us to intercept 0 tracks
+         1802152809.041  1732  1855 D AudioFlinger: mixer(0x75b9ec003e80) throttle end: throttle time(3)
