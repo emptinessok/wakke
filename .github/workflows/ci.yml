@@ -192,7 +192,7 @@ jobs:
   release:
     name: Релизная сборка, API ${{ matrix.api }}
     needs: build
-    if: needs.build.outputs.release == 'true'
+    if: false # временно: поверх 1.7 встала на всех четырёх
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
