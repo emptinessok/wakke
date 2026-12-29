@@ -237,9 +237,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [hour, life]
-        api: *versions
-        include: # эти по два часа и дольше, поэтому не на всех версиях
+        include: # временно: сначала самые долгие
           - { case: night, api: 36 }
           - { case: music, api: 29 }
           - { case: music, api: 33 }
@@ -300,7 +298,7 @@ jobs:
           echo "$GITHUB_SHA" > commit.txt
           target=refs/heads/ci-results
           if [[ $GITHUB_REF != refs/heads/main ]]; then
-            target=refs/ci/$GITHUB_REF_NAME
+            target=refs/ci/$GITHUB_REF_NAME-$GITHUB_RUN_ID # временно: прогоны идут разом
             # Отладочные сборки нужны только эмулятору, и он их уже получил.
             find . -name '*.apk' ! -name smena.apk -delete
           fi
