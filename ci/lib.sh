@@ -228,7 +228,9 @@ ensure_unlocked() {
   for i in 1 2 3 4 5 6; do
     unlock
     sleep 3
-    unlocked_now && return 0
+    unlocked_now || continue
+    tap_text "Close app" # «… не отвечает», если чужая программа зависла раньше, чем hide_error_dialogs такие окна запретил
+    return 0
   done
   return 1
 }

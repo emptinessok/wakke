@@ -147,6 +147,28 @@ device_test "свой файл испортился: сигнал всё рав�
 device_test "ползунок телефона на время сигнала встаёт на максимум и потом возвращается" "$T#phoneVolumeGoesUpForTheRingAndComesBack"
 A uninstall "$PKG.test" >/dev/null 2>&1
 
+# Временно: почему на Android 17 вместо «Gym» набирается «By» и было ли так раньше.
+if ((API >= 37)); then
+  say ""
+  say "Временно: что набирает клавиатура"
+  for apk in smena-debug smena-old-debug smena-debug; do
+    A uninstall "$PKG" >/dev/null 2>&1
+    A install -r out/apk/$apk.apk >/dev/null
+    for how in fast fast wait slow; do
+      S am force-stop com.google.android.inputmethod.latin; S am force-stop "$PKG"; sleep 2
+      open_app; tap "Новый будильник"; tap "class:EditText:0"
+      if keyboard_open; then open=да; else open=нет; fi
+      [[ $how == wait ]] && wait_for 10 keyboard_open
+      if [[ $how == slow ]]; then for l in G y m; do S input text $l; sleep 1; done; else S input text "Gym"; fi
+      seen=
+      for i in 1 2 3; do dump_ui; seen+="«$(find_ui "class:EditText:0" text)» "; done
+      S input keyevent KEYCODE_ENTER; sleep 2; dump_ui
+      note "$(version), $how: клавиатура уже открыта: $open, видно ${seen}после Enter «$(find_ui "class:EditText:0" text)»"
+    done
+    shot "typed-$apk"
+  done
+fi
+
 A uninstall "$PKG" >/dev/null 2>&1
 # Без -g: разрешение на уведомления приложение должно попросить само.
 A install -r out/apk/smena-debug.apk >/dev/null || fail "установка APK"
@@ -180,6 +202,7 @@ wheel_to Минуты 1
 tap "desc:пятница"
 tap "desc:суббота"
 tap "class:EditText:0"
+wait_for 10 keyboard_open # иначе первая буква теряется, а остаток клавиатура исправляет по-своему
 S input text "Gym"
 sleep 1
 S input keyevent KEYCODE_ENTER
