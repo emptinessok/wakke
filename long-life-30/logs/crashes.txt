@@ -1,0 +1,251 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------- beginning of crash
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 1338
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: msk: 
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16777216] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	... 11 more
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:38.025  1338  1338 E AndroidRuntime: 	... 34 more
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15154
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: msk: 
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16777216] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	... 11 more
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:42.758 15154 15154 E AndroidRuntime: 	... 34 more
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15300
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: msk: 
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16797696] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	... 11 more
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	... 34 more
+--------- beginning of crash
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15300
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: msk: 
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16797696] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	... 11 more
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:54.442 15300 15300 E AndroidRuntime: 	... 34 more

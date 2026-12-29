@@ -1,0 +1,769 @@
+--------- beginning of system
+         1824942587.000   518   619 E LazyAlarmStore: Removed TIME_TICK alarm
+         1824942587.000   518   561 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1824942587.001   518   518 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1824942587.001   518   518 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1824942587.004   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587001), nextUserAlarmTime=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)
+         1824942587.004   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1824942587.004   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h30m12s999ms, now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587001)
+         1824942587.005   518   560 I UsageStatsService: User[0] Time changed in by 98 seconds
+         1824942587.005   518   560 I UsageStatsService: User[0] Flushing usage stats to disk
+--------- beginning of main
+         1824942587.014  1380  1449 W UsageSyncManager: Last (TimeDelta{wallTime=2027-10-31T00:28:00.027Z, elapsedSinceBoot=PT9M54.801S}, boot count 1) and current (TimeDelta{wallTime=2027-10-31T00:29:47.013Z, elapsedSinceBoot=PT10M3.066S}, boot count 1) deltas are different. Increase event shift by PT1M38.721S.
+         1824942587.014  1380  1449 W UsageSyncManager: Deferring shifting events by PT7324H35M56.279S
+         1824942587.016   518   560 I UsageStatsDatabase: Time changed by +1m38s722ms. files deleted: 0 files moved: 4
+         1824942587.017   518   560 I UsageStatsService: User[0] Rollover scheduled @ 2027-11-01 00:20:07(1825028407715)
+         1824942587.025   518  1662 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10099; uidState: RCVR; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<broadcast:1000:android.intent.action.TIME_SET,reason:,reasonCode:TIME_CHANGED,duration:20000,callingUid:1000>; targetSdkVersion:30; callerTargetSdkVersion:30; startForegroundCount:0; bindFromPackage:null]
+         1824942587.031   518   518 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1824942587.031   518   553 D ColorDisplayService: Setting saturation level: 100
+         1824942587.035  1380  1623 W WindDownScheduler: Missing wind down pause.
+         1824942587.040  6112  6112 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1824942587.041  6112  6143 I AlarmClock: Connected Dock: null
+         1824942587.042  6112  6143 I AlarmClock: Removing AlarmClockInfo
+         1824942587.044  6112  6112 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1824942587.045  6112  6112 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 1 ms
+         1824942587.048   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1824942587.048   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService}
+         1824942587.049  5186  9626 I AlarmManager: setExactAndAllowWhileIdle [name: RemindersNSREFRESH_TIME_REMINDERS_ALARM type: 0 triggerAtMillis: 1825020000000]
+         1824942587.049  5186  9465 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1824942587.051   751   751 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.google.android.apps.wellbeing|174344743|null|10099
+         1824942587.051   751   751 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.google.android.apps.wellbeing|174344743|null|10099
+         1824942587.052   751   862 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.google.android.apps.wellbeing
+         1824942587.052   751   862 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/com.google.android.apps.wellbeing
+         1824942587.054   518   560 I UsageStatsService: Time changed in by 98 seconds
+         1824942587.056  5186  9486 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1824942587.057  5870  5870 I Smena   : resync after android.intent.action.TIME_SET
+         1824942587.058  5186  9486 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1824942587.059  5186  9486 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1824942587.059   518   518 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942587.059   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587059), nextUserAlarmTime=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)
+         1824942587.059   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1824942587.059   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h30m12s941ms, now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587059)
+         1824942587.060  5870  5870 I Smena   : armed 2027-10-31T00:30:02Z
+         1824942587.067   518   553 D ColorDisplayService: Setting saturation level: 100
+         1824942587.067   518   553 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942587.067   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942587.067   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942587.067   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942587.068  1380  1623 W WindDownScheduler: Missing wind down pause.
+         1824942587.081   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: Exception in upload method
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.q.d: Error code: 656394 | null
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.n.fZ(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.n.fZ(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.j.fZ(SourceFile:3)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.common.w.a.bv.run(SourceFile:6)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.ab.run(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.n.run(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.d.run(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:920)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: Caused by: java.util.concurrent.TimeoutException
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.w.run(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.k.run(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.l.p(SourceFile:2)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.h.run(Unknown Source:4)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.r.run(SourceFile:1)
+         1824942588.965  1719  1915 E cr_CronetUrlRequestContext: 	... 5 more
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: Exception in upload method
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.q.d: Error code: 656394 | null
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.n.fZ(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.n.fZ(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.j.fZ(SourceFile:3)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.common.w.a.bv.run(SourceFile:6)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.ab.run(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.n.run(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.d.run(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:920)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: Caused by: java.util.concurrent.TimeoutException
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.w.run(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.k.run(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.l.p(SourceFile:2)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.logger.g.a.a.h.run(Unknown Source:4)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bt.b(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bw.run(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:462)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.g.r.run(SourceFile:1)
+         1824942588.965  1719  1918 E cr_CronetUrlRequestContext: 	... 5 more
+         1824942589.003   518   561 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1824942589.003   518   561 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1824942590.092   518   553 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1824942590.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942590.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942590.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942591.371  5186  5186 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action: cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+         1824942591.438  5202  5202 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.cast.firstparty.START dat=chimera-action: cmp=com.google.android.gms/.chimera.CastPersistentBoundBrokerService }
+         1824942591.730   189  9517 I keystore2: keystore2::watchdog: Watchdog thread idle -> terminating. Have a great day.
+         1824942592.010  8515  8539 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
+--------- beginning of kernel
+         1824942593.323     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+         1824942595.592   325  9649 D resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+         1824942595.592   325  9650 D resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+         1824942595.592   325  9650 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.592   325  9650 D resolv  : res_nsend
+         1824942595.592   325  9650 I resolv  : resolv_cache_lookup: lookup
+         1824942595.592   325  9650 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd81bd45550DISCARDED)
+         1824942595.592   325  9650 I resolv  : _cache_remove_p: entry 12 removed (count=7)
+         1824942595.592   325  9650 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.592   325  9650 I resolv  : res_stats_usable_server: NS stats: S 16 + E 0 + T 0 + I 0 = 16, rtt = 2, min_samples = 8
+         1824942595.592   325  9650 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.592   325  9650 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.593   325  9649 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.593   325  9650 D resolv  : send_dg: new DG socket
+         1824942595.593   325  9649 D resolv  : res_nsend
+         1824942595.593   325  9649 I resolv  : resolv_cache_lookup: lookup
+         1824942595.593   325  9649 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7ebd47630DISCARDED)
+         1824942595.593   325  9649 I resolv  : _cache_remove_p: entry 11 removed (count=6)
+         1824942595.593   325  9649 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.593   325  9649 I resolv  : res_stats_usable_server: NS stats: S 16 + E 0 + T 0 + I 0 = 16, rtt = 2, min_samples = 8
+         1824942595.593   325  9649 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.593   325  9649 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.593   325  9649 D resolv  : send_dg: new DG socket
+         1824942595.593   325  9649 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.593   325  9649 I resolv  : retrying_poll: 57 retrying_poll
+         1824942595.593   325  9649 I resolv  : retrying_poll: 57 retrying_poll returning 1
+         1824942595.593   325  9649 I resolv  : res_nsend: used send_dg 75 terrno: 0
+         1824942595.593   325  9649 I resolv  : res_stats_set_sample: rcode = 0, sec = 0
+         1824942595.593   325  9649 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 16, count = 16
+         1824942595.593   325  9649 D resolv  : res_nsend: got answer:
+         1824942595.593   325  9649 I resolv  : answer_getTTL: TTL = 235
+         1824942595.593   325  9649 I resolv  : _cache_add_p: entry 17 added (count=7)
+         1824942595.593   325  9649 I resolv  : cache_dump_mru_locked: MRU LIST ( 7):  17 15 16 13 14 6 5
+         1824942595.594   325  9650 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.594   325  9650 I resolv  : retrying_poll: 56 retrying_poll
+         1824942595.594   325  9650 I resolv  : retrying_poll: 56 retrying_poll returning 1
+         1824942595.594   325  9650 I resolv  : res_nsend: used send_dg 256 terrno: 0
+         1824942595.594   325  9650 I resolv  : res_stats_set_sample: rcode = 0, sec = 0
+         1824942595.594   325  9650 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 17, count = 17
+         1824942595.594   325  9650 D resolv  : res_nsend: got answer:
+         1824942595.594   325  9650 I resolv  : answer_getTTL: TTL = 153
+         1824942595.594   325  9650 I resolv  : _cache_add_p: entry 18 added (count=8)
+         1824942595.594   325  9650 I resolv  : cache_dump_mru_locked: MRU LIST ( 8):  18 17 15 16 13 14 6 5
+         1824942595.595   325  9652 D resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+         1824942595.595   325  9652 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.595   325  9652 D resolv  : res_nsend
+         1824942595.595   325  9652 I resolv  : resolv_cache_lookup: lookup
+         1824942595.595   325  9652 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7fbd40130DISCARDED)
+         1824942595.595   325  9652 I resolv  : _cache_remove_p: entry 13 removed (count=7)
+         1824942595.595   325  9652 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.595   325  9652 I resolv  : res_stats_usable_server: NS stats: S 18 + E 0 + T 0 + I 0 = 18, rtt = 1, min_samples = 8
+         1824942595.595   325  9652 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.595   325  9652 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.595   325  9652 D resolv  : send_dg: new DG socket
+         1824942595.595   325  9652 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.595   325  9652 I resolv  : retrying_poll: 56 retrying_poll
+         1824942595.595   325  9652 I resolv  : retrying_poll: 56 retrying_poll returning 1
+         1824942595.595   325  9652 I resolv  : res_nsend: used send_dg 160 terrno: 0
+         1824942595.595   325  9652 I resolv  : res_stats_set_sample: rcode = 0, sec = 0
+         1824942595.595   325  9652 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 18, count = 18
+         1824942595.595   325  9652 D resolv  : res_nsend: got answer:
+         1824942595.595   325  9652 I resolv  : answer_getTTL: TTL = 170
+         1824942595.595   325  9652 I resolv  : _cache_add_p: entry 19 added (count=8)
+         1824942595.595   325  9652 I resolv  : cache_dump_mru_locked: MRU LIST ( 8):  19 18 17 15 16 14 6 5
+         1824942595.598   907  9647 D NetworkMonitor/101: PROBE_DNS www.google.com 6ms OK 142.251.157.119,142.251.156.119,142.251.153.119,142.251.154.119,142.251.150.119,142.251.152.119,142.251.155.119,142.251.151.119,2001:4860:482b:7700::,2001:4860:482a:7700::,2001:4860:4827:7700::,2001:4860:4828:7700::,2001:4860:4829:7700::,2001:4860:482d:7700::,2001:4860:4826:7700::,2001:4860:482c:7700::
+         1824942595.599   325  9653 D resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+         1824942595.599   325  9651 D resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+         1824942595.599   325  9651 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.599   325  9651 D resolv  : res_nsend
+         1824942595.599   325  9651 I resolv  : resolv_cache_lookup: lookup
+         1824942595.599   325  9651 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7ebd49bd0DISCARDED)
+         1824942595.599   325  9651 I resolv  : _cache_remove_p: entry 14 removed (count=7)
+         1824942595.599   325  9651 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.599   325  9653 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1824942595.599   325  9651 I resolv  : res_stats_usable_server: NS stats: S 19 + E 0 + T 0 + I 0 = 19, rtt = 1, min_samples = 8
+         1824942595.599   325  9651 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.599   325  9651 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.599   325  9651 D resolv  : send_dg: new DG socket
+         1824942595.599   325  9651 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.599   325  9651 I resolv  : retrying_poll: 56 retrying_poll
+         1824942595.599   325  9654 D resolv  : doQuery: (1, 28)
+         1824942595.599   325  9654 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1824942595.599   325  9654 D resolv  : res_nsend
+         1824942595.599   325  9654 I resolv  : resolv_cache_lookup: lookup
+         1824942595.599   325  9654 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd81bd45550
+         1824942595.599   325  9654 D resolv  : doQuery: rcode=0, ancount=8
+         1824942595.599   325  9655 D resolv  : doQuery: (1, 1)
+         1824942595.599   325  9655 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1824942595.599   325  9655 D resolv  : res_nsend
+         1824942595.599   325  9655 I resolv  : resolv_cache_lookup: lookup
+         1824942595.599   325  9655 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7fbd40130
+         1824942595.599   325  9655 D resolv  : doQuery: rcode=0, ancount=8
+         1824942595.601   325  9651 I resolv  : retrying_poll: 56 retrying_poll returning 1
+         1824942595.601   325  9651 I resolv  : res_nsend: used send_dg 63 terrno: 0
+         1824942595.601   325  9651 I resolv  : res_stats_set_sample: rcode = 0, sec = 2
+         1824942595.601   325  9651 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 19, count = 19
+         1824942595.601   325  9651 D resolv  : res_nsend: got answer:
+         1824942595.601   325  9651 I resolv  : answer_getTTL: TTL = 169
+         1824942595.601   325  9651 I resolv  : _cache_add_p: entry 20 added (count=8)
+         1824942595.601   325  9651 I resolv  : cache_dump_mru_locked: MRU LIST ( 8):  20 19 18 17 15 16 6 5
+         1824942595.602   907  9648 D NetworkMonitor/101: PROBE_DNS connectivitycheck.gstatic.com 10ms OK 142.251.150.120,2001:4860:4826:7800::
+         1824942595.602   325  9656 D resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+         1824942595.602   325  9656 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1824942595.602   325  9657 D resolv  : doQuery: (1, 28)
+         1824942595.602   325  9657 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1824942595.602   325  9657 D resolv  : res_nsend
+         1824942595.602   325  9657 I resolv  : resolv_cache_lookup: lookup
+         1824942595.602   325  9657 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7ebd47630
+         1824942595.602   325  9657 D resolv  : doQuery: rcode=0, ancount=1
+         1824942595.602   325  9658 D resolv  : doQuery: (1, 1)
+         1824942595.603   325  9658 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1824942595.603   325  9658 D resolv  : res_nsend
+         1824942595.603   325  9658 I resolv  : resolv_cache_lookup: lookup
+         1824942595.603   325  9658 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7ebd49bd0
+         1824942595.603   325  9658 D resolv  : doQuery: rcode=0, ancount=1
+         1824942595.634   907  9648 D NetworkMonitor/101: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=32ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Tue, 29 Dec 2026 19:53:59 GMT], X-Android-Received-Millis=[1824942595634], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1824942595621]}
+         1824942595.640   907  9647 D NetworkMonitor/101: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception javax.net.ssl.SSLHandshakeException: Chain validation failed
+         1824942595.640   325  9659 D resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+         1824942595.640   325  9659 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1824942595.640   325  9661 D resolv  : doQuery: (1, 1)
+         1824942595.640   325  9661 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1824942595.640   325  9661 D resolv  : res_nsend
+         1824942595.640   325  9661 I resolv  : resolv_cache_lookup: lookup
+         1824942595.640   325  9661 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd80bd40210DISCARDED)
+         1824942595.640   325  9661 I resolv  : _cache_remove_p: entry 16 removed (count=7)
+         1824942595.640   325  9661 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.640   325  9660 D resolv  : doQuery: (1, 28)
+         1824942595.640   325  9660 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1824942595.640   325  9660 D resolv  : res_nsend
+         1824942595.640   325  9660 I resolv  : resolv_cache_lookup: lookup
+         1824942595.640   325  9660 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd81bd48f10DISCARDED)
+         1824942595.640   325  9660 I resolv  : _cache_remove_p: entry 15 removed (count=6)
+         1824942595.640   325  9660 I resolv  : resolv_populate_res_for_net: netid=101
+         1824942595.640   325  9660 I resolv  : res_stats_usable_server: NS stats: S 20 + E 0 + T 0 + I 0 = 20, rtt = 1, min_samples = 8
+         1824942595.640   325  9660 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.640   325  9660 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.640   325  9660 D resolv  : send_dg: new DG socket
+         1824942595.640   325  9660 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.640   325  9660 I resolv  : retrying_poll: 55 retrying_poll
+         1824942595.641   325  9660 I resolv  : retrying_poll: 55 retrying_poll returning 1
+         1824942595.641   325  9660 I resolv  : res_nsend: used send_dg 261 terrno: 0
+         1824942595.641   325  9660 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1824942595.641   325  9660 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 20, count = 20
+         1824942595.641   325  9660 D resolv  : res_nsend: got answer:
+         1824942595.641   325  9660 I resolv  : answer_getTTL: TTL = 237
+         1824942595.641   325  9660 I resolv  : _cache_add_p: entry 21 added (count=7)
+         1824942595.641   325  9660 I resolv  : cache_dump_mru_locked: MRU LIST ( 7):  21 20 17 19 18 6 5
+         1824942595.641   325  9660 D resolv  : doQuery: rcode=0, ancount=8
+         1824942595.642   325  9661 I resolv  : res_stats_usable_server: NS stats: S 21 + E 0 + T 0 + I 0 = 21, rtt = 1, min_samples = 8
+         1824942595.642   325  9661 I resolv  : res_stats_usable_server: success rate 100
+         1824942595.642   325  9661 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942595.642   325  9661 D resolv  : send_dg: new DG socket
+         1824942595.642   325  9661 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942595.642   325  9661 I resolv  : retrying_poll: 55 retrying_poll
+         1824942595.643   325  9661 I resolv  : retrying_poll: 55 retrying_poll returning 1
+         1824942595.643   325  9661 I resolv  : res_nsend: used send_dg 165 terrno: 0
+         1824942595.643   325  9661 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1824942595.643   325  9661 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 21, count = 21
+         1824942595.643   325  9661 D resolv  : res_nsend: got answer:
+         1824942595.643   325  9661 I resolv  : answer_getTTL: TTL = 146
+         1824942595.643   325  9661 I resolv  : _cache_add_p: entry 22 added (count=8)
+         1824942595.643   325  9661 I resolv  : cache_dump_mru_locked: MRU LIST ( 8):  22 21 20 17 19 18 6 5
+         1824942595.643   325  9661 D resolv  : doQuery: rcode=0, ancount=8
+         1824942595.673   907  9646 D NetworkMonitor/101: PROBE_FALLBACK http://play.googleapis.com/generate_204 time=33ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Tue, 29 Dec 2026 19:53:59 GMT], X-Android-Received-Millis=[1824942595673], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1824942595659]}
+         1824942595.674   907  9646 D NetworkMonitor/101: isCaptivePortal: isSuccessful()=false isPortal()=false RedirectUrl=null isPartialConnectivity()=true Time=83ms
+         1824942595.674   518   698 D ConnectivityService: [101 CELLULAR] validation failed
+         1824942596.857  5186  5186 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.languageprofile.service.START pkg=com.google.android.gms }
+         1824942597.784   325  9668 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1824942597.784   325  9669 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1824942597.784   325  9669 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.784   325  9669 D resolv  : res_nsend
+         1824942597.784   325  9669 I resolv  : resolv_cache_lookup: lookup
+         1824942597.784   325  9669 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd81bd45e10DISCARDED)
+         1824942597.784   325  9669 I resolv  : _cache_remove_p: entry 117 removed (count=58)
+         1824942597.784   325  9669 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.784   325  9669 I resolv  : res_stats_usable_server: NS stats: S 61 + E 0 + T 3 + I 0 = 64, rtt = 15, min_samples = 8
+         1824942597.784   325  9669 I resolv  : res_stats_usable_server: success rate 95
+         1824942597.784   325  9669 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942597.785   325  9669 D resolv  : send_dg: new DG socket
+         1824942597.785   325  9669 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942597.785   325  9669 I resolv  : retrying_poll: 56 retrying_poll
+         1824942597.786   325  9668 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.786   325  9668 D resolv  : res_nsend
+         1824942597.786   325  9668 I resolv  : resolv_cache_lookup: lookup
+         1824942597.786   325  9669 I resolv  : retrying_poll: 56 retrying_poll returning 1
+         1824942597.786   325  9668 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7ebd493f0DISCARDED)
+         1824942597.786   325  9668 I resolv  : _cache_remove_p: entry 116 removed (count=57)
+         1824942597.786   325  9668 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.786   325  9668 I resolv  : res_stats_usable_server: NS stats: S 61 + E 0 + T 3 + I 0 = 64, rtt = 15, min_samples = 8
+         1824942597.786   325  9668 I resolv  : res_stats_usable_server: success rate 95
+         1824942597.786   325  9668 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942597.786   325  9669 I resolv  : res_nsend: used send_dg 256 terrno: 0
+         1824942597.786   325  9669 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1824942597.786   325  9669 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 3, count = 64
+         1824942597.786   325  9668 D resolv  : send_dg: new DG socket
+         1824942597.786   325  9669 D resolv  : res_nsend: got answer:
+         1824942597.786   325  9668 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942597.786   325  9669 I resolv  : answer_getTTL: TTL = 151
+         1824942597.786   325  9668 I resolv  : retrying_poll: 57 retrying_poll
+         1824942597.786   325  9669 I resolv  : _cache_add_p: entry 131 added (count=58)
+         1824942597.786   325  9669 I resolv  : cache_dump_mru_locked: MRU LIST (58):  131 130 129 128 127 126 125 118 119 124 123 121 120 115 114 111 110 96 97 95 94 89 88 75 74 73 72 67 66 65 64 61 60 57 56 55 54 53 50 49 48 47 40 39 13 14 26 25 34 33 30 29 28 27 22 21 2 1
+         1824942597.786   325  9668 I resolv  : retrying_poll: 57 retrying_poll returning 1
+         1824942597.786   325  9668 I resolv  : res_nsend: used send_dg 75 terrno: 0
+         1824942597.786   325  9668 I resolv  : res_stats_set_sample: rcode = 0, sec = 0
+         1824942597.787   325  9668 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 4, count = 64
+         1824942597.787   325  9668 D resolv  : res_nsend: got answer:
+         1824942597.787   325  9668 I resolv  : answer_getTTL: TTL = 233
+         1824942597.787   325  9668 I resolv  : _cache_add_p: entry 132 added (count=59)
+         1824942597.787   325  9668 I resolv  : cache_dump_mru_locked: MRU LIST (59):  132 131 130 129 128 127 126 125 118 119 124 123 121 120 115 114 111 110 96 97 95 94 89 88 75 74 73 72 67 66 65 64 61 60 57 56 55 54 53 50 49 48 47 40 39 13 14 26 25 34 33 30 29 28 27 22 21 2 1
+         1824942597.787   325  9670 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1824942597.787   325  9670 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.787   325  9670 D resolv  : res_nsend
+         1824942597.787   325  9670 I resolv  : resolv_cache_lookup: lookup
+         1824942597.787   325  9670 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7ebd479b0DISCARDED)
+         1824942597.787   325  9670 I resolv  : _cache_remove_p: entry 119 removed (count=58)
+         1824942597.787   325  9670 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.787   325  9670 I resolv  : res_stats_usable_server: NS stats: S 61 + E 0 + T 3 + I 0 = 64, rtt = 14, min_samples = 8
+         1824942597.787   325  9670 I resolv  : res_stats_usable_server: success rate 95
+         1824942597.787   325  9670 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942597.787   325  9670 D resolv  : send_dg: new DG socket
+         1824942597.787   325  9670 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942597.787   325  9670 I resolv  : retrying_poll: 54 retrying_poll
+         1824942597.788   325  9670 I resolv  : retrying_poll: 54 retrying_poll returning 1
+         1824942597.788   325  9670 I resolv  : res_nsend: used send_dg 63 terrno: 0
+         1824942597.788   325  9670 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1824942597.788   325  9670 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 5, count = 64
+         1824942597.788   325  9670 D resolv  : res_nsend: got answer:
+         1824942597.788   325  9670 I resolv  : answer_getTTL: TTL = 166
+         1824942597.788   325  9670 I resolv  : _cache_add_p: entry 133 added (count=59)
+         1824942597.788   325  9670 I resolv  : cache_dump_mru_locked: MRU LIST (59):  133 132 131 130 129 128 127 126 125 118 124 123 121 120 115 114 111 110 96 97 95 94 89 88 75 74 73 72 67 66 65 64 61 60 57 56 55 54 53 50 49 48 47 40 39 13 14 26 25 34 33 30 29 28 27 22 21 2 1
+         1824942597.791   325  9671 D resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+         1824942597.791   325  9671 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.791   325  9671 D resolv  : res_nsend
+         1824942597.791   325  9671 I resolv  : resolv_cache_lookup: lookup
+         1824942597.791   325  9671 I resolv  : resolv_cache_lookup: NOT IN CACHE (STALE ENTRY 0x7fd7fbd42e30DISCARDED)
+         1824942597.791   325  9671 I resolv  : _cache_remove_p: entry 118 removed (count=58)
+         1824942597.791   325  9671 I resolv  : resolv_populate_res_for_net: netid=100
+         1824942597.791   325  9671 I resolv  : res_stats_usable_server: NS stats: S 61 + E 0 + T 3 + I 0 = 64, rtt = 14, min_samples = 8
+         1824942597.791   325  9671 I resolv  : res_stats_usable_server: success rate 95
+         1824942597.791   325  9671 D resolv  : res_nsend: Querying server (# 1) address = 10.0.2.3:53
+         1824942597.791   325  9671 D resolv  : send_dg: new DG socket
+         1824942597.791   325  9671 I resolv  : get_timeout: using timeout of 5000 msec
+         1824942597.791   325  9671 I resolv  : retrying_poll: 54 retrying_poll
+         1824942597.792   325  9671 I resolv  : retrying_poll: 54 retrying_poll returning 1
+         1824942597.792   325  9671 I resolv  : res_nsend: used send_dg 160 terrno: 0
+         1824942597.792   325  9671 I resolv  : res_stats_set_sample: rcode = 0, sec = 1
+         1824942597.792   325  9671 I resolv  : res_cache_add_stats_sample_locked: adding sample to stats, next = 6, count = 64
+         1824942597.792   325  9671 D resolv  : res_nsend: got answer:
+         1824942597.792   325  9671 I resolv  : answer_getTTL: TTL = 168
+         1824942597.792   325  9671 I resolv  : _cache_add_p: entry 134 added (count=59)
+         1824942597.792   325  9671 I resolv  : cache_dump_mru_locked: MRU LIST (59):  134 133 132 131 130 129 128 127 126 125 124 123 121 120 115 114 111 110 96 97 95 94 89 88 75 74 73 72 67 66 65 64 61 60 57 56 55 54 53 50 49 48 47 40 39 13 14 26 25 34 33 30 29 28 27 22 21 2 1
+         1824942597.793   907  9667 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 9ms OK 142.251.150.120,2001:4860:4826:7800::
+         1824942597.793   325  9672 D resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+         1824942597.794   325  9672 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1824942597.794   325  9673 D resolv  : doQuery: (1, 28)
+         1824942597.794   325  9673 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1824942597.794   325  9673 D resolv  : res_nsend
+         1824942597.794   325  9673 I resolv  : resolv_cache_lookup: lookup
+         1824942597.794   325  9673 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7ebd493f0
+         1824942597.794   325  9673 D resolv  : doQuery: rcode=0, ancount=1
+         1824942597.794   325  9674 D resolv  : doQuery: (1, 1)
+         1824942597.794   325  9674 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1824942597.794   325  9674 D resolv  : res_nsend
+         1824942597.794   325  9674 I resolv  : resolv_cache_lookup: lookup
+         1824942597.794   325  9674 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7ebd479b0
+         1824942597.794   325  9674 D resolv  : doQuery: rcode=0, ancount=1
+         1824942597.797   907  9666 D NetworkMonitor/100: PROBE_DNS www.google.com 13ms OK 142.251.151.119,142.251.157.119,142.251.154.119,142.251.150.119,142.251.153.119,142.251.156.119,142.251.152.119,142.251.155.119,2001:4860:482d:7700::,2001:4860:482c:7700::,2001:4860:4828:7700::,2001:4860:4829:7700::,2001:4860:482b:7700::,2001:4860:482a:7700::,2001:4860:4827:7700::,2001:4860:4826:7700::
+         1824942597.798   325  9675 D resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+         1824942597.798   325  9675 D resolv  : resolv_getaddrinfo: explore_fqdn(): ai_family=0 ai_socktype=1 ai_protocol=6
+         1824942597.798   325  9676 D resolv  : doQuery: (1, 28)
+         1824942597.798   325  9676 D resolv  : res_nmkquery: (QUERY, IN, AAAA)
+         1824942597.798   325  9676 D resolv  : res_nsend
+         1824942597.798   325  9676 I resolv  : resolv_cache_lookup: lookup
+         1824942597.798   325  9676 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd81bd45e10
+         1824942597.798   325  9676 D resolv  : doQuery: rcode=0, ancount=8
+         1824942597.798   325  9677 D resolv  : doQuery: (1, 1)
+         1824942597.798   325  9677 D resolv  : res_nmkquery: (QUERY, IN, A)
+         1824942597.798   325  9677 D resolv  : res_nsend
+         1824942597.798   325  9677 I resolv  : resolv_cache_lookup: lookup
+         1824942597.798   325  9677 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fd7fbd42e30
+         1824942597.798   325  9677 D resolv  : doQuery: rcode=0, ancount=8
+         1824942597.891   907  9667 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=98ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Tue, 29 Dec 2026 19:54:01 GMT], X-Android-Received-Millis=[1824942597891], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1824942597804]}
+         1824942597.895   907  9666 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception javax.net.ssl.SSLHandshakeException: Chain validation failed
+         1824942597.929   907  9665 D NetworkMonitor/100: PROBE_FALLBACK http://www.google.com/gen_204 time=33ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Content-Security-Policy=[object-src 'none';base-uri 'self';script-src 'nonce-zLbcw2RBeAz-TBM-s5-WzQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other], Content-Type=[text/html; charset=UTF-8], Date=[Tue, 29 Dec 2026 19:54:01 GMT], Permissions-Policy=[unload=()], Server=[gws], Set-Cookie=[__Secure-STRP=ABNhA6hzl7_RtbZ-_F7G3O5J8TlymQACLrUUMBGQd7mj2-wkxnzzhAU5XeqO8Y0JRAKn9hJnmzXSLG-hs1D35QLnzFXrdnLPBv9y; expires=Tue, 29-Dec-2026 19:59:01 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=strict, SEARCH_SAMESITE=CgQI0KIB; expires=Sun, 27-Jun-2027 19:54:01 GMT; path=/; domain=.google.com; SameSite=strict], X-Android-Received-Millis=[1824942597929], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1824942597905], X-Frame-Options=[SAMEORIGIN], X-XSS-Protection=[0]}
+         1824942597.930   907  9665 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=false isPortal()=false RedirectUrl=null isPartialConnectivity()=true Time=147ms
+         1824942597.930   518   698 D ConnectivityService: [100 WIFI] validation failed
+         1824942602.002   518   518 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.002   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602002), nextUserAlarmTime=Thu Jan 01 03:00:00 GMT+02:00 1970 (0)
+         1824942602.003   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=alarmCanceled
+         1824942602.003   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s998ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602002)
+         1824942602.005   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.005   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.005   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.006   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.006   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.006   399  9375 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.006   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.006   399  9375 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.006   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.006   399  9375 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.006   399  9375 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.006   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.006  5870  5870 I Smena   : fired 2027-10-31T00:30:02Z
+         1824942602.006   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6019 D AF::TrackHandle: OpPlayAudio: track:70 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  6374 D AF::TrackHandle: OpPlayAudio: track:77 usage:13 not muted
+         1824942602.007   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.007   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.008   399  4984 D AF::TrackHandle: OpPlayAudio: track:71 usage:13 not muted
+         1824942602.011  5870  5870 I Smena   : armed 2027-10-31T05:00:02Z
+         1824942602.012   518   518 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.012   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 03:00:00 GMT+02:00 1970 (0)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602012), nextUserAlarmTime=Sun Oct 31 07:00:02 GMT+02:00 2027 (1824958802000)
+         1824942602.012   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.012   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s988ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602012)
+         1824942602.013   518   553 D ColorDisplayService: Setting saturation level: 100
+         1824942602.014   518   610 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.emptinessok.smena; callingUid: 10145; uidState: RCVR; intent: Intent { act=io.github.emptinessok.smena.RING cmp=io.github.emptinessok.smena/.alarm.RingService (has extras) }; code:ALARM_MANAGER_WHILE_IDLE; tempAllowListReason:<broadcast:u0a145:io.github.emptinessok.smena.FIRE,reason:,reasonCode:ALARM_MANAGER_WHILE_IDLE,duration:10000,callingUid:10145>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null]
+         1824942602.014   518   561 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1824942602.016  1380  1623 W WindDownScheduler: Missing wind down pause.
+         1824942602.019  5870  5870 I Smena   : armed 2027-10-31T00:31:52Z
+         1824942602.019   518   518 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.019   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 07:00:02 GMT+02:00 2027 (1824958802000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602019), nextUserAlarmTime=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)
+         1824942602.019   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.019   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s981ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602019)
+         1824942602.025   518   553 D ColorDisplayService: Setting saturation level: 100
+         1824942602.025   518   553 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942602.025   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942602.025   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942602.025   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942602.025   518   548 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1824942602.026   518   518 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1824942602.027  1380  1623 W WindDownScheduler: Missing wind down pause.
+         1824942602.031   751  1026 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1824942602.031   518   548 I MediaFocusControl: requestAudioFocus() from uid/pid 10145/5870 AA=USAGE_ALARM/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@1a71146 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1824942602.031   518   548 I AudioService.FadeOutManager: unfadeOutUid() uid:10145
+         1824942602.034   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1824942602.034  1433  1676 W MediaProvider: Failed to fetch original file descriptor
+         1824942602.034  1433  1676 W MediaProvider: java.io.FileNotFoundException: Input file descriptor is already original
+         1824942602.034  1433  1676 W MediaProvider: 	at com.android.providers.media.MediaProvider.getOriginalMediaFormatFileDescriptor(MediaProvider.java:5718)
+         1824942602.034  1433  1676 W MediaProvider: 	at com.android.providers.media.MediaProvider.openTypedAssetFileCommon(MediaProvider.java:7134)
+         1824942602.034  1433  1676 W MediaProvider: 	at com.android.providers.media.MediaProvider.openTypedAssetFile(MediaProvider.java:7115)
+         1824942602.034  1433  1676 W MediaProvider: 	at android.content.ContentProvider$Transport.openTypedAssetFile(ContentProvider.java:548)
+         1824942602.034  1433  1676 W MediaProvider: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:327)
+         1824942602.034  1433  1676 W MediaProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1179)
+         1824942602.034  1433  1676 W MediaProvider: 	at android.os.Binder.execTransact(Binder.java:1143)
+         1824942602.035   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1824942602.039   468  5033 D NuPlayerDriver: NuPlayerDriver(0x7e40d15d9350) created, clientPid(5870)
+         1824942602.039   173   173 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+         1824942602.040   751   751 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.emptinessok.smena|5870|null|10145
+         1824942602.040   751   751 D InterruptionStateProvider: FullScreenIntent: Device is not interactive: 0|io.github.emptinessok.smena|5870|null|10145
+         1824942602.041   518  2054 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10145
+         1824942602.041   518  2054 W ActivityTaskManager: Can't find TaskDisplayArea to determine support for multi window. Task id=30 attached=false
+         1824942602.041   468  5033 D MediaPlayerService: OMX service is not available
+         1824942602.045   468  9691 D GenericSource: FileSource remote
+         1824942602.047   518  2054 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (567019)
+         1824942602.047   518  2054 I PowerManagerService: Powering on display group fromAsleep (groupId=0, uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1824942602.047   518  2054 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:handleTurnScreenOn)...
+         1824942602.050   518   576 I DisplayPowerController[0]: Blocking screen on until initial contents have been drawn.
+         1824942602.052   518   576 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1824942602.052   518   576 D ActivityTaskManager: awakeFromSleepingLocked: previously pausing activity didn't pause
+         1824942602.053   751   751 D InterruptionStateProvider: No alerting: recent fullscreen: 0|io.github.emptinessok.smena|5870|null|10145
+         1824942602.053   751   862 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.emptinessok.smena
+         1824942602.055   518   576 V DisplayPowerController[0]: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1824942602.058   518   553 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", ON
+         1824942602.058   518   553 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+         1824942602.058   518   624 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1824942602.058   518   624 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.058   518   624 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.058   518   624 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.058   518   624 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.058   518   624 I InputReader: Device reconfigured: id=10, name='virtio_input_multi_touch_1', size 1080x2400, orientation 0, mode 1, display id 0
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   518   624 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.059   405   405 D SurfaceFlinger: Setting power mode 2 on display 4619827259835644672
+         1824942602.060   405   405 D SurfaceFlinger: Finished setting power mode 2 on display 4619827259835644672
+         1824942602.060   468  9690 I GenericSource: start
+         1824942602.060  5870  5870 I Smena   : playing builtin rassvet at 0.3162278
+         1824942602.061  5870  5870 I Smena   : ringing
+         1824942602.061  5202  5202 I NearbyDirect: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=49 ]
+         1824942602.061   751   751 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.061   751   751 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.064   518  2349 W ServiceManager: Permission failure: android.permission.HIGH_SAMPLING_RATE_SENSORS from uid=10134 pid=751
+         1824942602.065  5870  5870 I Smena   : armed 2027-10-31T00:31:52Z
+         1824942602.066  5202  5344 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1824942602.066  5202  5344 D BluetoothAdapter: isLeEnabled(): ON
+         1824942602.070  5202  5202 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+         1824942602.071   518   553 D ColorDisplayService: Setting saturation level: 100
+         1824942602.071   518   553 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942602.071   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942602.071   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942602.071   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942602.072   518   518 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.072   518   518 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602072), nextUserAlarmTime=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)
+         1824942602.072   518   518 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.072   518   518 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s928ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602072)
+         1824942602.072   750  1116 E bt_btm  : system/bt/main/bte_logmsg.cc:191 LogMsg: BTM_BleObserve Observe not active
+         1824942602.073   750  1116 I bt_stack: [INFO:gatt_api.cc(1042)] GATT_Deregister gatt_if=5
+         1824942602.073  5202  5344 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= LOW_LATENCY, filters size = 5 [CONTEXT service_id=49 ]
+         1824942602.073  5202  5344 D BluetoothAdapter: isLeEnabled(): ON
+         1824942602.080   750  1116 I bluetooth: system/bt/stack/gatt/gatt_api.cc:1019 GATT_Register: Allocated name:GattClient uuid:e709a2f0-a5d0-2e1b-1763-b85da762f282 gatt_if:5 eatt_support:0
+         1824942602.080  5202  5231 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1824942602.091  1380  1623 W WindDownScheduler: Missing wind down pause.
+         1824942602.096  7931  8035 I BugleRcsEngine: [68] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+         1824942602.096  7931  8035 W BugleRcsEngine: [68] alsz.g: Carrier Services Apk was not found.
+         1824942602.096  7931  8035 I BugleRcsEngine: [68] alsz.e: Cannot get service version because CS.apk was not found, not pre-loaded or disabled.
+         1824942602.096  7931  8035 W BugleRcsEngine: [68] alsz.e: Service with meta data key: JibeServiceApiVersions is not compatible. Service Version 1 is not supported. Supported versions: []
+         1824942602.096  7931  8025 I BugleRcsEngine: [63] akkw.d: Connected state: [1], networkType: [WIFI]
+         1824942602.136  1356  1356 I DeviceStatusMonitor: DeviceStatusMonitor$1.onReceive():57 onReceive() : Action = android.intent.action.SCREEN_ON
+         1824942602.136  1356  1356 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():117 updateCountryInfo(), notifyAnyway = false
+         1824942602.138   751   816 D EGL_emulation: app_time_stats: avg=23365.76ms min=23365.76ms max=23365.76ms count=1
+         1824942602.140   468  9698 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1824942602.144  7931  8035 I BugleRcsEngine: [68] albk.n: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[20-chars]
+         1824942602.171  5202  5353 I NearbySharing: Screen is locked [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Stopping scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Stopping advertising because the screen is locked. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Stopping FastInitiation scanning because the screen is locked. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Can't stop scanning for FastInitiation. Not scanning. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+         1824942602.171  5202  5353 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+         1824942602.180   751   816 D EGL_emulation: app_time_stats: avg=25544.89ms min=25544.89ms max=25544.89ms count=1
+         1824942602.183   468  9698 I CCodec  : setting up 'default' as default (vendor) store
+         1824942602.183   473   498 V C2Store : in init
+         1824942602.183   473   498 V C2Store : loading dll
+         1824942602.220   468  9698 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1824942602.221   468  9698 D CCodecConfig: read media type: audio/vorbis
+         1824942602.221   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1824942602.221   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1824942602.221   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1824942602.221   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1824942602.221   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1824942602.222   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1824942602.222   468  9698 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1824942602.222   468  9698 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1824942602.222   468  9698 D CCodecConfig: c2 config diff is Dict {
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1824942602.222   468  9698 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1824942602.222   468  9698 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1824942602.222   468  9698 D CCodecConfig: }
+         1824942602.222   468  9698 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1824942602.222   468  9698 D CCodecConfig: no c2 equivalents for durationUs
+         1824942602.222   468  9698 D CCodecConfig: no c2 equivalents for csd-1
+         1824942602.222   468  9698 D CCodecConfig: no c2 equivalents for channel-mask
+         1824942602.222   468  9698 D CCodecConfig: no c2 equivalents for flags
+         1824942602.222   468  9698 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 86000
+         1824942602.222   468  9698 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+         1824942602.223   468  9698 W Codec2Client: query -- param skipped: index = 1107298332.
+         1824942602.223   468  9698 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1824942602.223   468  9698 D CCodec  :   int32_t bitrate = 86000
+         1824942602.223   468  9698 D CCodec  :   int32_t channel-count = 1
+         1824942602.223   468  9698 D CCodec  :   int32_t max-input-size = 32768
+         1824942602.223   468  9698 D CCodec  :   string mime = "audio/vorbis"
+         1824942602.223   468  9698 D CCodec  :   int32_t sample-rate = 44100
+         1824942602.223   468  9698 D CCodec  : }
+         1824942602.223   468  9698 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1824942602.223   468  9698 D CCodec  :   int32_t channel-count = 1
+         1824942602.223   468  9698 D CCodec  :   string mime = "audio/raw"
+         1824942602.223   468  9698 D CCodec  :   int32_t sample-rate = 44100
+         1824942602.223   468  9698 D CCodec  :   int32_t channel-mask = 1
+         1824942602.223   468  9698 D CCodec  : }
+         1824942602.223   468  9698 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1824942602.226   468  9698 I MediaCodec: MediaCodec will operate in async mode
+         1824942602.226   468  9697 D MediaCodec: keep callback message for reclaim
+         1824942602.226   468  9698 W Codec2Client: query -- param skipped: index = 1342179345.
+         1824942602.226   468  9698 W Codec2Client: query -- param skipped: index = 2415921170.
+         1824942602.227   473   498 D BufferPoolAccessor2.0: bufferpool2 0x7b2bfabd2ea8 : 0(0 size) total buffers - 0(0 size) used buffers - 503/507 (recycle/alloc) - 5/503 (fetch/transfer)
+         1824942602.227   473   498 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7b2bfabd2ea8 cached: 0/0M, 0/0% in use; allocs: 507, 99% recycled; transfers: 503, 99% unfetched
+         1824942602.227   468  9698 D CCodecBufferChannel: [c2.android.vorbis.decoder#267] Created input block pool with allocatorID 16 => poolID 33 - OK (0)
+         1824942602.227   468  6386 D BufferPoolAccessor2.0: bufferpool2 0x7e40f15dbf08 : 0(0 size) total buffers - 0(0 size) used buffers - 503/512 (recycle/alloc) - 16/1018 (fetch/transfer)
+         1824942602.227   468  6386 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e40f15dbf08 cached: 0/0M, 0/0% in use; allocs: 512, 98% recycled; transfers: 1018, 98% unfetched
+         1824942602.227   468  9698 I CCodecBufferChannel: [c2.android.vorbis.decoder#267] Created output block pool with allocatorID 16 => poolID 42 - OK
+         1824942602.227   468  9698 D CCodecBufferChannel: [c2.android.vorbis.decoder#267] Configured output block pool ids 42 => OK
+         1824942602.228   473  9699 D SimpleC2Component: Using output block pool with poolID 42 => got 42 - 0
+         1824942602.235   399   711 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1824942602.235   399   711 D AudioFlinger: Client defaulted notificationFrames to 11224 for frameCount 22448
+         1824942602.236   399   711 D AF::TrackHandle: OpPlayAudio: track:78 usage:4 not muted
+         1824942602.238   468  9693 D AudioTrack: getTimestamp_l(38): device stall time corrected using current time 618291492126
+         1824942602.256   518   576 I DisplayPowerController[0]: Unblocked screen on after 206 ms
+         1824942602.257   518   743 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1824942602.261   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f09e4000 0x3f13c8000]
+         1824942602.273   518   576 W PowerManagerService: Screen on took 226 ms
+         1824942602.274   518   743 E DisplayDeviceConfig: requesting nits when no mapping exists.
+         1824942602.276  5202  5232 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+         1824942602.279   751   751 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}
+         1824942602.296   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f1dac000 0x3f2790000]
+         1824942602.324   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f2790000 0x3f3174000]
+         1824942602.329   518   561 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1824942602.329   518   561 I DropBoxManagerService: add tag=system_server_wtf isTagEnabled=true flags=0x2
+         1824942602.368   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(33)
+         1824942602.374   751   751 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1824942602.374   751   751 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1824942602.374   751   862 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.emptinessok.smena
+         1824942602.415   518   550 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.RingActivity: +366ms
+         1824942602.575   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942602.575   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942602.595   751   751 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1824942602.619  5186  9703 I Authzen : [DeviceStateSyncManager] The server is in sync with current state. Nothing to do
+         1824942602.633   751   751 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1824942602.645   751   751 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.650   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(71)
+         1824942602.650   751   751 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1824942602.754   751   751 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1824942602.788   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3fea000 0x3f3ff1000]
+         1824942602.884  1356  1356 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():2002 
+         1824942602.887  1356  1356 I DeviceUnlockedTag: DeviceUnlockedTag.notifyDeviceLockStatusChanged():28 Notify device locked.
+         1824942602.887  1356  1356 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():514 Destroy existing keyboard group manager in eyj
+         1824942602.888  1356  1356 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():514 Destroy existing keyboard group manager in fci
+         1824942602.889  1356  1356 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():527 KeyboardGroupManager destroyed in eyj.
+         1824942602.889  1356  1356 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():527 KeyboardGroupManager destroyed in fci.
+         1824942602.889  1356  1356 I Delight5Facilitator: Delight5Facilitator.maybeReloadModelsOnDeviceLockStateChanged():658 Reload or unload user history for lock state change.
+         1824942602.889  1356  1497 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():83 Running user history language model loader
+         1824942602.890  1356  1497 I Delight5Facilitator: UserHistoryLanguageModelLoader.call():118 User history language model is unloaded: enablePersonalization=true, deviceLocked=true
+         1824942602.891   751  1266 D HostConnection: createUnique: call
+         1824942602.891   751  1266 D HostConnection: HostConnection::get() New Host Connection established 0x717916310c10, tid 1266
+         1824942602.928   751  1266 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1824942603.053   751  1266 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+         1824942603.073   751  1266 D EGL_emulation: eglCreateContext: 0x71791631f610: maj 3 min 0 rcv 3
+         1824942603.075   751  1266 D EGL_emulation: eglMakeCurrent: 0x71791631f610: ver 3 0 (tinfo 0x717b26b9e200) (first time)
+         1824942603.084   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3ff1000 0x3f3ff8000]
+         1824942603.085   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3ff8000 0x3f3fff000]
+         1824942603.113   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3e1c000 0x3f3e23000]
+         1824942603.197   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3e23000 0x3f3e2a000]
+         1824942603.434     0     0 I logd    : logdr: UID=0 GID=0 PID=9709 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1824942603.315   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(22)
+         1824942603.316   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f3e2a000 0x3f3e31000]
+         1824942603.366   751   816 D EGL_emulation: app_time_stats: avg=592.85ms min=140.51ms max=1045.20ms count=2
+         1824942603.540     0     0 I logd    : logdr: UID=0 GID=0 PID=9712 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1824942603.375   751   751 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+         1824942603.393   751   816 D EGL_emulation: app_time_stats: avg=627.72ms min=620.45ms max=634.99ms count=2
+         1824942603.395   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(4)
+         1824942603.396   751   788 I OpenGLRenderer: Davey! duration=716ms; Flags=0, FrameTimelineVsyncId=24590, IntendedVsync=618710244350, Vsync=618810244346, InputEventId=0, HandleInputStart=618819774659, AnimationStart=618819775400, PerformTraversalsStart=618819984382, DrawStart=618826807327, FrameDeadline=618726911016, FrameInterval=618819771975, FrameStartTime=16666666, SyncQueued=619414131442, SyncStart=619414938486, IssueDrawCommandsStart=619414993629, SwapBuffers=619416566797, FrameCompleted=619427083890, DequeueBufferDuration=3505, QueueBufferDuration=215521, GpuCompleted=619427083890, SwapBuffersCompleted=619419302861, DisplayPresentTime=0, 
+         1824942603.454   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(11)
+         1824942603.534  5870  5896 D EGL_emulation: app_time_stats: avg=65.77ms min=31.91ms max=106.41ms count=16
+         1824942603.568   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942603.570   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942603.988  8841  8887 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+         1824942604.016   518   561 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+         1824942604.017   518   561 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+         1824942604.075   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942604.075   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942604.134   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(25)
+         1824942604.353   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(32)
+         1824942604.568  5870  5896 D EGL_emulation: app_time_stats: avg=41.91ms min=23.22ms max=58.63ms count=22
+         1824942604.888   751   816 D EGL_emulation: app_time_stats: avg=1521.83ms min=1521.83ms max=1521.83ms count=1
+         1824942604.910   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(22)
+         1824942605.092   518   553 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1824942605.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942605.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942605.092   518   553 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942605.305   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(8)
+         1824942605.382   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942605.382   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942605.460   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(22)
+         1824942605.587  5870  5896 D EGL_emulation: app_time_stats: avg=48.62ms min=32.16ms max=72.89ms count=20
+         1824942605.778   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942605.778   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942605.827   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(13)
+         1824942605.889   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(2)
+         1824942605.925   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(21)
+         1824942605.927   751   816 D EGL_emulation: app_time_stats: avg=24.49ms min=1.97ms max=61.25ms count=23
+         1824942605.994   518  2054 D WifiNl80211Manager: Scan result ready event
+         1824942605.995   518  2054 D WifiNative: Scan result ready event
+         1824942606.054   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942606.054   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942606.235   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(94)
+         1824942606.363   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(22)
+         1824942606.410   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(18)
+         1824942606.434   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(8)
+         1824942606.618  5870  5896 D EGL_emulation: app_time_stats: avg=49.25ms min=30.33ms max=65.11ms count=19
+         1824942606.832   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(42)
+         1824942606.838   381   381 E android.hardware.power.stats@1.0-service-mock: Failed to getEnergyData
+         1824942607.246   468  6395 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1824942607.297   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(28)
+         1824942607.308   473   804 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1824942607.646  5870  5896 D EGL_emulation: app_time_stats: avg=41.09ms min=28.95ms max=56.54ms count=23
+         1824942607.646   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(21)
+         1824942607.690   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(7)
+         1824942607.717   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(5)
+         1824942607.726   468  9698 D BufferPoolAccessor2.0: bufferpool2 0x7e40f15d6978 : 8(262144 size) total buffers - 5(163840 size) used buffers - 255/263 (recycle/alloc) - 8/522 (fetch/transfer)
+         1824942607.727   473  9699 D BufferPoolAccessor2.0: bufferpool2 0x7b2bfabd2ea8 : 4(65536 size) total buffers - 1(16384 size) used buffers - 256/260 (recycle/alloc) - 4/258 (fetch/transfer)
+         1824942607.817   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(3)
+         1824942607.939   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(2)
+         1824942608.067  5202  5344 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+         1824942608.067  5202  5344 D BluetoothAdapter: isLeEnabled(): ON
+         1824942608.112   750  1116 I bt_stack: [INFO:gatt_api.cc(1042)] GATT_Deregister gatt_if=5
+         1824942608.112  5202  5344 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+         1824942608.112  5202  5344 D BluetoothAdapter: isLeEnabled(): ON
+         1824942608.118   750  1116 I bluetooth: system/bt/stack/gatt/gatt_api.cc:1019 GATT_Register: Allocated name:GattClient uuid:7a377d38-fc54-fffb-65fd-039f7c492dac gatt_if:5 eatt_support:0
+         1824942608.119  5202  5233 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1824942608.221   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(6)
+         1824942608.249   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(6)
+         1824942608.541   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(6)
+         1824942608.603   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(24)
+         1824942608.680  5870  5896 D EGL_emulation: app_time_stats: avg=40.98ms min=27.51ms max=60.73ms count=23
+         1824942608.680   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942608.680   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942608.757   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(12)
+         1824942608.957   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(1)
+         1824942609.311   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(5)
+         1824942609.665   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(20)
+         1824942609.718  5870  5896 D EGL_emulation: app_time_stats: avg=40.24ms min=26.76ms max=59.56ms count=23
+         1824942609.778   518   529 I system_server: Background young concurrent copying GC freed 302410(14MB) AllocSpace objects, 39(1004KB) LOS objects, 42% free, 18MB/32MB, paused 36us,54us total 131.471ms
+         1824942609.935   359   359 D goldfish-address-space: claimShared: Ask to claim region [0x3f0000000 0x3f09e4000]
+         1824942610.004   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(108)
+         1824942610.023   173   173 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+         1824942610.024  9725  9726 I Gralloc4: mapper 4.x is not supported
+         1824942610.037  9725  9726 D HostConnection: createUnique: call
+         1824942610.038  9725  9726 D HostConnection: HostConnection::get() New Host Connection established 0x755f0fa4a610, tid 9726
+         1824942610.038  9725  9726 D goldfish-address-space: allocate: Ask for block of size 0x100
+         1824942610.038  9725  9726 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3efffe000 size 0x2000
+         1824942610.065  9725  9726 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1824942610.114   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(1)
+         1824942610.162   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(12)
+         1824942610.297   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(22)
+         1824942610.468   399   499 D AudioFlinger: mixer(0x7b508a774a70) throttle end: throttle time(24)
+         1824942610.548   331  9700 E android.hardware.audio@6.0-impl.ranchu: pcmWrite:203 pcm_write failed with  (-5)
+         1824942610.548   331  9700 E android.hardware.audio@6.0-impl.ranchu: device/generic/goldfish/audio/talsa.cpp:pcmWrite:204 failure: false
+         1824942610.690     0     0 I logd    : logdr: UID=0 GID=0 PID=9727 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

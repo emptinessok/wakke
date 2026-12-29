@@ -1,0 +1,261 @@
+--------- beginning of system
+         1801551585.002  6713  6713 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1801551585.002  6713  6713 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1801551585.002  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 06:01:50 UTC 2027 (1801548110000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585002), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.002  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.003  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s998ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585002)
+--------- beginning of main
+         1801551585.003  7345  7345 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1801551585.008  6713  6842 E ActivityThread: Failed to find provider info for com.android.calendar
+         1801551585.008  6869  6869 D KeyguardClockSwitch: Updating clock: 659
+         1801551585.008  6713  6842 E ActivityThread: Failed to find provider info for com.android.calendar
+         1801551585.012  7345  7373 I AlarmClock: Connected Dock: null
+         1801551585.013  7345  7373 I AlarmClock: Removing AlarmClockInfo
+         1801551585.021  7394  7394 I Smena   : resync after android.intent.action.TIME_SET
+         1801551585.029  6713  6713 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551585.029  7394  7394 I Smena   : armed 2027-02-02T07:00:00Z
+         1801551585.029  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585029), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.029  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.030  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s971ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585029)
+         1801551585.032  7394  7920 W Smena   : widget
+         1801551585.032  7394  7920 W Smena   : java.lang.IllegalStateException: User 0 must be unlocked for widgets to be available
+         1801551585.032  7394  7920 W Smena   : 	at android.os.Parcel.createException(Parcel.java:2079)
+         1801551585.032  7394  7920 W Smena   : 	at android.os.Parcel.readException(Parcel.java:2039)
+         1801551585.032  7394  7920 W Smena   : 	at android.os.Parcel.readException(Parcel.java:1987)
+         1801551585.032  7394  7920 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub$Proxy.getAppWidgetIds(IAppWidgetService.java:1313)
+         1801551585.032  7394  7920 W Smena   : 	at android.appwidget.AppWidgetManager.getAppWidgetIds(AppWidgetManager.java:1129)
+         1801551585.032  7394  7920 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.redraw(CapyWidget.kt:54)
+         1801551585.032  7394  7920 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.refresh$lambda$0(CapyWidget.kt:47)
+         1801551585.032  7394  7920 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+         1801551585.032  7394  7920 W Smena   : 	at kotlin.concurrent.ThreadsKt$thread$thread$1.run(Thread.kt:30)
+         1801551585.032  7394  7920 W Smena   : Caused by: android.os.RemoteException: Remote stack trace:
+         1801551585.032  7394  7920 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.ensureGroupStateLoadedLocked(AppWidgetServiceImpl.java:699)
+         1801551585.032  7394  7920 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.ensureGroupStateLoadedLocked(AppWidgetServiceImpl.java:694)
+         1801551585.032  7394  7920 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.getAppWidgetIds(AppWidgetServiceImpl.java:1211)
+         1801551585.032  7394  7920 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub.onTransact(IAppWidgetService.java:649)
+         1801551585.032  7394  7920 W Smena   : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+         1801551585.032  7394  7920 W Smena   : 
+         1801551585.039  6869  6869 D KeyguardClockSwitch: Updating clock: 659
+         1801551596.034  6869  7841 I SecurityController: failed to get CA certs
+         1801551596.034  6869  7841 I SecurityController: java.lang.AssertionError: could not bind to KeyChainService
+         1801551596.034  6869  7841 I SecurityController: 	at android.security.KeyChain.bindAsUser(KeyChain.java:814)
+         1801551596.034  6869  7841 I SecurityController: 	at com.android.systemui.statusbar.policy.SecurityControllerImpl$CACertLoader.doInBackground(SecurityControllerImpl.java:415)
+         1801551596.034  6869  7841 I SecurityController: 	at com.android.systemui.statusbar.policy.SecurityControllerImpl$CACertLoader.doInBackground(SecurityControllerImpl.java:411)
+         1801551596.034  6869  7841 I SecurityController: 	at android.os.AsyncTask$3.call(AsyncTask.java:378)
+         1801551596.034  6869  7841 I SecurityController: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+         1801551596.034  6869  7841 I SecurityController: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:289)
+         1801551596.034  6869  7841 I SecurityController: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1801551596.034  6869  7841 I SecurityController: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1801551596.034  6869  7841 I SecurityController: 	at java.lang.Thread.run(Thread.java:919)
+         1801551600.001  6713  6713 D ConditionProviders.SCP: onReceive ScheduleConditionProvider.EVALUATE
+         1801551600.002  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600001), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801551600.002  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.002  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s999ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600001)
+         1801551600.004  6713  6713 V SettingsProvider: Notifying for 0: content://settings/secure/snoozed_schedule_condition_provider
+         1801551600.007  7394  7394 I Smena   : fired 2027-02-02T07:00:00Z
+         1801551600.007  6713  6713 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1801551600.007  6713  6713 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.007  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600007), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801551600.007  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.007  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s993ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600007)
+         1801551600.009  7394  7394 I Smena   : armed 2027-02-03T07:00:00Z
+         1801551600.010  6713  6713 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1801551600.010  6713  6713 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.010  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600010), nextUserAlarmTime=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)
+         1801551600.010  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.010  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s990ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600010)
+         1801551600.012  7394  7942 W Smena   : widget
+         1801551600.012  7394  7942 W Smena   : java.lang.IllegalStateException: User 0 must be unlocked for widgets to be available
+         1801551600.012  7394  7942 W Smena   : 	at android.os.Parcel.createException(Parcel.java:2079)
+         1801551600.012  7394  7942 W Smena   : 	at android.os.Parcel.readException(Parcel.java:2039)
+         1801551600.012  7394  7942 W Smena   : 	at android.os.Parcel.readException(Parcel.java:1987)
+         1801551600.012  7394  7942 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub$Proxy.getAppWidgetIds(IAppWidgetService.java:1313)
+         1801551600.012  7394  7942 W Smena   : 	at android.appwidget.AppWidgetManager.getAppWidgetIds(AppWidgetManager.java:1129)
+         1801551600.012  7394  7942 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.redraw(CapyWidget.kt:54)
+         1801551600.012  7394  7942 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.refresh$lambda$0(CapyWidget.kt:47)
+         1801551600.012  7394  7942 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+         1801551600.012  7394  7942 W Smena   : 	at kotlin.concurrent.ThreadsKt$thread$thread$1.run(Thread.kt:30)
+         1801551600.012  7394  7942 W Smena   : Caused by: android.os.RemoteException: Remote stack trace:
+         1801551600.012  7394  7942 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.ensureGroupStateLoadedLocked(AppWidgetServiceImpl.java:699)
+         1801551600.012  7394  7942 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.ensureGroupStateLoadedLocked(AppWidgetServiceImpl.java:694)
+         1801551600.012  7394  7942 W Smena   : 	at com.android.server.appwidget.AppWidgetServiceImpl.getAppWidgetIds(AppWidgetServiceImpl.java:1211)
+         1801551600.012  7394  7942 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub.onTransact(IAppWidgetService.java:649)
+         1801551600.012  7394  7942 W Smena   : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+         1801551600.012  7394  7942 W Smena   : 
+         1801551600.023  7394  7394 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.023  6869  6869 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@29f2413
+         1801551600.023  6713  6713 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1801551600.024  6713  6713 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.024  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600024), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.024  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.024  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s976ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600024)
+         1801551600.027  7394  7943 W Smena   : widget
+         1801551600.027  7394  7943 W Smena   : java.lang.IllegalStateException: User 0 must be unlocked for widgets to be available
+         1801551600.027  7394  7943 W Smena   : 	at android.os.Parcel.createException(Parcel.java:2079)
+         1801551600.027  7394  7943 W Smena   : 	at android.os.Parcel.readException(Parcel.java:2039)
+         1801551600.027  7394  7943 W Smena   : 	at android.os.Parcel.readException(Parcel.java:1987)
+         1801551600.027  7394  7943 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub$Proxy.getAppWidgetIds(IAppWidgetService.java:1313)
+         1801551600.027  7394  7943 W Smena   : 	at android.appwidget.AppWidgetManager.getAppWidgetIds(AppWidgetManager.java:1129)
+         1801551600.027  7394  7943 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.redraw(CapyWidget.kt:54)
+         1801551600.027  7394  7943 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.refresh$lambda$0(CapyWidget.kt:47)
+         1801551600.027  7394  7943 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+         1801551600.027  7394  7943 W Smena   : 	at kotlin.concurrent.ThreadsKt$thread$thread$1.run(Thread.kt:30)
+         1801551600.034  6713  6755 I UsageStatsService: Time changed in UsageStats by 3566 seconds
+         1801551600.035  6713  6755 I UsageStatsService: User[0] Flushing usage stats to disk
+         1801551600.035  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.039  6713  6755 I UsageStatsDatabase: Time changed by +59m26s214ms. files deleted: 0 files moved: 4
+         1801551600.040  6713  6755 I UsageStatsService: User[0] Rollover scheduled @ 2027-02-03 05:57:00(1801634220641)
+         1801551600.040  6869  6869 I chatty  : uid=10112(com.android.systemui) identical 1 line
+         1801551600.042  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.043  6869  7074 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1801551600.044  6713  6999 I MediaFocusControl: requestAudioFocus() from uid/pid 10146/7394 clientId=android.media.AudioManager@d44d94a callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1801551600.045  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.045  6670  6703 D NuPlayerDriver: NuPlayerDriver(0xeff34180) created, clientPid(7394)
+         1801551600.046  6670  6703 I Codec2Client: Creating a Codec2 client to service "software"
+         1801551600.046  6670  6703 I Codec2Client: Client to Codec2 service "software" created
+         1801551600.048  6670  7947 D GenericSource: FileSource remote
+         1801551600.057  7394  7394 I Smena   : playing builtin rassvet at 0.3162278
+         1801551600.057  7394  7394 I Smena   : ringing
+         1801551600.057  6670  7946 I GenericSource: start
+         1801551600.060  7394  7394 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.062  6713  6713 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.062  6713  6713 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600062), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.062  6713  6713 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.063  6713  6713 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s938ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600062)
+         1801551600.065  7394  7950 W Smena   : widget
+         1801551600.065  7394  7950 W Smena   : java.lang.IllegalStateException: User 0 must be unlocked for widgets to be available
+         1801551600.065  7394  7950 W Smena   : 	at android.os.Parcel.createException(Parcel.java:2079)
+         1801551600.065  7394  7950 W Smena   : 	at android.os.Parcel.readException(Parcel.java:2039)
+         1801551600.065  7394  7950 W Smena   : 	at android.os.Parcel.readException(Parcel.java:1987)
+         1801551600.065  7394  7950 W Smena   : 	at com.android.internal.appwidget.IAppWidgetService$Stub$Proxy.getAppWidgetIds(IAppWidgetService.java:1313)
+         1801551600.065  7394  7950 W Smena   : 	at android.appwidget.AppWidgetManager.getAppWidgetIds(AppWidgetManager.java:1129)
+         1801551600.065  7394  7950 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.redraw(CapyWidget.kt:54)
+         1801551600.065  7394  7950 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion.refresh$lambda$0(CapyWidget.kt:47)
+         1801551600.065  7394  7950 W Smena   : 	at io.github.emptinessok.smena.ui.CapyWidget$Companion$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+         1801551600.065  7394  7950 W Smena   : 	at kotlin.concurrent.ThreadsKt$thread$thread$1.run(Thread.kt:30)
+         1801551600.068  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.069  6670  7952 I OMXClient: IOmx service obtained
+         1801551600.069  1772  7115 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+         1801551600.070  1772  7115 E OMXNodeInstance: setConfig(0xe7efac60:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+         1801551600.070  6670  7952 I ACodec  : codec does not support config priority (err -2147483648)
+         1801551600.070  1772  7115 E OMXNodeInstance: getConfig(0xe7efac60:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+         1801551600.071  6670  7952 I MediaCodec: MediaCodec will operate in async mode
+         1801551600.077  6668  6848 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000006)
+         1801551600.077  6668  6848 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+         1801551600.078  6668  6848 D AF::TrackHandle: OpPlayAudio: track:59 usage:4 not muted
+         1801551600.083  6673  7515 W audio_hw_generic: Not supplying enough data to HAL, expected position 2868102 , only wrote 2868079
+         1801551600.152  6713  7845 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10146
+         1801551600.155  6713  7845 W InputReader: Device has associated, but no associated display id.
+         1801551600.155  6713  7845 I chatty  : uid=1000(system) Binder:6713_A identical 8 lines
+         1801551600.155  6713  7845 W InputReader: Device has associated, but no associated display id.
+         1801551600.156  6713  7845 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:turnScreenOnFlag)...
+         1801551600.157  7394  7394 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@1662131
+         1801551600.159  6713  6764 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+         1801551600.161  6713  6764 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1801551600.161  6713  6764 V DisplayPowerController: Brightness [102] reason changing to: 'manual', previous reason: 'screen_off'.
+         1801551600.162  6713  6713 W UsageStatsService: Event reported without a package name, eventType:15
+         1801551600.162  1727  1727 D SurfaceFlinger: Setting power mode 2 on display 0
+         1801551600.162  1727  1727 D SurfaceFlinger: Finished setting power mode 2 on display 0
+         1801551600.164  1707  1707 W EmuHWC2 : No layers, exit, buffer 0x0
+         1801551600.168  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.181  1707  1707 W EmuHWC2 : No layers, exit, buffer 0x0
+         1801551600.190  6869  6869 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801551600.190  6869  6869 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801551600.194  6869  6869 D KeyguardClockSwitch: Updating clock: 700
+         1801551600.197  1707  1707 W EmuHWC2 : No layers, exit, buffer 0x0
+         1801551600.214  1707  1707 W EmuHWC2 : No layers, exit, buffer 0x0
+         1801551600.221  6713  6750 I DisplayManagerService: Display device changed state: "Built-in Screen", ON
+         1801551600.243  6713  6764 I DisplayPowerController: Unblocked screen on after 84 ms
+         1801551600.357  1706  1730 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1801551600.359  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1801551600.364  7394  7513 D EGL_emulation: eglMakeCurrent: 0x7be769a4a540: ver 3 0 (tinfo 0x7be769a00ea0)
+         1801551600.390  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1801551600.425  6869  6869 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1801551600.433  6713  6755 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.RingActivity: +272ms
+         1801551600.489  6869  6869 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1801551600.512  6869  6869 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1801551600.565  6713  6713 V SettingsProvider: Notifying for 0: content://settings/system/volume_alarm_speaker
+         1801551600.615  7529  7529 I ShortcutsDataManager: startImportContentTask()
+         1801551600.615  7529  7529 I ShortcutsDataManager: onImportAborted()
+         1801551600.740  6668  6697 D AF::Track: interceptBuffer: took 294us to intercept 0 tracks
+         1801551600.771  6668  6697 D AF::Track: interceptBuffer: took 1500us to intercept 0 tracks
+         1801551600.824  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1801551600.830  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551600.835  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1801551600.836  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 544768
+         1801551600.912  6869  6869 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1801551600.983  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551601.002  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1801551601.038  6869  7523 D HostConnection: HostConnection::get() New Host Connection established 0x7be718a58ec0, tid 7523
+         1801551601.064  6869  7523 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801551601.078  6668  6697 D AF::Track: interceptBuffer: took 2056us to intercept 0 tracks
+         1801551601.081  6869  7523 D EGL_emulation: eglCreateContext: 0x7be718a58f60: maj 3 min 0 rcv 3
+         1801551601.087  6869  7523 D EGL_emulation: eglMakeCurrent: 0x7be718a58f60: ver 3 0 (tinfo 0x7be717f1f7c0)
+         1801551601.131  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1801551601.251  1706  1816 I chatty  : uid=1000(system) HwBinder:1706_3 identical 3 lines
+         1801551601.341  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 28672
+         1801551601.343  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551601.357  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(5)
+         1801551601.396  7529  7529 I DeviceStatusMonitor: onReceive() : Action = android.intent.action.SCREEN_ON
+         1801551601.433  6673  7515 W audio_hw_generic: Not supplying enough data to HAL, expected position 2927627 , only wrote 2927569
+         1801551601.599  6869  7152 I OpenGLRenderer: Davey! duration=1044ms; Flags=0, IntendedVsync=221084985935, Vsync=221501652585, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=221510927600, AnimationStart=221510962110, PerformTraversalsStart=221511226730, DrawStart=221535530060, SyncQueued=221880662690, SyncStart=221885351350, IssueDrawCommandsStart=221886213080, SwapBuffers=222079689350, FrameCompleted=222133959970, DequeueBufferDuration=1324000, QueueBufferDuration=36887000, 
+         1801551601.671  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1801551601.690  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(1)
+         1801551601.714  6668  6697 D AF::Track: interceptBuffer: took 258us to intercept 0 tracks
+         1801551601.719  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551601.765  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1801551601.766  6869  7152 I OpenGLRenderer: Davey! duration=737ms; Flags=1, IntendedVsync=221518036424, Vsync=221934703074, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=221935214620, AnimationStart=221935257410, PerformTraversalsStart=221939401350, DrawStart=222208586680, SyncQueued=222208724560, SyncStart=222257515680, IssueDrawCommandsStart=222257927030, SwapBuffers=222269435600, FrameCompleted=222304673770, DequeueBufferDuration=633000, QueueBufferDuration=5147000, 
+         1801551601.766  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551601.798  6869  7152 I OpenGLRenderer: Davey! duration=771ms; Flags=1, IntendedVsync=221518036424, Vsync=221934703074, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=221935214620, AnimationStart=221935257410, PerformTraversalsStart=221939401350, DrawStart=222257738810, SyncQueued=222257904430, SyncStart=222305342450, IssueDrawCommandsStart=222320745510, SwapBuffers=222329512270, FrameCompleted=222336936670, DequeueBufferDuration=65000, QueueBufferDuration=217000, 
+         1801551601.839  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551601.907  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1801551601.937  6668  6697 D AF::Track: interceptBuffer: took 854us to intercept 0 tracks
+         1801551602.078  6673  7515 W audio_hw_generic: Not supplying enough data to HAL, expected position 2956013 , only wrote 2955992
+         1801551602.095  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(14)
+         1801551602.118  7394  7408 I ptinessok.smen: Background concurrent copying GC freed 16701(620KB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 2375KB/4751KB, paused 22.916ms total 318.717ms
+         1801551602.150  6668  6697 D AF::Track: interceptBuffer: took 473us to intercept 0 tracks
+         1801551602.215  6668  6697 D AF::Track: interceptBuffer: took 414us to intercept 0 tracks
+         1801551602.549  6668  6697 D AF::Track: interceptBuffer: took 6625us to intercept 0 tracks
+         1801551602.626  6668  6697 D AF::Track: interceptBuffer: took 2345us to intercept 0 tracks
+         1801551602.694  6668  6697 D AF::Track: interceptBuffer: took 243us to intercept 0 tracks
+         1801551602.722  6869  7152 D EGL_emulation: eglMakeCurrent: 0x7be769a49e60: ver 3 0 (tinfo 0x7be769ad63c0)
+         1801551603.105  6668  6697 D AF::Track: interceptBuffer: took 304us to intercept 0 tracks
+         1801551603.366  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(2)
+         1801551603.442  6668  6697 D AF::Track: interceptBuffer: took 437us to intercept 0 tracks
+         1801551603.490  6668  6697 D AF::Track: interceptBuffer: took 276us to intercept 0 tracks
+         1801551603.534  6673  7515 W audio_hw_generic: Not supplying enough data to HAL, expected position 3020218 , only wrote 3020109
+         1801551603.567  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(11)
+         1801551604.224  6713  6862 D WificondControl: Scan result ready event
+         1801551604.258  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(6)
+         1801551604.309  6668  6697 D AF::Track: interceptBuffer: took 629us to intercept 0 tracks
+         1801551604.414  6668  6697 D AF::Track: interceptBuffer: took 1608us to intercept 0 tracks
+         1801551604.468  6668  6697 D AF::Track: interceptBuffer: took 1241us to intercept 0 tracks
+         1801551604.597  6668  6697 D AF::Track: interceptBuffer: took 261us to intercept 0 tracks
+         1801551604.718  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(1)
+         1801551604.769  6668  6697 D AF::Track: interceptBuffer: took 2735us to intercept 0 tracks
+         1801551605.419  6668  6697 D AF::Track: interceptBuffer: took 498us to intercept 0 tracks
+         1801551605.829  6668  6697 D AF::Track: interceptBuffer: took 263us to intercept 0 tracks
+         1801551606.302  6668  6697 D AF::Track: interceptBuffer: took 417us to intercept 0 tracks
+         1801551606.707  6668  6697 D AF::Track: interceptBuffer: took 741us to intercept 0 tracks
+         1801551606.996  6668  6697 D AF::Track: interceptBuffer: took 2199us to intercept 0 tracks
+         1801551607.148  6668  6697 D AF::Track: interceptBuffer: took 515us to intercept 0 tracks
+         1801551607.177  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(3)
+         1801551607.400  6668  6697 D AF::Track: interceptBuffer: took 3685us to intercept 0 tracks
+         1801551607.410  6673  7515 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1801551608.104  6668  6697 D AF::Track: interceptBuffer: took 768us to intercept 0 tracks
+         1801551608.522  6668  6697 D AF::Track: interceptBuffer: took 826us to intercept 0 tracks
+         1801551608.562  1706  1816 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1801551608.602  6673  7515 W audio_hw_generic: Not supplying enough data to HAL, expected position 3243596 , only wrote 3243527
+         1801551608.629  6673  7515 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+         1801551608.631  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1801551608.632  7976  7976 W Gralloc3: mapper 3.x is not supported
+         1801551608.641  7976  7976 D HostConnection: createUnique: call
+         1801551608.642  7976  7976 D HostConnection: HostConnection::get() New Host Connection established 0x7c0f4841e5a0, tid 7976
+         1801551608.662  7976  7976 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1801551608.662  7976  7976 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1801551608.663  7976  7976 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60d000 size 0x2000
+         1801551608.695  7976  7976 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+         1801551608.708  7976  7976 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec2a000 size 0x9e5000
+         1801551608.918  6668  6697 D AudioFlinger: mixer(0x76be4d66c780) throttle end: throttle time(1)
+         1801551609.517  6668  6697 D AF::Track: interceptBuffer: took 1499us to intercept 0 tracks
+         1801551609.592  6670  7949 D AudioTrack: stop(12): called with 423360 frames delivered

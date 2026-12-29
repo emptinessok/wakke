@@ -1,0 +1,257 @@
+
+
+--------- beginning of crash
+02-01 06:00:18.659  1738  1738 F libc    : Fatal signal 4 (SIGILL), code 2 (ILL_ILLOPN), fault addr 0x7699b7387769 in tid 1738 (earchbox:search), pid 1738 (earchbox:search)
+02-01 06:00:19.222  6843  6843 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+02-01 06:00:19.222  6843  6843 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys'
+02-01 06:00:19.222  6843  6843 F DEBUG   : Revision: '0'
+02-01 06:00:19.222  6843  6843 F DEBUG   : ABI: 'x86_64'
+02-01 06:00:19.222  6843  6843 F DEBUG   : Timestamp: 2027-02-01 06:00:18.718467936+0000
+02-01 06:00:19.222  6843  6843 F DEBUG   : Process uptime: 113s
+02-01 06:00:19.222  6843  6843 F DEBUG   : Cmdline: com.google.android.googlequicksearchbox:search
+02-01 06:00:19.222  6843  6843 F DEBUG   : pid: 1738, tid: 1738, name: earchbox:search  >>> com.google.android.googlequicksearchbox:search <<<
+02-01 06:00:19.222  6843  6843 F DEBUG   : uid: 10119
+02-01 06:00:19.222  6843  6843 F DEBUG   : signal 4 (SIGILL), code 2 (ILL_ILLOPN), fault addr 0x00007699b7387769
+02-01 06:00:19.222  6843  6843 F DEBUG   : Abort message: '[FATAL:jni_android.cc(315)] Please include Java exception stack in crash report'
+02-01 06:00:19.222  6843  6843 F DEBUG   :     rax 0000000000000000  rbx 00007ffc2c4ec1f8  rcx 0000000000000001  rdx 0000000000000002
+02-01 06:00:19.222  6843  6843 F DEBUG   :     r8  00007ffc2c5680a8  r9  0000000000000000  r10 ffffffffffffffff  r11 0000000000000246
+02-01 06:00:19.222  6843  6843 F DEBUG   :     r12 0000375c002be460  r13 00007ffc2c4ec208  r14 00007ffc2c4ebd50  r15 0000375c0009a03c
+02-01 06:00:19.222  6843  6843 F DEBUG   :     rdi 00007699bc5a62d0  rsi 00007699b54d492b
+02-01 06:00:19.222  6843  6843 F DEBUG   :     rbp 000000000000013b  rsp 00007ffc2c4ebb70  rip 00007699b7387769
+02-01 06:00:19.222  6843  6843 F DEBUG   : backtrace:
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #00 pc 0000000002229769  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #01 pc 000000000296adb8  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #02 pc 000000000296a882  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #03 pc 0000000004fbbddb  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #04 pc 00000000020ffcc3  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #05 pc 0000000004e18064  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #06 pc 0000000003023b51  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #07 pc 00000000020ffcc3  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #08 pc 0000000005149e88  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #09 pc 00000000020ffcc3  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #10 pc 0000000003e4820b  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #11 pc 00000000029afb64  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #12 pc 00000000029af25b  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #13 pc 00000000029adc4f  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #14 pc 00000000029ad90d  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #15 pc 00000000029ad592  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #16 pc 00000000029af25b  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.222  6843  6843 F DEBUG   :       #17 pc 00000000029ae8af  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #18 pc 00000000029ae14f  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #19 pc 00000000021f4e9a  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #20 pc 00000000029ade98  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #21 pc 000000000299813c  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #22 pc 0000000002994dc3  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #23 pc 0000000004f9eb3f  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #24 pc 000000000344bcc8  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #25 pc 000000000344bb93  /data/app/~~7fLXtJl1cNQ8zYxj9APIPA==/com.google.android.trichromelibrary_541412337-6DY6vI9vyKPjN9eDOb9hIw==/TrichromeLibrary.apk!libmonochrome_64.so (offset 0x882000) (BuildId: f1d4dbfe493e11c190bf218ac9032baaa9bd1370)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #26 pc 000000000001076e  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+894) (BuildId: bf3f66fd6f5b7c78306a1c8270331f22)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #27 pc 000000000016caf3  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+35) (BuildId: 2a4aa560a892d0dcd59b0b00821a1dfa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #28 pc 00000000001b5da4  /system/framework/x86_64/boot-framework.oat (art_jni_trampoline+132) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #29 pc 000000000052675a  /system/framework/x86_64/boot-framework.oat (android.os.MessageQueue.next+314) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #30 pc 0000000000523b06  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loopOnce+150) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #31 pc 000000000052399e  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loop+478) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #32 pc 00000000002ee427  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread.main+1127) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #33 pc 0000000000378b26  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+806) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #34 pc 00000000003fce09  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+265) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #35 pc 000000000081eb37  /apex/com.android.art/lib64/libart.so (_jobject* art::InvokeMethod<(art::PointerSize)8>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jobject*, _jobject*, unsigned long)+1447) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #36 pc 000000000078e678  /apex/com.android.art/lib64/libart.so (art::Method_invoke(_JNIEnv*, _jobject*, _jobject*, _jobjectArray*)+56) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #37 pc 000000000009b400  /system/framework/x86_64/boot.oat (art_jni_trampoline+128) (BuildId: 8975dfa0bab8693f1c851576629005f1e7eb5def)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #38 pc 000000000081b1ce  /system/framework/x86_64/boot-framework.oat (com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run+142) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #39 pc 000000000082491e  /system/framework/x86_64/boot-framework.oat (com.android.internal.os.ZygoteInit.main+3022) (BuildId: 250f96efbdd22b213d58e391bed71acfa743aa83)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #40 pc 0000000000378b26  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+806) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #41 pc 00000000003fce09  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+265) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #42 pc 000000000081f4ea  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<art::ArtMethod*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, art::ArtMethod*, __va_list_tag*)+474) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #43 pc 00000000006e48b4  /apex/com.android.art/lib64/libart.so (art::JNI<true>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, __va_list_tag*)+676) (BuildId: 83888e21c265ad4f1cc612f8fca2b8fa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #44 pc 00000000000d5294  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+164) (BuildId: 2a4aa560a892d0dcd59b0b00821a1dfa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #45 pc 00000000000e1e01  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+897) (BuildId: 2a4aa560a892d0dcd59b0b00821a1dfa)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #46 pc 0000000000002faf  /system/bin/app_process64 (main+1583) (BuildId: a49f9e708801f6a0a629f488a0e449c9)
+02-01 06:00:19.223  6843  6843 F DEBUG   :       #47 pc 0000000000050cc9  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+89) (BuildId: f090904cc3ac285a6f190f8003c3eb0e)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------- beginning of crash
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 14762
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: kny: 
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.fences.screen.ScreenTurningOffReceiver_Receiver com.google.android.apps.wellbeing.action.SCREEN_TURNING_OFF(Unknown Source:0)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/data/com.google.android.apps.wellbeing/files/FenceManagerConfigDataStore.pb] freeSpace[16777216] mode[33152]
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at mpr.n(PG:6)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at mpr.o(PG:7)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at mpr.m(PG:7)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at jco.c(PG:9)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at ijz.a(PG:88)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lfg.a(PG:3)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at let.f(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lev.run(PG:9)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lhj.run(PG:1)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lhk.run(PG:4)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at icc.run(PG:5)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at hta.run(PG:51)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at ibp.run(PG:3)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:401)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at jbd.write(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lse.aD(PG:1)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lse.z(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lse.y(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lkt.D(PG:1)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.ai(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.ag(PG:131)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.n(PG:207)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lsx.bU(PG:4)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lse.v(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lso.g(PG:19)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lkt.m(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.ah(PG:7)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.ag(PG:51)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lun.n(PG:207)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lsx.bU(PG:4)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at lrj.h(PG:3)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at jcx.c(PG:2)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at jco.c(PG:5)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	... 12 more
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:296)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:448)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+12-01 08:10:37.108 14762 14762 E AndroidRuntime: 	... 32 more
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: FATAL EXCEPTION: pool-2-thread-1
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: Process: com.google.android.apps.photos, PID: 20800
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: afvz
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afxk.i(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afvs.a(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at qwu.p(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at gla.call(PG:27)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afuo.call(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afvf.call(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afuw.run(PG:8)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afui.run(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteException: Can't upgrade read-only database from version 0 to 1: gphotos-1.db
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:393)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at agmv.getReadableDatabase(PG:6)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at jrg.getReadableDatabase(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at agmp.a(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at jqh.c(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at fwm.a(PG:4)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at fet.a(PG:8)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at _30.d(PG:4)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at _100.f(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at _100.b(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at qwq.a(PG:3)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at qwp.call(PG:2)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	at afuo.call(PG:1)
+12-01 08:11:03.515 20800 20832 E AndroidRuntime: 	... 5 more
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: FATAL EXCEPTION: pool-2-thread-2
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: Process: com.google.android.apps.photos, PID: 20800
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: afvz
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afxk.i(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afvs.a(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at _727.a(PG:14)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at ewq.apply(PG:71)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at akrs.e(PG:2)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at akrt.run(PG:9)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afur.call(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afuo.call(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afvf.call(PG:2)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afuw.run(PG:8)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at afui.run(PG:2)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteException: Can't upgrade read-only database from version 0 to 1: gphotos-1.db
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:393)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at agmv.getReadableDatabase(PG:6)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at jrg.getReadableDatabase(PG:2)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at agmp.a(PG:2)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at fnx.e(PG:22)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at fnx.d(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at obq.h(PG:6)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at _680.d(PG:3)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at _100.u(PG:1)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at _727.c(PG:3)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	at ewo.call(PG:69)
+12-01 08:11:03.542 20800 20833 E AndroidRuntime: 	... 7 more
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 20919
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: kny: 
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.alarm.NextAlarmClockChangedReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at tk_trace.Application creation(Unknown Source:0)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: Caused by: jdf: Failed to open database.
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at jdj.h(PG:5)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at jdj.e(PG:1)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at jdd.a(PG:14)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at knn.a(PG:3)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at leu.f(PG:2)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at lev.run(PG:9)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at lhk.run(PG:4)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at icc.run(PG:5)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at hta.run(PG:51)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at ibp.run(PG:3)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1068)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:811)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:419)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalFromConfiguration(SQLiteConnection.java:339)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:268)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:512)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:210)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:202)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:1085)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:1065)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:956)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	at jdj.h(PG:4)
+12-01 08:11:30.175 20919 20919 E AndroidRuntime: 	... 12 more
+
