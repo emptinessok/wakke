@@ -675,9 +675,10 @@ for node in ET.parse(sys.argv[1]).getroot().iter("node"):
     skip = text in ("", "Pixel Sounds", "Sounds", "Currently set") or re.fullmatch(r"\d+ Sounds?", text)
     if not skip and top > 300:
         x0, y0, x1, y1 = map(int, re.findall(r"\d+", node.get("bounds")))
-        rows.append(((x0 + x1) // 2, (y0 + y1) // 2, text))
+        rows.append(((x0 + x1) // 2, (y0 + y1) // 2, text, node.get("resource-id", "").endswith("/track_title")))
+rows = [r for r in rows if r[3]] or rows  # в новом окне, на Android 17, над звуками есть и другие надписи
 if rows:
-    x, y, text = rows[min(2, len(rows) - 1)]
+    x, y, text, _ = rows[min(2, len(rows) - 1)]
     print(x, y, text)
 PY
 )
@@ -687,12 +688,13 @@ PY
       S input tap "$rx" "$ry"; sleep 3
     fi
     # Кнопка «Save» (на Android 12L и новее «SAVE») оживает, только когда выбранный звук загрузился.
-    save_ready() { dump_ui && grep -qE 'resource-id="[^"]*:id/save"[^>]* enabled="true"' "$OUT/ui.xml"; }
+    local save=save; [[ -n $(find_ui "id:action_button") ]] && save=action_button # так её зовут в новом окне
+    save_ready() { dump_ui && grep -qE "resource-id=\"[^\"]*:id/$save\"[^>]* enabled=\"true\"" "$OUT/ui.xml"; }
     local ready=1
     wait_for 90 save_ready || ready=
     cp "$OUT/ui.xml" "$OUT/logs/picker-selected.xml" 2>/dev/null; shot ui-ringtones-selected
     [[ -n $ready ]] || return 1
-    S input tap $(find_ui "id:save")
+    S input tap $(find_ui "id:$save")
     # Окно отдаёт выбор приложению в два шага. «Назад» посередине отменил бы его, поэтому ждём.
     wait_for 20 app_in_front
   else
