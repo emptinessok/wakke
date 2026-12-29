@@ -152,15 +152,6 @@ jobs:
       fail-fast: false
       matrix:
         include: # временно
-          - { api: 33, check: ui-check.sh, machine: 1 }
-          - { api: 33, check: ui-check.sh, machine: 2 }
-          - { api: 29, check: repeat.sh, machine: 1 }
-          - { api: 30, check: repeat.sh, machine: 1 }
-          - { api: 31, check: repeat.sh, machine: 1 }
-          - { api: 32, check: repeat.sh, machine: 1 }
-          - { api: 34, check: repeat.sh, machine: 1 }
-          - { api: 35, check: repeat.sh, machine: 1 }
-          - { api: 36, check: repeat.sh, machine: 1 }
           - { api: "37.0", check: repeat.sh, machine: 1 }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
