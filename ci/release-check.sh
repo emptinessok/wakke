@@ -22,7 +22,7 @@ process_gone() { S am kill "$PKG"; sleep 2; [[ -z $(S pidof "$PKG") ]]; }
 
 A wait-for-device
 S settings put global auto_time_zone 0 >/dev/null
-S settings put global hide_error_dialogs 1 >/dev/null
+hide_error_dialogs
 S settings put system screen_off_timeout 1800000 >/dev/null
 S settings put secure lock_screen_lock_after_timeout 0 >/dev/null
 S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1

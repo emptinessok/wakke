@@ -120,7 +120,7 @@ if keyguard; then S input text "$PIN"; S input keyevent KEYCODE_ENTER; sleep 2; 
 S locksettings clear --old "$PIN" >/dev/null 2>&1
 S settings put global auto_time 0 >/dev/null
 S settings put global auto_time_zone 0 >/dev/null
-S settings put global hide_error_dialogs 1 >/dev/null
+hide_error_dialogs
 S settings put system screen_off_timeout 1800000 >/dev/null
 S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1
 read_size

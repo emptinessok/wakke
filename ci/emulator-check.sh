@@ -13,7 +13,7 @@ A wait-for-device
 # настоящий телефон свой пояс при перезагрузке не меняет.
 S settings put global auto_time_zone 0 >/dev/null
 # Чужие окна «приложение не отвечает» (лаунчер эмулятора) не должны закрывать экран.
-S settings put global hide_error_dialogs 1 >/dev/null
+hide_error_dialogs
 S settings put system screen_off_timeout 1800000 >/dev/null
 S settings put secure lock_screen_lock_after_timeout 0 >/dev/null
 S cmd alarm set-timezone Etc/UTC >/dev/null 2>&1

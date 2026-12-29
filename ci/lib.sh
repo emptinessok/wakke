@@ -229,6 +229,12 @@ ensure_unlocked() {
   done
   return 1
 }
+# Окно «… не отвечает» от чужой программы ложится поверх нашего экрана. Саму настройку Android перечитывает, только когда
+# меняется что-то общее для всех, например тема.
+hide_error_dialogs() {
+  S settings put global hide_error_dialogs 1 >/dev/null
+  S cmd uimode night yes >/dev/null; S cmd uimode night no >/dev/null
+}
 home() { S input keyevent KEYCODE_HOME; sleep 1; }
 open_app() { S am start -W -n "$PKG/.ui.MainActivity" "$@" >/dev/null; sleep 3; }
 ringer() { S dumpsys audio | grep -m1 -E 'mode \(internal\)' | sed 's/.*= *//'; }
