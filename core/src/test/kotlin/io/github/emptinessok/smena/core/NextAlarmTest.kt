@@ -239,6 +239,16 @@ class NextAlarmTest {
         assertEquals(listOf(work.at, at("2026-12-22T07:20:10")), again.snoozes.map { it.at })
     }
 
+    @Test fun `отозвались на второй будильник, первый сам уже не вернётся, а отложенный человеком вернётся`() {
+        val both = AlarmState()
+            .snoozed(at("2026-12-22T07:01:00.5"), "Подъём", 0, alarmId = 1, unanswered = true)
+            .snoozed(at("2026-12-22T07:02:00"), "Таблетки", 0, alarmId = 2)
+        assertEquals(listOf(at("2026-12-22T07:01"), null), both.snoozes.map { it.unanswered })
+        assertEquals(both.withoutSnooze(1), both.answered())
+        // Пока никто не отозвался, звонят оба.
+        assertEquals("Подъём", both.nextFiring(at("2026-12-22T07:05"), KYIV)!!.name)
+    }
+
     @Test fun `пока сигнал звонит, за ним стоит ещё один такой же`() {
         val other = AlarmState().snoozed(at("2026-12-22T06:55"), "Таблетки", 0, alarmId = 2)
         fun AlarmState.ringing(now: String, count: Int = 0) = backedUp(at(now), "Работа", count, "marimba", 9, alarmId = 1)
@@ -249,8 +259,9 @@ class NextAlarmTest {
         assertEquals("Работа", ringing.nextFiring(at("2026-12-22T07:02"), KYIV)!!.name)
         val late = ringing.missed(at("2026-12-22T07:02:50"), at("2026-12-22T07:00"), at("2026-12-22T07:04"), KYIV)
         assertEquals("Работа", late.catchUp(at("2026-12-22T07:04"), KYIV)!!.name)
-        // Выключили: чужой отложенный остаётся.
+        // Выключили: чужой отложенный остаётся. А запасной снимает только сам звонок.
         assertEquals(other, ringing.withoutSnooze(1))
+        assertEquals(ringing, ringing.answered())
         // Сам он больше не отложится, но оборваться может и последний раз. А после пяти подряд не возвращается.
         assertEquals(MAX_SNOOZES + 1, other.ringing("2026-12-22T07:00", MAX_SNOOZES).snoozes.last().count)
         assertEquals(other, other.ringing("2026-12-22T07:00", 5))

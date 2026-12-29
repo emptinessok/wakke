@@ -206,7 +206,10 @@ fun AlarmState.withoutPassed(now: Instant, zone: ZoneId): AlarmState = copy(
     alarms = alarms.mapNotNull { it.retired(now, zone) },
 )
 
-/** Откладывает сигнал на время из настроек или на [delay], мелодия и громкость остаются те же. */
+/**
+ * Откладывает сигнал на время из настроек или на [delay], мелодия и громкость остаются те же.
+ * [unanswered]: никто не отозвался, и он откладывается сам.
+ */
 fun AlarmState.snoozed(
     now: Instant,
     label: String,
@@ -215,6 +218,7 @@ fun AlarmState.snoozed(
     volume: Int = DEFAULT_VOLUME,
     alarmId: Int? = null,
     delay: Duration = Duration.ofMinutes(settings.snoozeMinutes.toLong()),
+    unanswered: Boolean = false,
 ): AlarmState = copy(
     snoozes = withoutSnooze(alarmId).snoozes + Snooze(
         at = now.truncatedTo(ChronoUnit.SECONDS).plus(delay),
@@ -223,6 +227,7 @@ fun AlarmState.snoozed(
         sound = sound,
         volume = volume,
         alarmId = alarmId,
+        unanswered = now.truncatedTo(ChronoUnit.SECONDS).takeIf { unanswered },
     ),
 )
 

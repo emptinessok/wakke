@@ -35,7 +35,10 @@ class StateCodecTest {
             shiftGentle = Gentle(10, "content://media/internal/audio/media/42?title=a%20b"), ringMinutes = 1,
         ),
         snoozes = listOf(
-            Snooze(Instant.ofEpochMilli(1_798_000_000_000), "Работа", 2, "own:a b.ogg", 10, alarmId = 4),
+            Snooze(
+                Instant.ofEpochMilli(1_798_000_000_000), "Работа и дорога", 2, "own:a b.ogg", 10, alarmId = 4,
+                unanswered = Instant.ofEpochMilli(1_797_999_400_000),
+            ),
             Snooze(Instant.ofEpochMilli(1_798_000_300_000), "Дневная смена", 1),
         ),
     )
@@ -146,6 +149,37 @@ class StateCodecTest {
             ),
             state,
         )
+        assertEquals(state, StateCodec.decode(StateCodec.encode(state)))
+    }
+
+    /** Ровно то, что писали версия 1.7 и первая сборка 1.7.1. */
+    private val beforeUnanswered = """
+        smena 5
+        alarm 1 07:00 1 WEEKLY 12345 - 8 0 rassvet 5:tihoe - Работа и дорога
+        snooze 1798000000000 2 1 8 rassvet Работа и дорога
+        snooze 1798000300000 1 - 3 own:Моя%20песня.mp3 
+        settings 10 30 1 SYSTEM 8 rassvet 5:tihoe 1
+    """.trimIndent() + "\n"
+
+    @Test fun `данные версии 1,7 читаются как были, отложенный без отметки вернётся в любом случае`() {
+        val state = StateCodec.decode(beforeUnanswered) { error("не нужна") }
+        assertEquals(
+            AlarmState(
+                alarms = listOf(
+                    Alarm(
+                        1, "Работа и дорога", time("07:00"), Repeat.WEEKLY, days = DayOfWeek.entries.take(5).toSet(),
+                        gentle = Gentle(5),
+                    ),
+                ),
+                settings = Settings(ringMinutes = 1),
+                snoozes = listOf(
+                    Snooze(Instant.ofEpochMilli(1_798_000_000_000), "Работа и дорога", 2, alarmId = 1),
+                    Snooze(Instant.ofEpochMilli(1_798_000_300_000), "", 1, "own:Моя песня.mp3", 3),
+                ),
+            ),
+            state,
+        )
+        assertEquals(state, state.answered())
         assertEquals(state, StateCodec.decode(StateCodec.encode(state)))
     }
 

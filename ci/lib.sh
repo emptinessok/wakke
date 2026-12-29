@@ -201,10 +201,12 @@ check_no_state() {
 }
 # Уведомления, которые сейчас висят у приложения и содержат такой текст.
 notified() { S dumpsys notification --noredact | grep -c "android.title=.*$1"; }
-# Какая версия приложения сейчас установлена.
-version() { S dumpsys package "$PKG" | grep -m1 -oE 'versionName=.*' | cut -d= -f2; }
+# Какая версия приложения сейчас установлена и её внутренний номер: имя у двух сборок бывает одно.
+version() { S dumpsys package "$PKG" | grep -m2 -oE 'version(Code|Name)=[0-9.]+' | cut -d= -f2 | tac | paste -sd/; }
 # На какой момент сейчас поставлен будильник в системе (по журналу приложения).
 last_armed() { A logcat -d -s Smena | grep -oE 'armed [0-9TZ:.-]+' | tail -1 | cut -d' ' -f2; }
+# До какой секунды отложен последний сигнал (оттуда же).
+snoozed_until() { date -u -d "$(A logcat -d -s Smena | grep -oE 'snoozed until [0-9TZ:.-]+' | tail -1 | cut -d' ' -f3)" +%s; }
 
 lock() { S input keyevent KEYCODE_SLEEP; sleep 6; }
 keyguard() { S dumpsys activity activities | grep -q 'KeyguardShowing=true'; }

@@ -19,6 +19,7 @@ import io.github.emptinessok.smena.core.missedText
 import io.github.emptinessok.smena.data.Store
 import io.github.emptinessok.smena.ring.RingActivity
 import io.github.emptinessok.smena.ui.MainActivity
+import java.time.Instant
 import java.time.LocalDate
 import java.time.LocalTime
 
@@ -170,11 +171,10 @@ object Notifications {
     }
 
     /** Сигнал звонил, но его так и не выключили. */
-    fun showMissed(context: Context, missed: Ringing) {
+    fun showMissed(context: Context, label: String, alarmId: Int?, until: Instant = Instant.now()) {
         ensureChannels(context)
-        val text = "${missed.label}, звонил до ${hhmm(LocalTime.now())}"
-        val notification = status(context, "Будильник не выключили", text).setAutoCancel(true)
-        manager(context).notify(tag(missed.alarmId), MISSED_ID, notification.build())
+        val notification = status(context, "Будильник не выключили", "$label, звонил до ${hhmm(until)}").setAutoCancel(true)
+        manager(context).notify(tag(alarmId), MISSED_ID, notification.build())
     }
 
     /** Сигнала не было вовсе: телефон не работал, приложение остановили или часы перескочили через звонок. */

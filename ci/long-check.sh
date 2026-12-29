@@ -375,6 +375,28 @@ life)
   fi
   S "rm -f /data/local/tmp/full*"
   check_state "место освободили: будильник остался включённым" '^alarm 1 [0-9:]+ 1 WEEKLY 1234567 '
+  debug STOP; unlock
+
+  say ""
+  say "13. Будильники на 7:00 и на 7:05, звонить минуту. Первый проспали, второй отложили"
+  debug CLEAR; home
+  clock "2027-12-02 06:59"
+  arm 360 10 --ei ring 1; second=$DUE
+  arm 60 10 --ei ring 1; lock
+  if expect_alarm overslept 90; then
+    expect "через минуту замолчал сам" wait_for 75 silent_now
+    lock
+    clear_log; clock "@$((second - 15))"; DUE=$second
+    if expect_alarm woke-up 45; then
+      expect_full_screen
+      tap_snooze
+      expect "отложили второй: замолчал" wait_for 15 silent_now
+      lock
+      # Первый вернулся бы на четыре минуты раньше: в системе стоял бы он.
+      ring_at postponed "$(snoozed_until)"
+      check_no_state "первый так и не вернулся" '^(snooze|alarm) '
+    fi
+  fi
   debug STOP
   ;;
 esac

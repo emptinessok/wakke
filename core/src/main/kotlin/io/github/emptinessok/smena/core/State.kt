@@ -123,6 +123,8 @@ data class Snooze(
     val volume: Int = DEFAULT_VOLUME,
     /** Какой будильник отложили; null: звонил график смен. */
     val alarmId: Int? = null,
+    /** Никто не отозвался, и он отложился сам, замолчав в этот миг; null: отложил человек или это запасной. */
+    val unanswered: Instant? = null,
 )
 
 private val WORKDAYS = DayOfWeek.entries.take(5).toSet()
@@ -175,6 +177,9 @@ data class AlarmState(
 
     /** Снимает отложенный сигнал одного будильника; null: сигнал графика смен. Чужие остаются. */
     fun withoutSnooze(alarmId: Int?): AlarmState = copy(snoozes = snoozes.filterNot { it.alarmId == alarmId })
+
+    /** Человек отозвался на звонок, значит проснулся: кто отложился сам, больше не нужен. Отложенные им остаются. */
+    fun answered(): AlarmState = copy(snoozes = snoozes.filter { it.unanswered == null })
 
     /** Все мелодии, которые ещё могут зазвучать. */
     fun usedSounds(): Set<String> =

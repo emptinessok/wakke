@@ -153,7 +153,7 @@ class RingService : Service() {
         Log.i(TAG, "ringing")
         // Первый так и не выключили, а его экран уже занят вторым.
         if (current != null && current.alarmId != next.alarmId) {
-            Notifications.showMissed(this, current)
+            Notifications.showMissed(this, current.label, current.alarmId)
             Alarms.tryUpdate(this) { it.withoutSnooze(current.alarmId) }
         }
         backUp(ringing)
@@ -180,7 +180,8 @@ class RingService : Service() {
         handler.postDelayed({ reopen(ringing) }, REOPEN_MILLIS)
     }
 
-    private fun snooze() {
+    /** [unanswered]: никто не отозвался, откладываем сами. */
+    private fun snooze(unanswered: Boolean = false) {
         val ringing = state.value
         if (ringing == null) {
             stopSelf(lastStart)
@@ -189,12 +190,13 @@ class RingService : Service() {
         val snooze = Alarms.update(this) {
             it.snoozed(
                 Instant.now(), ringing.label, ringing.snoozeCount,
-                ringing.sound, ringing.volume, ringing.alarmId,
+                ringing.sound, ringing.volume, ringing.alarmId, unanswered = unanswered,
             )
         }.snoozes.last()
         Notifications.showSnoozed(this, snooze)
         Log.i(TAG, "snoozed until ${snooze.at}")
         finishRinging()
+        if (!unanswered) answered()
     }
 
     /** Выключили. Если ещё играла музыка, не будет и самого звонка. */
@@ -211,15 +213,24 @@ class RingService : Service() {
         }
         Log.i(TAG, "dismissed")
         finishRinging()
+        if (ringing != null) answered()
+    }
+
+    /** Кто отложился сам, пока человек спал, теперь не вернётся. Чтобы он не пропал молча, остаётся уведомление. */
+    private fun answered() {
+        val slept = Store.read(this).snoozes.filter { it.unanswered != null }
+        if (slept.isEmpty()) return
+        Alarms.tryUpdate(this) { it.answered() }
+        slept.forEach { Notifications.showMissed(this, it.label, it.alarmId, it.unanswered!!) }
     }
 
     /** Никто не отозвался: откладываем сами, а после нескольких попыток сообщаем о пропуске. */
     private fun timeout() {
         val ringing = state.value ?: return
         if (ringing.snoozeCount < MAX_SNOOZES) {
-            snooze()
+            snooze(unanswered = true)
         } else {
-            Notifications.showMissed(this, ringing)
+            Notifications.showMissed(this, ringing.label, ringing.alarmId)
             // За последним разом тоже стоит запасной, а теперь он ни к чему.
             Alarms.tryUpdate(this) { it.withoutSnooze(ringing.alarmId) }
             finishRinging()

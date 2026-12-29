@@ -51,14 +51,14 @@ if [[ -s out/apk/smena-old-debug.apk ]] && A install -r -g out/apk/smena-old-deb
   debug MELODY --es uri "$system_sound"; sleep 3
   debug LOUD --ei volume 3 --ei ramp 60; sleep 1
   state
-  if grep -q "^settings 10 60 1 SYSTEM 3 $system_sound 5:tihoe\$" "$OUT/state.txt"; then
+  if grep -q "^settings 10 60 1 SYSTEM 3 $system_sound 5:tihoe 10\$" "$OUT/state.txt"; then
     note "стояла версия $(version) с графиком, обычными будильниками, выбранной мелодией и громкостью"
   else
     fail "прежняя версия подготовлена к обновлению"
     note "что она сохранила: $(tr '\n' ';' < "$OUT/state.txt")"
   fi
-  # С 1.7 формат «smena 5»: в настройках ещё и сколько минут звонить без ответа. У прежних версий всегда было 10.
-  sed 's/^smena 4$/smena 5/; s/^settings .*/& 10/' "$OUT/state.txt" > "$OUT/state-old.txt"
+  # В «smena 6» у отложенного записано, сам ли он отложился. Отложенных здесь нет, меняется только номер.
+  sed 's/^smena 5$/smena 6/' "$OUT/state.txt" > "$OUT/state-old.txt"
   clear_log
   if A install -r -g out/apk/smena-debug.apk >/dev/null; then
     pass "новая версия $(version) ставится поверх, ничего удалять не нужно"
@@ -587,8 +587,7 @@ if find_widget; then
     tap_snooze
     expect "кнопка «Отложить» замолкает" wait_for 15 silent_now
     unlock; find_widget
-    snoozed=$(A logcat -d -s Smena | grep -oE 'snoozed until [0-9TZ:.-]+' | tail -1 | cut -d' ' -f3)
-    expect "и на виджете теперь отложенный звонок" wait_for 20 widget_says "до звонка в $(date -u -d "$snoozed" +%H:%M)"
+    expect "и на виджете теперь отложенный звонок" wait_for 20 widget_says "до звонка в $(date -u -d "@$(snoozed_until)" +%H:%M)"
   fi
   debug STOP; unlock
 else
@@ -614,6 +613,31 @@ expect "от звонка до звонка две минуты, минута з
 not_dismissed() { (($(notified "Будильник не выключили") > 0)); }
 expect "об этом пришло уведомление" wait_for 10 not_dismissed
 check_no_state "повторов больше не будет" '^snooze '
+debug STOP; unlock
+
+say ""
+say "8ж. На один будильник не отозвались, другой выключили: первый больше не возвращается"
+debug CLEAR; home
+arm 30 3 --ei ring 1; lock
+if expect_alarm slept-through 75; then
+  expect "через минуту замолчал сам" wait_for 75 silent_now
+  back=$(snoozed_until)
+  expect "и отложился" test "$(notified "Отложен до")" = 1
+  arm 30 3; lock
+  if expect_alarm got-up 75; then
+    expect_full_screen
+    dismiss_by_sun
+    check_no_state "выключили другой: первый больше не ждёт" '^snooze '
+    expect "и «Отложен до» пропало" test "$(notified "Отложен до")" = 0
+    # Он замолчал за три минуты до того, как должен был вернуться.
+    told() { S dumpsys notification --noredact | grep -q "android.text=.*звонил до $1"; }
+    hushed=$(date -u -d "@$((back - 180))" +%H:%M)
+    expect "вместо него: не выключили, звонил до $hushed" wait_for 10 told "$hushed"
+    DUE=$back; wait_until_left -10
+    still() { silent_now && ! rang; }
+    expect "и в свой срок он не зазвонил" still
+  fi
+fi
 debug STOP; unlock
 
 say ""

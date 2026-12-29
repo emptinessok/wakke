@@ -10,10 +10,10 @@ import java.time.LocalTime
  * Формат хранения: одна запись на строку. Без сторонних библиотек.
  * Испорченная строка пропускается, остальные будильники читаются.
  * Записанное прежними версиями приложения читается и переносится: 1.0 писала «smena 1», 1.1 «smena 2»,
- * с 1.2 по 1.4 «smena 3», с 1.5 по 1.6 «smena 4».
+ * с 1.2 по 1.4 «smena 3», с 1.5 по 1.6 «smena 4», 1.7 и первая сборка 1.7.1 «smena 5».
  */
 object StateCodec {
-    private const val HEADER = "smena 5"
+    private const val HEADER = "smena 6"
     private const val OLD_HEADER = "smena 1"
 
     fun encode(state: AlarmState): String = buildString {
@@ -35,7 +35,7 @@ object StateCodec {
         }
         state.snoozes.forEach {
             append("snooze ${it.at.toEpochMilli()} ${it.count} ${it.alarmId ?: "-"} ")
-            append("${it.volume} ${escape(it.sound)} ${clean(it.label)}\n")
+            append("${it.volume} ${escape(it.sound)} ${it.unanswered?.toEpochMilli() ?: "-"} ${clean(it.label)}\n")
         }
         with(state.settings) {
             append("settings $snoozeMinutes $rampSeconds ${flag(vibrate)} ${theme.name} ")
@@ -48,12 +48,12 @@ object StateCodec {
         val lines = text?.split('\n').orEmpty()
         val header = lines.firstOrNull()
         val old = when (header) {
-            HEADER, "smena 4", "smena 3", "smena 2" -> false
+            HEADER, "smena 5", "smena 4", "smena 3", "smena 2" -> false
             OLD_HEADER -> true
             else -> return AlarmState()
         }
         // Мягкий подъём и отменённые звонки появились в 1.5.
-        val fresh = header == HEADER || header == "smena 4"
+        val fresh = header == HEADER || header == "smena 5" || header == "smena 4"
         // 1.1 вместо числа писала «M», «Сразу максимум», или «G», «Постепенно» до громкости телефона.
         val volume = { code: String ->
             if (code == "M") VOLUMES.last else code.toIntOrNull()?.coerceIn(VOLUMES) ?: phoneVolume()
@@ -86,7 +86,7 @@ object StateCodec {
                         changes[LocalDate.parse(p[0])] = DayChange(Shift.fromCode(p[1][0])!!, time)
                     }
                     "alarm" -> alarms += if (old) oldAlarm(rest) else alarm(rest, volume, fresh)
-                    "snooze" -> snoozes += if (old) oldSnooze(rest) else newSnooze(rest, volume)
+                    "snooze" -> snoozes += if (old) oldSnooze(rest) else newSnooze(rest, volume, marked = header == HEADER)
                     "settings" -> settings = if (old) oldSettings(rest) else newSettings(rest, volume)
                 }
             }
@@ -138,15 +138,17 @@ object StateCodec {
         )
     }
 
-    private fun newSnooze(rest: String, volume: (String) -> Int): Snooze {
-        val p = rest.split(' ', limit = 6)
+    /** [marked]: в строке уже есть, отложился ли он сам, до «smena 6» этого не было. */
+    private fun newSnooze(rest: String, volume: (String) -> Int, marked: Boolean): Snooze {
+        val p = rest.split(' ', limit = if (marked) 7 else 6)
         return Snooze(
             at = Instant.ofEpochMilli(p[0].toLong()),
             count = p[1].toInt(),
             alarmId = p[2].toIntOrNull(),
             volume = volume(p[3]),
             sound = unescape(p[4]),
-            label = p.getOrElse(5) { "" },
+            unanswered = if (marked) p[5].toLongOrNull()?.let(Instant::ofEpochMilli) else null,
+            label = p.getOrElse(if (marked) 6 else 5) { "" },
         )
     }
 
