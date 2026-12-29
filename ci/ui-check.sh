@@ -9,7 +9,7 @@ REPORT_NAME=ui.txt
 MISSED=0
 SHOTS=0
 
-failed_shot() { shot "fail-$((++SHOTS))"; note "снимок: fail-$SHOTS"; }
+failed_shot() { shot "fail-$((++SHOTS))"; note "снимок: fail-$SHOTS, впереди $(S dumpsys window | grep -m1 -oE 'mCurrentFocus=.*')"; }
 
 check_sees() { # check_sees "что проверяем" "текст или начало*"
   if wait_for 8 sees "$2"; then pass "$1"; else fail "$1"; failed_shot; fi
@@ -131,12 +131,13 @@ sleep 30
 ensure_unlocked || note "эмулятор не удалось разблокировать перед началом"
 
 say ""
-say "0. Тесты на самом устройстве: барабан и мелодии"
+say "0. Тесты на самом устройстве: барабан, письмо с отзывом и мелодии"
 A uninstall "$PKG" >/dev/null 2>&1
 A uninstall "$PKG.test" >/dev/null 2>&1
 A install -r out/apk/smena-debug.apk >/dev/null || fail "установка APK"
 A install -r -t out/apk/smena-test.apk >/dev/null || fail "установка тестового APK"
 device_test "взмах уносит барабан заметно дальше, чем медленное ведение того же пути" ui.WheelInertiaTest
+device_test "в письме с отзывом версия приложения, Android и телефон" ui.FeedbackTest
 T=alarm.SoundLibraryTest
 device_test "все встроенные мелодии открываются, и у каждой свой файл" "$T#everyBuiltInSoundOpensAndIsItsOwn"
 device_test "свой файл добавляется, играет и удаляется" "$T#ownFileIsAddedPlayedAndDeleted"
@@ -582,18 +583,9 @@ tap "Тёмная"
 check_state "тёмная тема сохранена" '^settings 5 60 0 DARK '
 shot ui-settings-dark
 tap "Как в телефоне"
-clear_log
 tap "Отправить отзыв"
 expect "«Отправить отзыв» открывает почту телефона" wait_for 15 eval '! app_in_front'
 sleep 3; shot ui-feedback
-# Письмо видно в журнале системы, когда его открывает почта. Нет её на эмуляторе, не будет и записи.
-letter=$(A logcat -d -b events | grep -m1 -oE 'mailto:[^],]+' | python3 -c 'import sys, urllib.parse; print(urllib.parse.unquote(sys.stdin.read().strip()))')
-if [[ $letter ]]; then
-  expect "в письме версия приложения, Android и телефон: ${letter##*$'\n'}" \
-    grep -qE "^Wakke $(version), Android [0-9.]+, .+" <<< "$letter"
-else
-  note "НЕ ПРОВЕРЕНО, что в письме: почты на эмуляторе нет"
-fi
 for i in 1 2 3; do app_in_front && break; back; done
 
 say ""
