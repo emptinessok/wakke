@@ -1,0 +1,71 @@
+--------- beginning of main
+         1798557968.279  1744  1744 I adbd    : adbd service requested 'shell,v2,raw:log -t check state'
+         1798557968.293  7904  7904 I check   : state
+         1798557968.300  1744  1744 I adbd    : adbd service requested 'shell,v2,raw:am broadcast -n io.github.emptinessok.smena/.debug.DebugReceiver -a io.github.emptinessok.smena.debug.STATE'
+         1798557968.323   636   735 I ActivityManager: Broadcasting: Intent { act=io.github.emptinessok.smena.debug.STATE flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }
+--------- beginning of system
+         1798557968.324   636   735 I ActivityManager: Enqueued broadcast Intent { act=io.github.emptinessok.smena.debug.STATE flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }: 0
+         1798557968.326  4405  4405 I Smena   : state smena 5;plan DDNNOOOO 2027-03-10 06:00 17:30 1 -;alarm 1 07:00 1 WEEKLY 12345 - 8 0 rassvet - - Работа;alarm 2 09:30 1 WEEKLY 6 - 8 0 rassvet - - Тренировка;alarm 3 07:30 1 DATES - 2027-04-05,2027-04-12,2027-04-13,2027-04-21,2027-04-28,2027-04-29 8 0 rassvet - - Подработка;alarm 4 05:40 0 ONCE - 2027-03-10 8 0 rassvet - - Поезд;settings 10 60 0 SYSTEM 10 rassvet 10:tihoe 10;
+         1798557968.327   636   660 I ActivityManager: Broadcast completed: result=0
+         1798557968.615   636   669 D OomAdjuster: Not killing cached processes
+         1798557968.624  1524  1524 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+         1798557968.625  1524  7588 I Checkin : [ScheduledCheckinGmsTaskService] onRunTask
+         1798557968.626  1524  7588 I WakefulBroadcastRcvr: Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+         1798557968.627  3003  7786 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService started execution. cause:4 exec_start_elapsed_seconds: 323 [CONTEXT service_id=218 ]
+         1798557968.627  1524  7825 I Checkin : [CheckinIntentOperation] onHandleIntent, Intent { act=com.google.android.gms.checkin.CHECKIN_START_ACTION cat=[targeted_intent_op_prefix:.checkin.CheckinIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+         1798557968.628  1524  7825 I Checkin : [CheckinOperation] Checkin Operation finished with result: RESCHEDULED finish time: 323850.
+         1798557968.628  1524  7825 I Checkin : [ScheduledCheckinGmsTaskService] scheduleCheckinTask
+         1798557968.630  1524  1524 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+         1798557968.630  3003  7786 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService finished executing. cause:4 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 323 [CONTEXT service_id=218 ]
+         1798557968.631  1524  7825 I Checkin : [ExecutionManager] Checkin scheduled at 326850 with schedule delay: 3000
+         1798557968.632  1524  7825 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/files
+         1798557968.632  1524  7825 W ContextImpl: android.system.ErrnoException: mkdir failed: EACCES (Permission denied)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.Linux.mkdir(Native Method)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:507)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.BlockGuardOs.mkdir(BlockGuardOs.java:257)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:507)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.system.Os.mkdir(Os.java:489)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.ensurePrivateDirExists(ContextImpl.java:871)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.ensurePrivateDirExists(ContextImpl.java:857)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.getFilesDir(ContextImpl.java:905)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:817)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbqr.c(:com.google.android.gms@261136038@26.11.36 (260800-892401869):11)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbti.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):187)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbry.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):2116)
+         1798557968.632  1524  7825 W ContextImpl: 	at com.google.android.gms.checkin.CheckinIntentOperation.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):30)
+         1798557968.632  1524  7825 W ContextImpl: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):1)
+         1798557968.632  1524  7825 W ContextImpl: 	at bcff.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):84)
+         1798557968.632  1524  7825 W ContextImpl: 	at aaur.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):64)
+         1798557968.632  1524  7825 W ContextImpl: 	at aauq.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):132)
+         1798557968.632  1524  7825 W ContextImpl: 	at gxmk.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):19)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.lang.Thread.run(Thread.java:1572)
+         1798557968.632  1524  7825 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/shared_prefs
+         1798557968.632  1524  7825 W ContextImpl: android.system.ErrnoException: mkdir failed: EACCES (Permission denied)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.Linux.mkdir(Native Method)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:507)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.BlockGuardOs.mkdir(BlockGuardOs.java:257)
+         1798557968.632  1524  7825 W ContextImpl: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:507)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.system.Os.mkdir(Os.java:489)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.ensurePrivateDirExists(ContextImpl.java:871)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.ensurePrivateDirExists(ContextImpl.java:857)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.getPreferencesDir(ContextImpl.java:809)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.getSharedPreferencesPath(ContextImpl.java:1046)
+         1798557968.632  1524  7825 W ContextImpl: 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:641)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbqr.e(:com.google.android.gms@261136038@26.11.36 (260800-892401869):10)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbti.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):221)
+         1798557968.632  1524  7825 W ContextImpl: 	at bbry.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):2116)
+         1798557968.632  1524  7825 W ContextImpl: 	at com.google.android.gms.checkin.CheckinIntentOperation.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):30)
+         1798557968.632  1524  7825 W ContextImpl: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):1)
+         1798557968.632  1524  7825 W ContextImpl: 	at bcff.onHandleIntent(:com.google.android.gms@261136038@26.11.36 (260800-892401869):84)
+         1798557968.632  1524  7825 W ContextImpl: 	at aaur.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):64)
+         1798557968.632  1524  7825 W ContextImpl: 	at aauq.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):132)
+         1798557968.632  1524  7825 W ContextImpl: 	at gxmk.run(:com.google.android.gms@261136038@26.11.36 (260800-892401869):19)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+         1798557968.632  1524  7825 W ContextImpl: 	at java.lang.Thread.run(Thread.java:1572)
+         1798557969.341  1744  1744 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'Smena''
+--------- beginning of kernel
+         1798557969.493     0     0 I logd    : logdr: UID=0 GID=0 PID=7913 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1798557969.371  1744  1744 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-v' 'epoch''
