@@ -165,7 +165,7 @@ life)
   debug DEMO; sleep 2; lock
   for day in "01 06:00" "01 07:00" "02 06:00" "02 07:00" "03 07:00" "03 17:30" "04 07:00" "04 17:30" \
     "05 07:00" "06 09:30" "08 07:00" "09 06:00"; do
-    ring_at "week-${day/ /-}" "$(at "2027-02-$day")"
+    ring_at "week-${day//[ :]/-}" "$(at "2027-02-$day")" # с двоеточием в имени GitHub отчёт не принимает
   done
   unlock
 
@@ -284,6 +284,7 @@ life)
   S settings put secure screensaver_enabled 1 >/dev/null
   arm 60
   S am start -n com.android.systemui/.Somnambulator >/dev/null 2>&1
+  wait_for 10 dreaming || S cmd dreams start-dreaming >/dev/null 2>&1 # с Android 14 первый способ не действует
   if wait_for 20 dreaming; then
     shot dream
     if expect_alarm dream-ring 90; then
@@ -319,10 +320,13 @@ life)
   say "10. Приложение смахнули из недавних"
   debug CLEAR; open_app
   in_recents() { S dumpsys activity recents | grep -qE "Recent #[0-9]+: .*$PKG"; }
-  arm 75
+  arm 90
   S input keyevent KEYCODE_APP_SWITCH; sleep 4
   shot recents
-  S input swipe $((W / 2)) $((H / 2)) $((W / 2)) $((H / 20)) 300; sleep 3
+  for turn in 1 2 3; do # короткий взмах эмулятор теряет, поэтому карточку ведём до самого верха
+    S input swipe $((W / 2)) $((H * 62 / 100)) $((W / 2)) $((H * 2 / 100)) 1000; sleep 3
+    in_recents || break
+  done
   if in_recents; then note "НЕ ПРОВЕРЕНО: смахнуть не вышло"; else pass "среди недавних его больше нет"; fi
   home; lock
   if expect_alarm swiped 120; then
