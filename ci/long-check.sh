@@ -306,19 +306,23 @@ life)
   other=$(S cmd package resolve-activity --brief -a android.intent.action.SET_ALARM | tail -1 | cut -d/ -f1)
   other_plays() { S dumpsys audio | grep 'state:started' | grep 'USAGE_ALARM' | grep -qv "u/pid:$APP_UID/"; }
   S pm grant "$other" android.permission.POST_NOTIFICATIONS >/dev/null 2>&1
-  clock "2027-12-01 06:59"
-  S am start -a android.intent.action.SET_ALARM --ei android.intent.extra.alarm.HOUR 7 \
-    --ei android.intent.extra.alarm.MINUTES 0 --ez android.intent.extra.alarm.SKIP_UI true >/dev/null 2>&1
-  sleep 3; home
-  arm $(($(at "2027-12-01 07:00") - $(S date +%s))); lock
-  if expect_alarm two-apps 90; then
-    if other_plays; then note "«Часы» ($other) звонят тоже"; else note "НЕ ПРОВЕРЕНО: «Часы» (${other:-не нашлись}) не зазвонили"; fi
-    S am force-stop "$other"; sleep 3
-    expect "«Часы» выключили, а Wakke звонит дальше" playing
-    expect_full_screen
-    dismiss_by_sun
-  fi
-  debug STOP; unlock
+  for order in "-4 первым Wakke" "4 первыми «Часы»"; do # второму Android сразу даёт только уведомление поверх экрана первого
+    lag=${order%% *} day=2027-12-0$((lag > 0 ? 2 : 1))
+    clock "$day 06:59"
+    S am start -a android.intent.action.SET_ALARM --ei android.intent.extra.alarm.HOUR 7 \
+      --ei android.intent.extra.alarm.MINUTES 0 --ez android.intent.extra.alarm.SKIP_UI true >/dev/null 2>&1
+    sleep 3; home
+    arm $(($(at "$day 07:00") + lag - $(S date +%s))); lock
+    if expect_alarm "two-apps$lag" 90; then
+      if other_plays; then note "«Часы» ($other) звонят тоже, ${order#* }"; else note "НЕ ПРОВЕРЕНО: «Часы» (${other:-не нашлись}) не зазвонили"; fi
+      S am force-stop "$other"; sleep 3
+      expect "«Часы» выключили, а Wakke звонит дальше" playing
+      expect "и экран сигнала открылся сам" wait_for 25 ring_screen
+      shot "two-apps$lag-after"
+      dismiss_by_sun
+    fi
+    debug STOP; unlock
+  done
 
   say ""
   say "10. Приложение смахнули из недавних"
@@ -361,6 +365,7 @@ life)
     S fallocate -l $(($(S df -k /data | awk 'END { print $4 }') * 1024)) "/data/local/tmp/full$((++full))" 2>/dev/null
     ! S "run-as $PKG sh -c 'head -c 20000 /dev/zero > room' && echo ok" 2>/dev/null | grep -q ok
   }
+  SYSTEM=$(S pidof system_server)
   expect "приложению уже некуда записать" wait_for 30 fill
   if expect_alarm full 90; then
     expect_full_screen

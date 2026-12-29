@@ -252,11 +252,13 @@ due_time() { date -u -d "@$DUE" +%H:%M; }
 
 # Обычно сигнал опаздывает меньше чем на секунду, пять это запас на медленный эмулятор.
 check_on_time() { # check_on_time "что проверяем"
-  local fired late
+  local fired late limit=5
   fired=$(A logcat -d -v epoch -s Smena | grep ' fired ' | tail -1 | awk '{print $1}')
   [[ -n $fired && -n ${DUE:-} ]] || return
   late=$(awk -v a="$fired" -v b="$DUE" 'BEGIN { printf "%.1f", a - b }')
-  expect "$1, опоздание $late с" awk -v late="$late" 'BEGIN { exit !(late < 5) }'
+  # Без места на диске Android может упасть сам, а звонок отдаёт, когда запустится заново.
+  if [[ -n ${SYSTEM:-} && $(S pidof system_server) != "$SYSTEM" ]]; then note "Android упал и запустился заново"; limit=60; fi
+  expect "$1, опоздание $late с" awk -v late="$late" -v limit="$limit" 'BEGIN { exit !(late < limit) }'
 }
 
 # Ждёт сигнал и проверяет всё, что должно происходить.
