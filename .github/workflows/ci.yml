@@ -17,7 +17,7 @@ permissions:
   actions: read # узнать, проходил ли этот коммит проверки раньше
 
 concurrency:
-  group: ci-${{ github.ref }}-${{ github.run_id }} # временно: чтобы два прогона шли разом
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 defaults:
@@ -87,7 +87,7 @@ jobs:
           cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/out/apk/smena-old-debug.apk"
           cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/out/apk/smena-old.apk"
         env:
-          OLD_VERSION: a36eade0cf76233f550e4844e49490e908f2b02c # временно: поверх 1.7
+          OLD_VERSION: 092ece6212e16182e8fc47b70761f4e9fcd99fb4 # 1.6.2
       - name: Собрать результаты
         if: always()
         run: |
@@ -112,8 +112,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [29] # временно
-        machine: [1, 2]
+        api: &versions [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -139,7 +138,7 @@ jobs:
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: emulator-${{ matrix.api }}-${{ matrix.machine }}
+          name: emulator-${{ matrix.api }}
           path: report
 
   ui:
@@ -151,16 +150,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: # временно
-          - { api: 29, check: repeat.sh, machine: 1 }
-          - { api: 30, check: repeat.sh, machine: 1 }
-          - { api: 31, check: repeat.sh, machine: 1 }
-          - { api: 32, check: repeat.sh, machine: 1 }
-          - { api: 33, check: repeat.sh, machine: 1 }
-          - { api: 34, check: repeat.sh, machine: 1 }
-          - { api: 35, check: repeat.sh, machine: 1 }
-          - { api: 36, check: repeat.sh, machine: 1 }
-          - { api: "37.0", check: repeat.sh, machine: 1 }
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -182,23 +172,23 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: false
-          script: bash ci/${{ matrix.check }} ${{ matrix.api }}
+          script: bash ci/ui-check.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: ui-${{ matrix.api }}-${{ matrix.machine }}
+          name: ui-${{ matrix.api }}
           path: report
 
   release:
     name: Релизная сборка, API ${{ matrix.api }}
     needs: build
-    if: false # временно: поверх 1.7 встала на всех четырёх
+    if: needs.build.outputs.release == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 33, 36, "37.0"] # временно
+        api: *versions
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -236,8 +226,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [life] # временно
-        api: [29, 30, 31, 32, 33, 34, 35, 36, "37.0"]
+        case: [hour, life]
+        api: *versions
+        include: # эти по два часа и дольше, поэтому не на всех версиях
+          - { case: night, api: 36 }
+          - { case: music, api: 29 }
+          - { case: music, api: 33 }
+          - { case: music, api: 36 }
+          - { case: music, api: "37.0" }
+          - { case: reboot, api: 30 }
+          - { case: reboot, api: 34 }
+          - { case: reboot, api: 36 }
+          - { case: reboot, api: "37.0" }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
@@ -289,7 +289,7 @@ jobs:
           echo "$GITHUB_SHA" > commit.txt
           target=refs/heads/ci-results
           if [[ $GITHUB_REF != refs/heads/main ]]; then
-            target=refs/ci/$GITHUB_REF_NAME-$GITHUB_RUN_ID # временно: прогоны идут разом
+            target=refs/ci/$GITHUB_REF_NAME
             # Отладочные сборки нужны только эмулятору, и он их уже получил.
             find . -name '*.apk' ! -name smena.apk -delete
           fi

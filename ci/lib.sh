@@ -31,7 +31,8 @@ expect() { local title=$1; shift; if "$@"; then pass "$title"; else fail "$title
 
 debug() { local action=$1; shift; S am broadcast -n "$RECEIVER" -a "$PKG.debug.$action" "$@" >/dev/null; }
 shot()  { A exec-out screencap -p > "$OUT/screens/$1.png"; }
-save_log() { A logcat -d -v epoch > "$OUT/logs/$1.txt" 2>/dev/null; }
+# Файл больше 100 МБ GitHub не принимает, и пропал бы весь отчёт: столько пишет Android, который падает без места на диске.
+save_log() { A logcat -d -v epoch 2>/dev/null | tail -c 50000000 > "$OUT/logs/$1.txt"; }
 # logcat -c стирает и журнал падений, поэтому сначала забираем его себе.
 # Android 10 не стирает последние три секунды журнала: старую запись от новой там отличаем по тому, что было между ними.
 clear_log() {

@@ -2,6 +2,7 @@ package io.github.emptinessok.smena.alarm
 
 import android.app.ActivityManager
 import android.app.KeyguardManager
+import android.app.NotificationManager
 import android.app.Service
 import android.content.ComponentName
 import android.content.Context
@@ -164,13 +165,16 @@ class RingService : Service() {
     }
 
     /**
-     * Экран сигнала не открылся: первым успел чужой будильник. Пока его экран стоит поверх блокировки,
-     * Android показывает только наше уведомление. Когда тот закроют, новое откроет и наш экран.
+     * Сигнал висел уведомлением, а телефон заперли или закрыли чужой будильник, который стоял поверх блокировки.
+     * Android тогда сам открывает экран сигнала, но в 14 сам же себе это и запрещает. Поэтому там показываем
+     * новое уведомление: по нему открыть можно.
      */
     private fun reopen(ringing: Ringing) {
-        if (opened) return
-        if (getSystemService(KeyguardManager::class.java).isKeyguardLocked && Notifications.screenAllowed(this)) {
-            Notifications.renewRinging(this)
+        if (opened || Build.VERSION.SDK_INT != Build.VERSION_CODES.UPSIDE_DOWN_CAKE) return
+        if (getSystemService(KeyguardManager::class.java).isKeyguardLocked &&
+            getSystemService(NotificationManager::class.java).canUseFullScreenIntent()
+        ) {
+            Notifications.renewRinging()
             runCatching { show(ringing) }.onFailure { Log.e(TAG, "cannot show the ring", it) }
         }
         handler.postDelayed({ reopen(ringing) }, REOPEN_MILLIS)

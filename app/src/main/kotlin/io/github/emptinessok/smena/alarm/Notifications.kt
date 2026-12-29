@@ -68,10 +68,6 @@ object Notifications {
             it == null || it.importance >= NotificationManager.IMPORTANCE_HIGH
         }
 
-    /** Разрешено ли открывать сигнал поверх экрана блокировки (Android 14+). */
-    fun screenAllowed(context: Context): Boolean =
-        Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE || manager(context).canUseFullScreenIntent()
-
     /** У тихой музыки свой номер: тогда уведомление звонка новое, и Android откроет по нему экран. */
     fun id(ringing: Ringing): Int = if (ringing.until == null) ringId else MUSIC_ID
 
@@ -130,8 +126,7 @@ object Notifications {
     }
 
     /** Следующее уведомление звонка будет для Android новым, и экран по нему он откроет ещё раз. */
-    fun renewRinging(context: Context) {
-        manager(context).cancel(ringId)
+    fun renewRinging() {
         ringId = -ringId
     }
 

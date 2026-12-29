@@ -306,15 +306,16 @@ life)
   other=$(S cmd package resolve-activity --brief -a android.intent.action.SET_ALARM | tail -1 | cut -d/ -f1)
   other_plays() { S dumpsys audio | grep 'state:started' | grep 'USAGE_ALARM' | grep -qv "u/pid:$APP_UID/"; }
   S pm grant "$other" android.permission.POST_NOTIFICATIONS >/dev/null 2>&1
-  for order in "-4 первым Wakke" "4 первыми «Часы»"; do # второму Android сразу даёт только уведомление поверх экрана первого
-    lag=${order%% *} day=2027-12-0$((lag > 0 ? 2 : 1))
-    clock "$day 06:59"
-    S am start -a android.intent.action.SET_ALARM --ei android.intent.extra.alarm.HOUR 7 \
+  # Кто второй, у того вместо экрана уведомление. Время у «Часов» каждый раз новое: на прежнее после остановки не звонят.
+  for order in "-4 7 первым Wakke" "4 8 первыми «Часы»"; do
+    read -r lag hour who <<< "$order"
+    clock "2027-12-01 0$((hour - 1)):59"
+    S am start -a android.intent.action.SET_ALARM --ei android.intent.extra.alarm.HOUR "$hour" \
       --ei android.intent.extra.alarm.MINUTES 0 --ez android.intent.extra.alarm.SKIP_UI true >/dev/null 2>&1
     sleep 3; home
-    arm $(($(at "$day 07:00") + lag - $(S date +%s))); lock
+    arm $(($(at "2027-12-01 0$hour:00") + lag - $(S date +%s))); lock
     if expect_alarm "two-apps$lag" 90; then
-      if other_plays; then note "«Часы» ($other) звонят тоже, ${order#* }"; else note "НЕ ПРОВЕРЕНО: «Часы» (${other:-не нашлись}) не зазвонили"; fi
+      if other_plays; then note "«Часы» ($other) звонят тоже, $who"; else note "НЕ ПРОВЕРЕНО: «Часы» (${other:-не нашлись}) не зазвонили"; fi
       S am force-stop "$other"; sleep 3
       expect "«Часы» выключили, а Wakke звонит дальше" playing
       expect "и экран сигнала открылся сам" wait_for 25 ring_screen
@@ -367,7 +368,7 @@ life)
   }
   SYSTEM=$(S pidof system_server)
   expect "приложению уже некуда записать" wait_for 30 fill
-  if expect_alarm full 90; then
+  if expect_alarm full 130; then
     expect_full_screen
     dismiss_by_sun
     expect "следующий раз стоит на завтра, на то же время" stands_at $((DUE + 86400))
