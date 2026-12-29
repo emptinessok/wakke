@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Случаи из жизни, до которых не доходит emulator-check.sh: там звонок через секунды, а глубокий сон включён командой.
-# Здесь часы настоящие и засыпает телефон сам, поэтому у каждого случая своя машина: подряд вышло бы двенадцать часов.
+# Случаи из жизни, до которых не доходит emulator-check.sh: там звонок через секунды после того, как телефон уснул.
+# Здесь часы настоящие и спит он часами, поэтому у каждого случая своя машина: подряд вышло бы двенадцать часов.
 # long-check.sh 36 hour | reboot | music | night | life. Результат: report/report.txt, снимки и журналы рядом.
 set -u
 API=${1:-36} CASE=${2:-life}
@@ -45,7 +45,7 @@ fall_asleep() {
 }
 # Ждёт, пока до звонка останется столько секунд, и записывает, как телефон засыпал.
 sleep_until() {
-  local left deep last=
+  local left deep last= minutes=0 step
   DEEP=
   while left=$((DUE - $(S date +%s) - $1)); ((left > 0)); do
     deep=$(S dumpsys deviceidle get deep)
@@ -53,6 +53,10 @@ sleep_until() {
     [[ $deep == "$last" ]] || note "за $(((left + $1) / 60)) мин до звонка глубокий сон: $deep"
     [[ $deep == IDLE ]] && DEEP=1
     last=$deep
+    # Глубоко телефон засыпает минут через сорок, но только с датчиком движения. У эмулятора его нет, поэтому помогаем.
+    if ((++minutes == 40 && left > 3600)) && [[ $deep == INACTIVE ]]; then
+      for step in 1 2 3 4 5; do [[ $(S dumpsys deviceidle step deep) == *": IDLE" ]] && break; done
+    fi
     sleep $((left < 60 ? left : 60))
   done
 }
@@ -88,7 +92,7 @@ with_music() { # with_music секунд_до_звонка минут_музык
   arm "$1" 10 --ez weekly true --ei gentle "$2"
   fall_asleep
   sleep_until $(($2 * 60 + 20))
-  if [[ $DEEP ]]; then pass "глубоко уснул сам, без команды"; else note "НЕ ПРОВЕРЕНО: глубоко сам так и не уснул"; fi
+  if [[ $DEEP ]]; then pass "телефон спал глубоко"; else note "НЕ ПРОВЕРЕНО: глубоко так и не уснул"; fi
   if ! wait_for 60 music_on; then
     fail "музыка началась до звонка"
     save_log no-music
