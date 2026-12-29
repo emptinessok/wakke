@@ -40,6 +40,7 @@ class DebugReceiver : BroadcastReceiver() {
                 context,
                 seconds = intent.getIntExtra("seconds", 60),
                 snoozeMinutes = intent.getIntExtra("snooze", 10),
+                ringMinutes = intent.getIntExtra("ring", 10),
                 weekly = intent.getBooleanExtra("weekly", false),
                 gentle = intent.getIntExtra("gentle", 0),
             )
@@ -69,11 +70,11 @@ class DebugReceiver : BroadcastReceiver() {
      * weekly: по всем дням недели, то есть после звонка он должен встать на завтра.
      * gentle: за сколько минут до звонка начнётся тихая музыка, 0: без неё.
      */
-    private fun arm(context: Context, seconds: Int, snoozeMinutes: Int, weekly: Boolean, gentle: Int) {
+    private fun arm(context: Context, seconds: Int, snoozeMinutes: Int, ringMinutes: Int, weekly: Boolean, gentle: Int) {
         val at = LocalDateTime.now().plusSeconds(seconds.toLong()).truncatedTo(ChronoUnit.SECONDS)
         Log.i(TAG, "debug arm ${at.atZone(ZoneId.systemDefault()).toEpochSecond()}")
         Alarms.update(context) {
-            it.copy(settings = it.settings.copy(snoozeMinutes = snoozeMinutes)).withAlarm(
+            it.copy(settings = it.settings.copy(snoozeMinutes = snoozeMinutes, ringMinutes = ringMinutes)).withAlarm(
                 Alarm(
                     id = it.nextAlarmId(),
                     name = "Проверка",

@@ -140,7 +140,8 @@ private fun Screen(route: String, state: AlarmState, actions: Actions) {
         "calendar" -> CalendarScreen(state, actions, runCatching { LocalDate.parse(argument) }.getOrNull())
         // «alarm:7» открывает существующий, «alarm:new» новый.
         "alarm" -> AlarmScreen(state, actions, argument.toIntOrNull())
-        "settings" -> SettingsScreen(state, actions)
+        // «settings:fix»: показать, где исправить то, что мешает сигналу.
+        "settings" -> SettingsScreen(state, actions, fix = argument == "fix")
         else -> HomeScreen(state, actions)
     }
 }

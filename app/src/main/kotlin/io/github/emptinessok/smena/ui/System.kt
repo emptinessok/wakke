@@ -19,6 +19,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.content.ContextCompat
+import androidx.core.net.toUri
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
@@ -56,6 +57,9 @@ fun rememberNow(): Instant {
     return now
 }
 
+/** Строки настроек, где сигналу может что-то мешать, сверху вниз. */
+enum class Trouble { SILENCED, NOTIFICATIONS, FULL_SCREEN, EXACT_ALARMS, RESTRICTED }
+
 /** То, без чего будильник может не сработать как надо. */
 data class Reliability(
     val notifications: Boolean,
@@ -71,13 +75,23 @@ data class Reliability(
     /** Работу в фоне запретили: после перезагрузки Android не даст поставить будильник заново. */
     val restricted: Boolean,
 ) {
-    /** Что мешает сигналу прозвучать или показаться; null: всё в порядке. */
+    /** Первое, что мешает сигналу прозвучать или показаться; null: всё в порядке. */
+    val trouble: Trouble?
+        get() = when {
+            silenced -> Trouble.SILENCED
+            !notifications || !ringNotification -> Trouble.NOTIFICATIONS
+            !fullScreen -> Trouble.FULL_SCREEN
+            !exactAlarms -> Trouble.EXACT_ALARMS
+            restricted -> Trouble.RESTRICTED
+            else -> null
+        }
+
     val warning: String?
         get() = when {
+            trouble == null -> null
             silenced -> "Будильник заглушён. Исправить"
             !notifications -> "Уведомления выключены. Исправить"
-            !ringNotification || !fullScreen || !exactAlarms || restricted -> "Сигнал под угрозой. Исправить"
-            else -> null
+            else -> "Сигнал под угрозой. Исправить"
         }
 }
 
@@ -196,4 +210,12 @@ object SystemScreens {
     )
 
     private fun screen(app: String, name: String) = Intent().setClassName(app, name)
+
+    /** Письмо с отзывом: отправляет его почта на телефоне, а без неё система сама скажет, что открыть нечем. */
+    fun feedback(context: Context) {
+        val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName
+        val phone = "Wakke $version, Android ${Build.VERSION.RELEASE}, ${Build.MANUFACTURER} ${Build.MODEL}"
+        val letter = "mailto:emptiness.ok@gmail.com?subject=${Uri.encode("Отзыв о Wakke")}&body=${Uri.encode("\n\n\n$phone")}"
+        context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SENDTO, letter.toUri()), null))
+    }
 }

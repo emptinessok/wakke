@@ -32,7 +32,7 @@ class StateCodecTest {
         ),
         settings = Settings(
             5, 0, vibrate = false, shiftSound = "les", shiftVolume = 3, theme = ThemeMode.DARK,
-            shiftGentle = Gentle(10, "content://media/internal/audio/media/42?title=a%20b"),
+            shiftGentle = Gentle(10, "content://media/internal/audio/media/42?title=a%20b"), ringMinutes = 1,
         ),
         snoozes = listOf(
             Snooze(Instant.ofEpochMilli(1_798_000_000_000), "Работа", 2, "own:a b.ogg", 10, alarmId = 4),
@@ -113,6 +113,40 @@ class StateCodecTest {
         // Графика не было: когда его заведут, он тоже новый.
         val noPlan = StateCodec.decode(beforeMusic.lines().filterNot { it.startsWith("plan") }.joinToString("\n"))
         assertEquals(NEW_GENTLE, noPlan.settings.shiftGentle)
+    }
+
+    /** Ровно то, что писали версии с 1.5 по 1.6.2. */
+    private val beforeRingMinutes = """
+        smena 4
+        plan DDOO 2026-12-22 06:00 17:30 1 2026-12-30T06:00
+        alarm 1 07:00 1 WEEKLY 12345 - 8 0 rassvet 5:tihoe 2026-12-30T07:00 Работа и дорога
+        alarm 2 09:30 0 ONCE - 2026-12-27 3 0 own:Моя%20песня.mp3 - - 
+        settings 15 60 0 DARK 6 les 1:own:Тихая.mp3
+    """.trimIndent() + "\n"
+
+    @Test fun `данные версий 1,5 и 1,6 читаются как были, без ответа звонит те же 10 минут`() {
+        val state = StateCodec.decode(beforeRingMinutes) { error("не нужна") }
+        assertEquals(
+            AlarmState(
+                plan = twoTwo("2026-12-22").copy(skipped = LocalDateTime.parse("2026-12-30T06:00")),
+                alarms = listOf(
+                    Alarm(
+                        1, "Работа и дорога", time("07:00"), Repeat.WEEKLY, days = DayOfWeek.entries.take(5).toSet(),
+                        gentle = Gentle(5), skipped = LocalDateTime.parse("2026-12-30T07:00"),
+                    ),
+                    Alarm(
+                        2, "", time("09:30"), Repeat.ONCE, enabled = false, dates = setOf(date("2026-12-27")),
+                        sound = "own:Моя песня.mp3", volume = 3,
+                    ),
+                ),
+                settings = Settings(
+                    15, 60, vibrate = false, shiftSound = "les", shiftVolume = 6, theme = ThemeMode.DARK,
+                    shiftGentle = Gentle(1, "own:Тихая.mp3"), ringMinutes = 10,
+                ),
+            ),
+            state,
+        )
+        assertEquals(state, StateCodec.decode(StateCodec.encode(state)))
     }
 
     @Test fun `непонятный мягкий подъём не отменяет будильник`() {

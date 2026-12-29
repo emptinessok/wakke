@@ -110,6 +110,8 @@ data class Settings(
     val shiftVolume: Int = DEFAULT_VOLUME,
     val theme: ThemeMode = ThemeMode.SYSTEM,
     val shiftGentle: Gentle = NEW_GENTLE,
+    /** Сколько минут звонить, если никто не отзывается. */
+    val ringMinutes: Int = 10,
 )
 
 /** Отложенный сигнал. [count] показывает, сколько раз его уже откладывали. */

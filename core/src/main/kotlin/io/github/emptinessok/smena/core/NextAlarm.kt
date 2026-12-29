@@ -227,7 +227,10 @@ fun AlarmState.snoozed(
 )
 
 /** Столько раз подряд сигнал возвращается сам, если на него никто не отзывается. */
-const val MAX_SNOOZES = 5
+const val MAX_SNOOZES = 3
+
+/** А если он обрывается, то до стольких: здесь виноват телефон, а не тот, кто спит. */
+private const val MAX_BACKUPS = 5
 
 /** Через столько вернётся сигнал, который оборвался. Не ровно через две минуты: туда часто приходится следующий будильник. */
 private val BACKUP_DELAY = Duration.ofSeconds(110)
@@ -244,7 +247,7 @@ fun AlarmState.backedUp(
     volume: Int,
     alarmId: Int?,
 ): AlarmState =
-    if (previousCount >= MAX_SNOOZES) this
+    if (previousCount >= MAX_BACKUPS) this
     else snoozed(now, label, previousCount, sound, volume, alarmId, BACKUP_DELAY)
 
 /** Ближайший день, когда это время ещё впереди: сегодня или завтра. */

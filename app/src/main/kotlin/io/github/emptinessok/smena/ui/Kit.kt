@@ -154,10 +154,11 @@ fun SolidButton(
     background: Color = LocalPaper.current.solid,
     content: Color = LocalPaper.current.onSolid,
     compact: Boolean = false,
+    icon: String? = null,
     onClick: () -> Unit,
 ) {
     val paper = LocalPaper.current
-    Box(
+    Row(
         modifier
             .fillMaxWidth()
             .heightIn(min = 64.dp)
@@ -165,8 +166,10 @@ fun SolidButton(
             .clip(RoundedCornerShape(32.dp))
             .background(if (enabled) background else paper.faint)
             .padding(horizontal = if (compact) 4.dp else 20.dp, vertical = if (compact) 8.dp else 12.dp),
-        contentAlignment = Alignment.Center,
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically,
     ) {
+        if (icon != null) LineIcon(icon, content, Modifier.padding(end = 10.dp))
         Label(
             text,
             size = if (compact) 14.sp else 19.sp,
@@ -210,6 +213,7 @@ object Icons {
     const val TUNE = "M4 7h9M19 7h1M4 17h1M11 17h9M16 4.5v5M8 14.5v5"
     const val CHECK = "M5 12.5l4.5 4.5L19 7.5"
     const val TRASH = "M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"
+    const val BUG = "M7 13a5 5 0 0 1 10 0v2a5 5 0 0 1 -10 0zM9 8a3 3 0 0 1 6 0M12 12v8M7 12H3M17 12h4M7 16l-3 3M17 16l3 3M7 10L4 7M17 10l3-3"
 
     /** Закрашенные, с тонкой обводкой: она скругляет углы. */
     const val PLAY = "M8.5 6l9.5 6-9.5 6z"
@@ -546,11 +550,11 @@ fun BigTime(time: LocalTime?, lit: Boolean, size: TextUnit, ink: Color, onClick:
     )
 }
 
-/** Что мешает ближайшему звонку, со ссылкой в настройки. */
+/** Что мешает ближайшему звонку. Ведёт в настройки, к строке, где это исправить. */
 @Composable
 fun Warning(ink: Color, actions: Actions) {
     val warning = rememberReliability().warning ?: return
-    TextLink(warning, Modifier.offset(x = (-12).dp), color = ink, align = TextAlign.Start) { actions.open("settings") }
+    TextLink(warning, Modifier.offset(x = (-12).dp), color = ink, align = TextAlign.Start) { actions.open("settings:fix") }
 }
 
 /** Небо: до [middle] ровное, под текст, ниже зарево. Звёзды в долях ширины и высоты: там, где нет текста. */

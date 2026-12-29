@@ -140,13 +140,12 @@ class RingService : Service() {
         handler.removeCallbacksAndMessages(null)
         sound?.stop()
         val settings = Store.read(this).settings
+        // До своей громкости звонок доходит не позже середины: иначе за минуту он успел бы только к самому концу.
+        val ramp = if (ringing.gentle) 0 else minOf(settings.rampSeconds, settings.ringMinutes * 30)
         sound = AlarmSound(this).also {
-            it.start(
-                ringing.sound, ringing.volume, if (ringing.gentle) settings.copy(rampSeconds = 0) else settings,
-                alreadyRinging = current != null,
-            )
+            it.start(ringing.sound, ringing.volume, settings.copy(rampSeconds = ramp), alreadyRinging = current != null)
         }
-        handler.postDelayed({ timeout() }, RING_LIMIT_MILLIS)
+        handler.postDelayed({ timeout() }, settings.ringMinutes * 60_000L)
         Log.i(TAG, "ringing")
         // Первый так и не выключили, а его экран уже занят вторым.
         if (current != null && current.alarmId != next.alarmId) {
@@ -201,6 +200,8 @@ class RingService : Service() {
             snooze()
         } else {
             Notifications.showMissed(this, ringing)
+            // За последним разом тоже стоит запасной, а теперь он ни к чему.
+            Alarms.tryUpdate(this) { it.withoutSnooze(ringing.alarmId) }
             finishRinging()
         }
     }
@@ -243,7 +244,6 @@ class RingService : Service() {
         private const val EXTRA_GENTLE = "gentle"
         private const val EXTRA_UNTIL = "until"
         private const val LATE_MILLIS = 5_000L
-        private const val RING_LIMIT_MILLIS = 10 * 60 * 1000L
         private const val BACKUP_MILLIS = 60 * 1000L
 
         private val state = MutableStateFlow<Ringing?>(null)

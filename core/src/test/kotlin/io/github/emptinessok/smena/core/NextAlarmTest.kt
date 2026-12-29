@@ -251,8 +251,9 @@ class NextAlarmTest {
         assertEquals("Работа", late.catchUp(at("2026-12-22T07:04"), KYIV)!!.name)
         // Выключили: чужой отложенный остаётся.
         assertEquals(other, ringing.withoutSnooze(1))
-        // Столько раз подряд никто не отозвался: больше не возвращается.
-        assertEquals(other, other.ringing("2026-12-22T07:00", MAX_SNOOZES))
+        // Сам он больше не отложится, но оборваться может и последний раз. А после пяти подряд не возвращается.
+        assertEquals(MAX_SNOOZES + 1, other.ringing("2026-12-22T07:00", MAX_SNOOZES).snoozes.last().count)
+        assertEquals(other, other.ringing("2026-12-22T07:00", 5))
     }
 
     @Test fun `что должно было прозвенеть, пока телефон был выключен`() {

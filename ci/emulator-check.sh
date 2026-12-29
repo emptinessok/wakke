@@ -57,7 +57,8 @@ if [[ -s out/apk/smena-old-debug.apk ]] && A install -r -g out/apk/smena-old-deb
     fail "прежняя версия подготовлена к обновлению"
     note "что она сохранила: $(tr '\n' ';' < "$OUT/state.txt")"
   fi
-  mv "$OUT/state.txt" "$OUT/state-old.txt"
+  # С 1.7 формат «smena 5»: в настройках ещё и сколько минут звонить без ответа. У прежних версий всегда было 10.
+  sed 's/^smena 4$/smena 5/; s/^settings .*/& 10/' "$OUT/state.txt" > "$OUT/state-old.txt"
   clear_log
   if A install -r -g out/apk/smena-debug.apk >/dev/null; then
     pass "новая версия $(version) ставится поверх, ничего удалять не нужно"
@@ -281,8 +282,8 @@ arm 3000
 warned() { sees "Сигнал под угрозой. Исправить"; }
 open_app --es screen home
 expect "главный экран об этом предупреждает" wait_for 15 warned
-open_app --es screen settings
-expect "в настройках видно, что исправить" wait_for 15 sees "Работа в фоне запрещена"
+tap_text "Сигнал под угрозой. Исправить"
+expect "нажали на предупреждение: видно, что исправить" wait_for 15 sees "Работа в фоне запрещена"
 shot restricted-settings
 S cmd appops set "$PKG" RUN_ANY_IN_BACKGROUND allow
 open_app --es screen home
@@ -581,6 +582,26 @@ else
   fail "виджет встал на рабочий стол"
   shot widget-missing
 fi
+
+say ""
+say "8е. Никто не отзывается: звонит минуту, откладывается сам, после третьего повтора замолкает"
+debug CLEAR; home
+arm 30 1 --ei ring 1; lock
+for turn in 1 2 3 4; do
+  expect_alarm "unanswered-$turn" 100 || break
+  expect_full_screen
+  DUE= # у повторов своего срока в журнале нет
+  expect "через минуту замолчал сам" wait_for 75 silent_now
+  lock # к следующему разу экран погас, как ночью
+done
+save_log unanswered # до check_no_state: он очищает журнал
+gaps=$(awk '/ fired / { if (last) printf "%.0f ", $1 - last; last = $1 }' "$OUT/logs/unanswered.txt")
+expect "от звонка до звонка две минуты, минута звонка и минута тишины: ${gaps}с" \
+  grep -qE '^(1[12][0-9] ){3}$' <<< "$gaps"
+not_dismissed() { (($(notified "Будильник не выключили") > 0)); }
+expect "об этом пришло уведомление" wait_for 10 not_dismissed
+check_no_state "повторов больше не будет" '^snooze '
+debug STOP; unlock
 
 say ""
 say "9. Перезагрузка в беззвучном режиме, телефон после неё не разблокирован"

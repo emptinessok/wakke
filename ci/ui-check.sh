@@ -273,6 +273,18 @@ unlock
 to home
 tap "Уведомления выключены. Исправить"
 check_sees "ссылка ведёт в настройки приложения" "Позвонить через минуту"
+# Рамка вокруг нужной строки загорается на треть секунды при каждом нажатии, поэтому экран подряд снимает сам телефон.
+# Её левый край в 12 dp от края экрана. В снимке до первой точки 16 байт, на точку 4.
+read -r x y <<< "$(find_ui "Включить")"
+frame=
+for i in 1 2 3 4 5; do
+  to home; dump_ui
+  S "input tap $(find_ui "Уведомления выключены. Исправить"); for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+    screencap /data/local/tmp/frame; dd if=/data/local/tmp/frame bs=4 skip=$((4 + ${y:-0} * W + $(dp 12))) count=1 2>/dev/null | od -An -tu1
+  done" > "$OUT/logs/frame-$i.txt"
+  awk '$1 > 200 && $3 < 170 { seen = 1 } END { exit !seen }' "$OUT/logs/frame-$i.txt" && frame=1 && break
+done
+if [[ $frame ]]; then pass "нажали ещё раз: вокруг строки «Уведомления» мигнула рамка"; else note "НЕ ПРОВЕРЕНО: рамка мигнула быстрее, чем эмулятор рисует кадр"; fi
 buttons=$(count_ui "Включить")
 tap "Включить" # эта строка в настройках первая, кнопка открывает тот же экран телефона
 flip_switch on
@@ -548,27 +560,41 @@ say ""
 say "8. Настройки"
 to settings
 shot ui-settings
-tap "5 минут"
+tap "5 минут" # таких две, первая в «Отложить на»
+tap "1 минуту"
 tap "1 мин"
 tap "desc:Вибрация"
-check_state "отложить на 5 минут, нарастать минуту, без вибрации" '^settings 5 60 0 SYSTEM 8 rassvet 5:tihoe$'
+check_state "отложить на 5 минут, звонить минуту, нарастать минуту, без вибрации" '^settings 5 60 0 SYSTEM 8 rassvet 5:tihoe 1$'
 tap "Нет"
-check_state "нарастание выключается" '^settings 5 0 0 SYSTEM 8 rassvet 5:tihoe$'
+check_state "нарастание выключается" '^settings 5 0 0 SYSTEM 8 rassvet 5:tihoe 1$'
 tap "1 мин"
 tap_volume 1
-check_state "громкость смен: самая тихая" '^settings 5 60 0 SYSTEM 1 rassvet 5:tihoe$'
+check_state "громкость смен: самая тихая" '^settings 5 60 0 SYSTEM 1 rassvet 5:tihoe 1$'
 tap_volume 10
-check_state "громкость смен: самая громкая" '^settings 5 60 0 SYSTEM 10 rassvet 5:tihoe$'
+check_state "громкость смен: самая громкая" '^settings 5 60 0 SYSTEM 10 rassvet 5:tihoe 1$'
 shot ui-settings-volume
 tap "Мягкий подъём"
 tap "10 мин"
 shot ui-settings-gentle
 tap "Готово"
-check_state "мягкий подъём перед сменами: за 10 минут" '^settings 5 60 0 SYSTEM 10 rassvet 10:tihoe$'
+check_state "мягкий подъём перед сменами: за 10 минут" '^settings 5 60 0 SYSTEM 10 rassvet 10:tihoe 1$'
 tap "Тёмная"
 check_state "тёмная тема сохранена" '^settings 5 60 0 DARK '
 shot ui-settings-dark
 tap "Как в телефоне"
+clear_log
+tap "Отправить отзыв"
+expect "«Отправить отзыв» открывает почту телефона" wait_for 15 eval '! app_in_front'
+sleep 3; shot ui-feedback
+# Письмо видно в журнале системы, когда его открывает почта. Нет её на эмуляторе, не будет и записи.
+letter=$(A logcat -d -b events | grep -m1 -oE 'mailto:[^],]+' | python3 -c 'import sys, urllib.parse; print(urllib.parse.unquote(sys.stdin.read().strip()))')
+if [[ $letter ]]; then
+  expect "в письме версия приложения, Android и телефон: ${letter##*$'\n'}" \
+    grep -qE "^Wakke $(version), Android [0-9.]+, .+" <<< "$letter"
+else
+  note "НЕ ПРОВЕРЕНО, что в письме: почты на эмуляторе нет"
+fi
+for i in 1 2 3; do app_in_front && break; back; done
 
 say ""
 say "9. Своя песня с телефона"
@@ -604,7 +630,7 @@ tap "Своя песня из файла"
 if pick_file "MySong.ogg"; then
   pass "файл выбран в системном окне"
   check_sees "он появился среди мелодий" "desc:Удалить: MySong"
-  check_state "и сразу выбран" '^settings .* own:MySong.ogg 10:tihoe$'
+  check_state "и сразу выбран" '^settings .* own:MySong.ogg 10:tihoe 1$'
   expect "и сразу звучит" wait_for 6 playing
   shot ui-own-sound
   tap "Готово"
@@ -622,7 +648,7 @@ if pick_file "MySong.ogg"; then
   tap "desc:Удалить: MySong"
   check_sees "перед удалением сказано, что будет с будильниками" "Будильники с этой мелодией перейдут на «Рассвет»."
   tap "desc:Точно удалить: MySong"
-  check_state "свой звук удалён, вместо него «Рассвет»" '^settings .* rassvet 10:tihoe$'
+  check_state "свой звук удалён, вместо него «Рассвет»" '^settings .* rassvet 10:tihoe [0-9]+$'
   check_gone "и из списка он пропал" "MySong"
 else
   note "НЕ ПРОВЕРЕНО: до файла в системном окне добраться не удалось"
@@ -725,7 +751,7 @@ else
     to settings
     tap "Мелодия"
     tap "Рассвет"
-    check_state "встроенная мелодия возвращается" '^settings .* rassvet 10:tihoe$'
+    check_state "встроенная мелодия возвращается" '^settings .* rassvet 10:tihoe [0-9]+$'
   else
     fail "из выбора мелодии удаётся вернуться в приложение"; failed_shot
   fi

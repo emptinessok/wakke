@@ -10,10 +10,10 @@ import java.time.LocalTime
  * Формат хранения: одна запись на строку. Без сторонних библиотек.
  * Испорченная строка пропускается, остальные будильники читаются.
  * Записанное прежними версиями приложения читается и переносится: 1.0 писала «smena 1», 1.1 «smena 2»,
- * с 1.2 по 1.4 «smena 3».
+ * с 1.2 по 1.4 «smena 3», с 1.5 по 1.6 «smena 4».
  */
 object StateCodec {
-    private const val HEADER = "smena 4"
+    private const val HEADER = "smena 5"
     private const val OLD_HEADER = "smena 1"
 
     fun encode(state: AlarmState): String = buildString {
@@ -39,7 +39,7 @@ object StateCodec {
         }
         with(state.settings) {
             append("settings $snoozeMinutes $rampSeconds ${flag(vibrate)} ${theme.name} ")
-            append("$shiftVolume ${escape(shiftSound)} ${word(shiftGentle)}\n")
+            append("$shiftVolume ${escape(shiftSound)} ${word(shiftGentle)} $ringMinutes\n")
         }
     }
 
@@ -48,10 +48,12 @@ object StateCodec {
         val lines = text?.split('\n').orEmpty()
         val header = lines.firstOrNull()
         val old = when (header) {
-            HEADER, "smena 3", "smena 2" -> false
+            HEADER, "smena 4", "smena 3", "smena 2" -> false
             OLD_HEADER -> true
             else -> return AlarmState()
         }
+        // Мягкий подъём и отменённые звонки появились в 1.5.
+        val fresh = header == HEADER || header == "smena 4"
         // 1.1 вместо числа писала «M», «Сразу максимум», или «G», «Постепенно» до громкости телефона.
         val volume = { code: String ->
             if (code == "M") VOLUMES.last else code.toIntOrNull()?.coerceIn(VOLUMES) ?: phoneVolume()
@@ -83,7 +85,7 @@ object StateCodec {
                         val time = if (p[2] == "-") null else LocalTime.parse(p[2])
                         changes[LocalDate.parse(p[0])] = DayChange(Shift.fromCode(p[1][0])!!, time)
                     }
-                    "alarm" -> alarms += if (old) oldAlarm(rest) else alarm(rest, volume, fresh = header == HEADER)
+                    "alarm" -> alarms += if (old) oldAlarm(rest) else alarm(rest, volume, fresh)
                     "snooze" -> snoozes += if (old) oldSnooze(rest) else newSnooze(rest, volume)
                     "settings" -> settings = if (old) oldSettings(rest) else newSettings(rest, volume)
                 }
@@ -97,7 +99,7 @@ object StateCodec {
             snoozes.replaceAll { it.copy(sound = settings.shiftSound, volume = level) }
         }
         // До 1.5 музыки не было: кто уже живёт по графику, включит её сам, а новому графику она достанется сразу.
-        if (header != HEADER) settings = settings.copy(shiftGentle = if (plan == null) NEW_GENTLE else Gentle())
+        if (!fresh) settings = settings.copy(shiftGentle = if (plan == null) NEW_GENTLE else Gentle())
         // Номер у каждого будильника свой: по нему его находят и список, и отложенный сигнал.
         return AlarmState(plan?.copy(changes = changes), alarms.distinctBy { it.id }, settings, snoozes)
     }
@@ -163,6 +165,8 @@ object StateCodec {
             shiftVolume = volume(p[4]),
             shiftSound = unescape(p[5]),
             shiftGentle = p.getOrNull(6)?.let(::gentle) ?: Gentle(),
+            // До 1.7 всегда звонил 10 минут.
+            ringMinutes = p.getOrNull(7)?.toInt() ?: 10,
         )
     }
 
