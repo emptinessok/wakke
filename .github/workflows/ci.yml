@@ -233,10 +233,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [music] # временно
+        case: [life] # временно
         api: *versions
-        include:
-          - { case: night, api: 36 }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
