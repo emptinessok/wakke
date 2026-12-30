@@ -147,29 +147,6 @@ device_test "свой файл испортился: сигнал всё рав�
 device_test "ползунок телефона на время сигнала встаёт на максимум и потом возвращается" "$T#phoneVolumeGoesUpForTheRingAndComesBack"
 A uninstall "$PKG.test" >/dev/null 2>&1
 
-# Временно: клавиатура Android 17 каждый раз едва запустилась. Меняет ли она «Gym» по Enter, если её закрыть и если набирать на экране.
-if ((API >= 37)); then
-  say ""
-  say "Временно: что остаётся в названии, когда клавиатура едва запустилась"
-  name_now() { dump_ui; find_ui "class:EditText:0" text; }
-  cold() {
-    S am force-stop com.google.android.inputmethod.latin; S am force-stop "$PKG"; sleep 2
-    open_app; tap "Новый будильник"; tap "class:EditText:0"; wait_for 10 keyboard_open
-  }
-  press_keys() { local key; for key in "$@"; do S input tap $(python3 ci/keys.py "$OUT/windows.xml" "$key"); sleep 0.5; done; }
-  cold; sleep 2
-  S uiautomator dump --windows /sdcard/windows.xml >/dev/null 2>&1; A pull /sdcard/windows.xml "$OUT/windows.xml" >/dev/null 2>&1
-  for i in 1 2 3 4 5 6; do
-    cold; S input text "Gym"; sleep 1; S input keyevent KEYCODE_ENTER; sleep 2
-    note "кнопками и Enter: «$(name_now)»"
-    cold; S input text "Gym"; sleep 1; back; sleep 1
-    note "кнопками и назад: «$(name_now)»"
-    cold; press_keys g y m; press_keys "key_pos_ime_action|done"; sleep 2
-    note "на экране и «Готово»: «$(name_now)»"
-  done
-  S am force-stop com.google.android.inputmethod.latin
-fi
-
 A uninstall "$PKG" >/dev/null 2>&1
 # Без -g: разрешение на уведомления приложение должно попросить само.
 A install -r out/apk/smena-debug.apk >/dev/null || fail "установка APK"

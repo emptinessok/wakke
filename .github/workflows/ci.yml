@@ -17,7 +17,7 @@ permissions:
   actions: read # узнать, проходил ли этот коммит проверки раньше
 
 concurrency:
-  group: ci-${{ github.ref }}-4 # временно: пусть случаи из жизни идут дальше
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 defaults:
