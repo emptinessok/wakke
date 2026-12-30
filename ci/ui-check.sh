@@ -130,6 +130,49 @@ say "Интерфейс нажатиями: Android API $API, экран ${W}x${
 sleep 30
 ensure_unlocked || note "эмулятор не удалось разблокировать перед началом"
 
+# Временно: меняет ли клавиатура название, если набирать его на экране, как человек, и если нажать Enter.
+say ""
+say "Временно: что остаётся в названии"
+note "клавиатура $(S dumpsys package com.google.android.inputmethod.latin | grep -m1 -oE 'versionName=[^ ]+')"
+name_now() { dump_ui; find_ui "class:EditText:0" text; }
+fresh() { S am force-stop "$PKG"; sleep 1; open_app; tap "Новый будильник"; tap "class:EditText:0"; wait_for 10 keyboard_open; sleep 2; }
+see_keys() {
+  S rm -f /sdcard/windows.xml; S uiautomator dump --windows /sdcard/windows.xml >/dev/null 2>&1
+  A pull /sdcard/windows.xml "$OUT/windows.xml" >/dev/null 2>&1
+}
+press_keys() {
+  local key at
+  for key in "$@"; do
+    at=$(python3 ci/keys.py "$OUT/windows.xml" "$key")
+    [[ -n $at ]] || { note "нет клавиши $key"; continue; }
+    S input tap $at; sleep 0.5
+  done
+}
+DONE="key_pos_ime_action|done|готово"; SPACE="key_pos_space|space|english|пробел"
+for apk in smena-old-debug smena-debug; do
+  A uninstall "$PKG" >/dev/null 2>&1
+  A install -r -g out/apk/$apk.apk >/dev/null
+  fresh; shot "keys-$apk"; see_keys
+  note "$(version), клавиши: $(python3 ci/keys.py "$OUT/windows.xml" | cut -c1-1500)"
+  for i in 1 2 3 4; do
+    fresh; press_keys g y m; sleep 1; typed=$(name_now); shot "typed-$apk-$i"
+    press_keys "$DONE"; sleep 1
+    note "$(version), на экране «Gym» и «Готово»: набрано «$typed», осталось «$(name_now)»"
+  done
+  for i in 1 2 3 4; do
+    fresh; press_keys t e h; sleep 1; typed=$(name_now)
+    press_keys "$SPACE"; sleep 1; spaced=$(name_now)
+    press_keys a; sleep 1; press_keys "$DONE"; sleep 1
+    note "$(version), на экране «Teh» и пробел: набрано «$typed», после пробела «$spaced», осталось «$(name_now)»"
+  done
+  for i in 1 2 3 4; do
+    fresh; S input text "Gym"; sleep 1; typed=$(name_now); S input keyevent KEYCODE_ENTER; sleep 2
+    note "$(version), кнопками «Gym» и Enter: набрано «$typed», осталось «$(name_now)»"
+  done
+done
+say "Итог: опыт закончен"
+exit 0
+
 say ""
 say "0. Тесты на самом устройстве: барабан, письмо с отзывом и мелодии"
 A uninstall "$PKG" >/dev/null 2>&1
