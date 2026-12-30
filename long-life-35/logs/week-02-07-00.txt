@@ -1,0 +1,916 @@
+--------- beginning of system
+         1801551585.000   559   666 E LazyAlarmStore: Removed TIME_TICK alarm
+         1801551585.002   559   559 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1801551585.003   559   559 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1801551585.003   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585003), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.003   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.003   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s997ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585003)
+--------- beginning of main
+         1801551585.005  1085  1085 D BootBroadcastReceiver: refresh job and clear data from action=android.intent.action.TIME_SET
+         1801551585.005  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551585.005  1085  5163 D DatabaseUtils: clear data after current time = 1801551585005
+         1801551585.005  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551585.005  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551585.005  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.005  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.006  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551585.006  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551585.006  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551585.006  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551585.006  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.006  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.006  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551585.007  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551585.007   559   651 I UsageStatsService: User[0] Time changed in by 3565 seconds
+         1801551585.007   559   651 I UsageStatsService: User[0] Flushing usage stats to disk
+         1801551585.007  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551585.008  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551585.008  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.008  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.008  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.008  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551585.011  4212  4212 I Smena   : resync after android.intent.action.TIME_SET
+         1801551585.012  4114  4135 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.calendar]
+         1801551585.014   559   593 D ActivityManager: sync unfroze 3383 com.google.android.apps.safetyhub for 3
+         1801551585.014   357   389 I netd    : tetherGetStats() -> {[]} <0.73ms>
+         1801551585.017   559   593 D ActivityManager: sync unfroze 4334 com.google.android.deskclock for 3
+         1801551585.019   559   593 D ActivityManager: sync unfroze 3397 com.google.android.gms.ui for 10
+         1801551585.019  4334  4334 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1801551585.024  1338  1377 W UsageSyncManager: <DWB> Last (TimeDelta{wallTime=2027-02-02T05:59:45.026Z, elapsedSinceBoot=PT3M1.179S}, boot count 1) and current (TimeDelta{wallTime=2027-02-02T06:59:45.024Z, elapsedSinceBoot=PT3M35.335S}, boot count 1) deltas are different. Increase event shift by PT59M25.842S.
+         1801551585.025  1338  1377 W UsageSyncManager: <DWB> Deferring shifting events by PT59M25.842S
+         1801551585.029   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551585.031  4334  4334 D AlarmClock: WeatherModel: Cannot load weather: UNSUPPORTED_DEVICE_TYPE
+         1801551585.032  4212  4212 I Smena   : armed 2027-02-02T07:00:00Z
+         1801551585.034   559  1940 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10142; uidState: RCVR; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<f4b0214 android.intent.action.TIME_SET/u-1,reasonCode:TIME_CHANGED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+         1801551585.039   559   593 D ActivityManager: sync unfroze 907 com.google.android.permissioncontroller for 3
+         1801551585.041   559   651 I UsageStatsDatabase: Time changed by +59m25s842ms. files deleted: 0 files moved: 4
+         1801551585.042   559   651 I UsageStatsService: User[0] Rollover scheduled @ 2027-02-03 06:56:38(1801637798510)
+         1801551585.044   559  1440 I AppWidgetServiceImpl: getAppWidgetIds() 0
+         1801551585.045   559  1940 W ForegroundServiceTypeLoggerModule: Foreground service start for UID: 10142 does not have any types
+         1801551585.053   559  1440 D ShortcutService: Getting shortcuts for launcher= com.google.android.apps.nexuslauncheruser=0 pkg=com.google.android.calendar
+         1801551585.055  4114  4114 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+         1801551585.057   907   907 D PermissionStorageTimeChangeReceiver: Time changed by 3565 seconds
+         1801551585.058   907   907 D PermissionStorageTimeChangeReceiver: systemTimeSnapshot set to 1801551585057
+         1801551585.058   907   907 D PermissionStorageTimeChangeReceiver: realtimeSnapshot set to 215368
+         1801551585.058  4334  4365 I AlarmClock: Connected Dock: null
+         1801551585.058   559   559 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551585.059   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 06:59:45 UTC 2027 (1801551585058), nextUserAlarmTime=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)
+         1801551585.059   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1801551585.059   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 07:00:00 UTC 2027 (1801551600000), in +14s942ms, now=Tue Feb 02 06:59:45 UTC 2027 (1801551585058)
+         1801551585.061  1085  5163 D PeriodicJobManager: schedule next alarm job at Feb 02, 2027, 07:00:00
+         1801551585.061  1085  5163 D BatteryUsageContentProvider: getLastFullChargeTimestamp() in 0/ms
+         1801551585.063  1085  5163 D DatabaseUtils: getLastFullChargeTime() lastFullChargeTime=Feb 01, 2027, 05:00:00 in 2/ms
+         1801551585.063  1405  1405 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.providers.media.module/androidx.work.impl.background.systemalarm.RescheduleReceiver }
+         1801551585.064   559   593 D ActivityManager: sync unfroze 2855 com.google.android.rkpdapp for 3
+         1801551585.065  1208  1208 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+         1801551585.069  1085  5163 D DatabaseUtils: getBatteryEvents for timestamp: 1801458000893
+         1801551585.069  1085  5163 D BatteryUsageContentProvider: getQueryBatteryEventTypes from uri: content://com.android.settings.battery.usage.provider/BatteryEvent?timestamp=1801458000893&batteryEventType=3%2C4
+         1801551585.069   559   593 D ActivityManager: sync unfroze 2164 com.google.android.tts for 3
+         1801551585.069  1085  5163 D BatteryUsageContentProvider: getQueryTimestamp from uri: content://com.android.settings.battery.usage.provider/BatteryEvent?timestamp=1801458000893&batteryEventType=3%2C4
+         1801551585.069  1085  5163 W BatteryUsageContentProvider: getBatteryEvents() in 0/ms
+         1801551585.069  1085  5163 D DatabaseUtils: getBatteryEvents size=16 in 0/ms
+         1801551585.079  2855  2855 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.rkpdapp/androidx.work.impl.background.systemalarm.RescheduleReceiver }
+         1801551585.088  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551585.088  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551585.088  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551585.088  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.088  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.088  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551585.088  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551585.088  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551585.088  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551585.088  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.088  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551585.088  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551585.088  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551585.088  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551585.089   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551585.093  1471  5302 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1801551585.093  1471  5300 I AlarmManager: setExactAndAllowWhileIdle [name: RemindersNSREFRESH_TIME_REMINDERS_ALARM type: 0 triggerAtMillis: 1801612800000]
+         1801551585.097  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551585.097  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.097  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.097  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551585.097  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551585.098   559   652 D CompatChangeReporter: Compat change id reported: 262645982; UID 10145; state: ENABLED
+         1801551585.106   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551585.112  1471  5300 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1801551585.116  1471  5300 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+         1801551585.116  1471  5300 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1801551585.117   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551585.119   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551585.119   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551585.119   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551585.119   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551585.119   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551585.121   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService}(0)
+         1801551585.123   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551585.124   559  1942 W ForegroundServiceTypeLoggerModule: FGS stop call for: 10142 has no types!
+         1801551585.252   559   559 I NotificationService: Cannot find enqueued record for key: 0|com.google.android.apps.wellbeing|174344743|null|10142
+         1801551588.129   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801551588.129   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551588.129   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551588.129   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551589.574   559  1907 D OomAdjuster: Not killing cached processes
+         1801551591.129   357   389 I netd    : tetherGetStats() -> {[]} <0.34ms>
+         1801551600.002   559   593 D OomAdjuster: Not killing cached processes
+         1801551600.004  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.004  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.004  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.004  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.004  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.004  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.004  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.004  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.004  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.004  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.004  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.004  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.004   559   559 D ConditionProviders.SCP: onReceive ScheduleConditionProvider.EVALUATE
+         1801551600.004  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.004  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.004  1085  1085 D PeriodicJobReceiver: refresh periodic job from action=com.android.settings.battery.action.PERIODIC_JOB_UPDATE
+         1801551600.005  1085  5298 D BatteryUsageDataLoader: loadUsageDataSafely() in the AsyncTask
+         1801551600.006  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.006  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.006  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.006  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.006  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.006  1085  1085 D PeriodicJobManager: schedule next alarm job at Feb 02, 2027, 08:00:00
+         1801551600.007   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:00:00 UTC 2027 (1801551600000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600006), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801551600.007   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.007   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s994ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600006)
+         1801551600.011  1457  3804 I AiAiEcho: Settings changed for uri: content://settings/secure/snoozed_schedule_condition_provider
+         1801551600.012  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.012  4212  4212 I Smena   : fired 2027-02-02T07:00:00Z
+         1801551600.012   559   559 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.012   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600012), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1801551600.012   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.012   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s988ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600012)
+         1801551600.013  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.013  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.013  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.013  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.013  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.013  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.013  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.013  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.013  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.013  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.013  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.013  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.013  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.014  1457  3804 I AiAiEcho: Settings changed for uri: content://settings/secure/snoozed_schedule_condition_provider
+         1801551600.014  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.014  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.014  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.014  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.014  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.014  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.014  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.014  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.014  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.014  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.014  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.014  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.015  4212  4212 I Smena   : armed 2027-02-03T07:00:00Z
+         1801551600.015  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.015  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.015  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.015  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.015  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.015  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.015  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.015   559   559 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.016   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600015), nextUserAlarmTime=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)
+         1801551600.016   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.016   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s985ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600015)
+         1801551600.016  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.016  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.016  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.016  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.016  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.021   559  1942 I AppWidgetServiceImpl: getAppWidgetIds() 0
+         1801551600.022   357   389 I netd    : tetherGetStats() -> {[]} <0.73ms>
+         1801551600.023   559  1940 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.emptinessok.smena; callingUid: 10209; uidState: RCVR; uidBFSL: n/a; intent: Intent { act=io.github.emptinessok.smena.RING cmp=io.github.emptinessok.smena/.alarm.RingService (has extras) }; code:ALARM_MANAGER_ALARM_CLOCK; tempAllowListReason:<bbea772 io.github.emptinessok.smena.FIRE/u0,reasonCode:ALARM_MANAGER_ALARM_CLOCK,duration:10000,callingUid:10209>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+         1801551600.024   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.029   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551600.030  1085  5298 W DataProcessor: shouldShowBatteryAttributionList(): 0.1
+         1801551600.030  1085  5298 W BatteryUsageDataLoader: getBatteryEntryList() returns null or empty content
+         1801551600.030  1085  5298 D BatteryUsageDataLoader: getBatteryUsageStats() in 25/ms
+         1801551600.031   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.031   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.035  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.035  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.035  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.035  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.035  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.035  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.036  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.036  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.036  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.036  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.036  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.036  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.036  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.036  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.036  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.036  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.036  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.036  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.036  4212  4212 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.036  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.036  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.037  1085  5298 D DatabaseUtils: insert() data into database with isFullChargeStart:false
+         1801551600.038  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.038  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.038  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.038   559   559 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.038   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Feb 03 07:00:00 UTC 2027 (1801638000000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600038), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.038   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.038   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s962ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600038)
+         1801551600.039  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.039  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.039  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.039  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.039  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.039  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.039  1085  5298 D DatabaseUtils: sendBatteryEntryData() size=1 in 9/ms
+         1801551600.040  1085  5298 D BatteryUsageContentProvider: getQueryUserId from uri: content://com.android.settings.battery.usage.provider/appUsageLatestTimestamp?userid=0
+         1801551600.040  1085  5298 D BatteryUsageContentProvider: getAppUsageLatestTimestamp() for user 0 in 0/ms
+         1801551600.040  1085  5298 D DatabaseUtils: getAppUsageStartTimestampOfUser() userId=0 latestTimestamp=Feb 02, 2027, 05:59:45 in 0/ms
+         1801551600.041  1085  5298 D DataProcessor: getAppUsageEventsForUser(): 0 from 1801547985411 to 1801551600040 in 1/ms
+         1801551600.041  1085  5298 D DataProcessor: getAppUsageEvents() for all unlocked users in 1/ms
+         1801551600.041  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.041  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.041  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.041  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.042   559   577 I AppWidgetServiceImpl: getAppWidgetIds() 0
+         1801551600.045   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.046   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.047  1085  5298 W DataProcessor: Read 29 relevant events (375 total) from UsageStatsManager
+         1801551600.047  1085  5298 D BatteryUsageDataLoader: loadAppUsageData() size=29 in 7/ms
+         1801551600.048   559  1392 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1801551600.049   559  1392 W ForegroundServiceTypeLoggerModule: Foreground service start for UID: 10209 does not have any types
+         1801551600.050  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.050  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.050  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.050  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.050  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.050  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.050  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.050  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.050  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.050  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.050  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.050  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.051  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.051  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.053  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.053  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.053  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.053  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.053  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.058  1085  5298 D DatabaseUtils: insert() app usage events data into database
+         1801551600.058  1085  5298 D DatabaseUtils: sendAppUsageEventData() size=29 in 11/ms
+         1801551600.058  1085  5298 D BatteryUsageContentProvider: getLastFullChargeTimestamp() in 0/ms
+         1801551600.058  1085  5298 D DatabaseUtils: getLastFullChargeTime() lastFullChargeTime=Feb 01, 2027, 05:00:00 in 0/ms
+         1801551600.058  1085  5298 D DatabaseUtils: getBatteryEvents for timestamp: 1801458000893
+         1801551600.058  1085  5298 D BatteryUsageContentProvider: getQueryBatteryEventTypes from uri: content://com.android.settings.battery.usage.provider/BatteryEvent?timestamp=1801458000893&batteryEventType=3%2C4
+         1801551600.058  1085  5298 D BatteryUsageContentProvider: getQueryTimestamp from uri: content://com.android.settings.battery.usage.provider/BatteryEvent?timestamp=1801458000893&batteryEventType=3%2C4
+         1801551600.059  1085  5298 W BatteryUsageContentProvider: getBatteryEvents() in 1/ms
+         1801551600.059  1085  5298 D DatabaseUtils: getBatteryEvents size=16 in 1/ms
+         1801551600.059  1085  5298 D DataProcessManager: getPeriodBatteryLevelData() startTimestamp=Feb 02, 2027, 06:00:00
+         1801551600.059  1085  5298 D DataProcessManager: execute getBatteryLevelData in 1/ms, batteryLevelRecordEvents.size=16
+         1801551600.059  1085  5298 D BatteryUsageDataLoader: preprocessBatteryUsageSlots() no new battery usage data.
+         1801551600.059  1085  5298 D BatteryUsageDataLoader: loadUsageDataSafely() in 54/ms
+         1801551600.060   906  1255 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1801551600.061   559  1392 I AS.HardeningEnforcer: Focus request DENIED for uid:10209 clientId:android.media.AudioManager@f6ab2c9 req:2 procState:4
+         1801551600.061   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.062   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551600.062   559  1392 W AS.AudioService: Audio focus request blocked by hardening
+         1801551600.074   498  2599 D NuPlayerDriver: NuPlayerDriver(0x71cfd628e090) created, clientPid(4212)
+         1801551600.074   149   149 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+         1801551600.075   498  2599 D MediaPlayerService: OMX service is not available
+         1801551600.076   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551600.076   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551600.076   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551600.076   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551600.076   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551600.080   498  5332 D GenericSource: FileSource remote
+         1801551600.083   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551600.085   559   684 D FlashNotifController: alarm state changed: true
+         1801551600.085   559   684 D FlashNotifController: requestStartFlashNotification
+         1801551600.085   559   684 I FlashNotifController: startFlashNotification: type=2, tag=alarm
+         1801551600.085   559   684 D FlashNotifController: Flash notification is disabled
+         1801551600.090  4212  4212 I Smena   : playing builtin rassvet at 0.3162278
+         1801551600.090   498  5331 I GenericSource: start
+         1801551600.090  4212  4212 I Smena   : ringing
+         1801551600.091   498  5336 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1801551600.094   498  5336 I CCodec  : setting up 'default' as default (vendor) store
+         1801551600.095   498  4492 D BufferPoolAccessor2.0: bufferpool2 0x71ce56291728 : 0(0 size) total buffers - 0(0 size) used buffers - 651/659 (recycle/alloc) - 8/1316 (fetch/transfer)
+         1801551600.095   498  4492 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x71ce56291728 cached: 0/0M, 0/0% in use; allocs: 659, 99% recycled; transfers: 1316, 99% unfetched
+         1801551600.096   498  4492 D BufferPoolAccessor2.0: bufferpool2 0x71ce56298188 : 0(0 size) total buffers - 0(0 size) used buffers - 472/481 (recycle/alloc) - 9/950 (fetch/transfer)
+         1801551600.096   498  4492 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x71ce56298188 cached: 0/0M, 0/0% in use; allocs: 481, 98% recycled; transfers: 950, 99% unfetched
+         1801551600.096  4212  4212 I Smena   : armed 2027-02-02T07:01:50Z
+         1801551600.097   498  5336 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1801551600.097   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551600.097   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551600.097   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551600.097   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551600.097   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551600.098   498  5336 D CCodecConfig: read media type: audio/vorbis
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1801551600.100   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1801551600.101   498  5336 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1801551600.101   559  1942 I AppWidgetServiceImpl: getAppWidgetIds() 0
+         1801551600.101   559   559 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1801551600.102   559   559 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)}], now=Tue Feb 02 07:00:00 UTC 2027 (1801551600102), nextUserAlarmTime=Tue Feb 02 07:01:50 UTC 2027 (1801551710000)
+         1801551600.102   559   559 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=!meetsSchedule
+         1801551600.102   498  5336 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+         1801551600.102   498  5336 D CCodecConfig: c2 config diff is Dict {
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1801551600.102   498  5336 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+         1801551600.102   498  5336 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1801551600.102   498  5336 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1801551600.102   498  5336 D CCodecConfig: }
+         1801551600.103   498  5336 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1801551600.103   498  5336 D CCodecConfig: no c2 equivalents for durationUs
+         1801551600.103   498  5336 D CCodecConfig: no c2 equivalents for csd-1
+         1801551600.103   498  5336 D CCodecConfig: no c2 equivalents for flags
+         1801551600.103   559   559 D ConditionProviders.SCP: Scheduling evaluate for Tue Feb 02 22:00:00 UTC 2027 (1801605600000), in +14h59m59s898ms, now=Tue Feb 02 07:00:00 UTC 2027 (1801551600102)
+         1801551600.104   498  5336 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 86000
+         1801551600.104   498  5336 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+         1801551600.104   498  5336 W Codec2Client: query -- param skipped: index = 1107298332.
+         1801551600.104   498  5336 D CCodec  : encoding statistics level = 0
+         1801551600.104   498  5336 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1801551600.104   498  5336 D CCodec  :   int32_t bitrate = 86000
+         1801551600.104   498  5336 D CCodec  :   int32_t channel-count = 1
+         1801551600.104   498  5336 D CCodec  :   int32_t max-input-size = 32768
+         1801551600.104   498  5336 D CCodec  :   string mime = "audio/vorbis"
+         1801551600.104   498  5336 D CCodec  :   int32_t sample-rate = 44100
+         1801551600.104   498  5336 D CCodec  : }
+         1801551600.104   498  5336 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1801551600.104   498  5336 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+         1801551600.104   498  5336 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+         1801551600.104   498  5336 D CCodec  :   int32_t channel-count = 1
+         1801551600.104   498  5336 D CCodec  :   string mime = "audio/raw"
+         1801551600.104   498  5336 D CCodec  :   int32_t sample-rate = 44100
+         1801551600.104   498  5336 D CCodec  :   int32_t channel-mask = 1
+         1801551600.104   498  5336 D CCodec  :   int32_t android._config-pcm-encoding = 2
+         1801551600.104   498  5336 D CCodec  : }
+         1801551600.104   498  5336 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+         1801551600.105  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.105  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.105  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.105  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.105  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.105  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.105  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.105  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.105  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.105  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.105  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.105  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.105   498  5336 I MediaCodec: MediaCodec will operate in async mode
+         1801551600.105  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.105   498  5335 D MediaCodec: keep callback message for reclaim
+         1801551600.106  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.106   498  5336 W Codec2Client: query -- param skipped: index = 1342179345.
+         1801551600.106   498  5336 W Codec2Client: query -- param skipped: index = 2415921170.
+         1801551600.106  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.106  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.106  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.106  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.106  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.106   502   949 D BufferPoolAccessor2.0: bufferpool2 0x7f957fc27318 : 0(0 size) total buffers - 0(0 size) used buffers - 652/656 (recycle/alloc) - 4/655 (fetch/transfer)
+         1801551600.106   502   949 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7f957fc27318 cached: 0/0M, 0/0% in use; allocs: 656, 99% recycled; transfers: 655, 99% unfetched
+         1801551600.106   502   952 D BufferPoolAccessor2.0: bufferpool2 0x7f957fc27568 : 0(0 size) total buffers - 0(0 size) used buffers - 469/473 (recycle/alloc) - 5/469 (fetch/transfer)
+         1801551600.106   502   952 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7f957fc27568 cached: 0/0M, 0/0% in use; allocs: 473, 99% recycled; transfers: 469, 99% unfetched
+         1801551600.106   498  5336 D CCodecBufferChannel: [c2.android.vorbis.decoder#839] Created input block pool with allocatorID 16 => poolID 22 - OK (0)
+         1801551600.107   498  5336 I CCodecBufferChannel: [c2.android.vorbis.decoder#839] Created output block pool with allocatorID 16 => poolID 46 - OK
+         1801551600.107   498  5336 D CCodecBufferChannel: [c2.android.vorbis.decoder#839] Configured output block pool ids 46 => OK
+         1801551600.107   502   952 E Codec2-ComponentInterface: We have a failed config
+         1801551600.107   502  5337 D SimpleC2Component: Using output block pool with poolID 46 => got 46 - 0
+         1801551600.111   559   584 D ColorDisplayService: Setting saturation level: 100
+         1801551600.111   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1801551600.111   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551600.111   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551600.111   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551600.111   425   848 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1801551600.111   425   848 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+         1801551600.115   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.115   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551600.115   425   425 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+         1801551600.117   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 230428772642
+         1801551600.121   906   906 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+         1801551600.125  1208  1208 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+         1801551600.184   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(33)
+         1801551600.256   559   559 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1801551600.257   559  1940 I PowerGroup: Waking up power group from Asleep (groupId=0, uid=10181, reason=WAKE_REASON_APPLICATION, details=com.android.systemui:full_screen_intent)...
+         1801551600.258   559  1940 I PowerManagerService: Waking up from Asleep (uid=10181, reason=WAKE_REASON_APPLICATION, details=com.android.systemui:full_screen_intent)...
+         1801551600.258  1457  1802 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+         1801551600.258  1457  1802 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+         1801551600.260   559   612 I DisplayPowerController2[0]: Blocking screen on until initial contents have been drawn.
+         1801551600.261   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+         1801551600.261   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+         1801551600.261   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+         1801551600.262   559  1940 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@723a918, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+         1801551600.262   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+         1801551600.262   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+         1801551600.265   559  1940 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+         1801551600.266   906   950 V WindowManagerShell: Transition requested (#44): android.os.BinderProxy@a12fc89 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=14 displayId=0 isRunning=true baseIntent=Intent { flg=0x10840000 cmp=io.github.emptinessok.smena/.ring.RingActivity } baseActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} topActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} origActivity=null realActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} numActivities=1 lastActiveTime=230576 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@dfd748e} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{24214af io.github.emptinessok.smena.ring.RingActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isSleeping=true locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2400 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 4096, debugId = 44 }
+         1801551600.267   559  1940 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} with LAUNCH_SINGLE_INSTANCE from uid 10209 (realCallingUid=10181) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+         1801551600.267   559   612 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1801551600.268   559   612 I DisplayBrightnessStrategySelector: Changing the DisplayBrightnessStrategy from ScreenOffBrightnessStrategy to InvalidBrightnessStrategy for display 0
+         1801551600.270   559   612 V DisplayPowerController2[0]: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1801551600.271   559   612 I DisplayPowerController2[0]: BrightnessEvent: disp=0, physDisp=local:4619827259835644672, displayState=ON, displayPolicy=BRIGHT, brt=0.39763778, initBrt=0.0, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, hbmMax=1.0, hbmMode=off, rbcStrength=0, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=false, strategy=InvalidBrightnessStrategy, autoBrightnessMode=default
+         1801551600.272   906   906 D KeyguardViewMediator: KeyguardViewMediator queue processing message: NOTIFY_STARTED_WAKING_UP
+         1801551600.272   430   430 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+         1801551600.272   559  1942 D CoreBackPreview: Window{5e8de6a u0 NotificationShade}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cec6d2, mPriority=0, mIsAnimationCallback=false}
+         1801551600.273   906   906 D CentralSurfaces: mShouldDelayWakeUpAnimation CLEARED
+         1801551600.273   559   651 I UsageStatsService: Time changed in by 3565 seconds
+         1801551600.274   906   906 D ProxSensor: [FalsingCollector] Primary sensor event: false. No secondary.
+         1801551600.278   430   430 D SurfaceFlinger: Setting power mode 2 on display 4619827259835644672
+         1801551600.278   430   430 D SurfaceFlinger: Finished setting power mode 2 on display 4619827259835644672
+         1801551600.279   559   584 I DisplayDeviceRepository: Display device changed state: "Built-in Screen", ON
+         1801551600.280   559   584 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+         1801551600.280   559   612 D BrightnessThermalClamper: Thermal status observer already started
+         1801551600.280   559   674 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+         1801551600.281   559   585 I DisplayDevice: [0] Layerstack set to 0 for local:4619827259835644672
+         1801551600.281   559   674 I InputReader: Device reconfigured: id=12, name='virtio_input_multi_touch_1', size 1080x2400, orientation Rotation0, mode DIRECT, display id 0
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.281   559   674 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1801551600.288  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.288  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.288  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.288  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.288  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.288  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.288  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.288  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.288  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.288  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.288  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.289  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.288   559   584 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551600.290   559   862 I MR2ServiceImpl: Updating composite discovery preference | preference: RouteDiscoveryRequest{ preferredFeatures={}, activeScan=false }, active routers: []
+         1801551600.290  4114  4114 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=14, baseIntent=Intent { flg=0x10840000 cmp=io.github.emptinessok.smena/.ring.RingActivity }
+         1801551600.290   906  1023 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_1
+         1801551600.291  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.292  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.293   559   612 D BrightnessThermalClamper: Thermal status observer already started
+         1801551600.293   906  1040 D EGL_emulation: app_time_stats: avg=49067.36ms min=49067.36ms max=49067.36ms count=1
+         1801551600.294   559   584 D DisplayManagerService: Ignore redundant display event 0/2 to 10171/1505
+         1801551600.294   559   584 D DisplayManagerService: Ignore redundant display event 0/2 to 10145/2374
+         1801551600.295   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.295   906   906 D DisplayRepository: combining enabled=[0], connectedExternalDisplayIds=[], ignored=[]
+         1801551600.295  1208  1208 I NearbyDiscovery: FastPairDisplayObserver: STATE_OFF -> STATE_ON [CONTEXT service_id=265 ]
+         1801551600.298  1208  2485 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_ON_FROM_DISPLAY_OBSERVER, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+         1801551600.300  4212  4212 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+         1801551600.300  4212  4212 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+         1801551600.302  1316  1619 I DeviceStatusMonitor: DeviceStatusMonitor.handleBroadcast():123 onReceive() : Action = android.intent.action.SCREEN_ON
+         1801551600.302  1316  1619 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():139 updateCountryInfo(), notifyAnyway = false
+         1801551600.303  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.303  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.303  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.303  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.303  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.306  4114  4129 D EGL_emulation: app_time_stats: avg=2365.95ms min=1.35ms max=20907.94ms count=9
+         1801551600.311  1208  2485 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1801551600.311  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551600.311  1208  2485 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON_FROM_DISPLAY_OBSERVER, intReq=false, scanning=false, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1801551600.311   906  1040 D EGL_emulation: app_time_stats: avg=49083.36ms min=49083.36ms max=49083.36ms count=1
+         1801551600.314  1208  2485 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1801551600.314  1208  2485 I NearbyDiscovery: FastPairScanner: Start scanning internally, scan-mode=low-latency [CONTEXT service_id=265 ]
+         1801551600.314  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551600.317  4212  4212 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+         1801551600.353   906  1040 D EGL_emulation: app_time_stats: avg=2165.48ms min=21.61ms max=20924.06ms count=10
+         1801551600.354   906   906 D DisplayRepository: combining enabled=[0], connectedExternalDisplayIds=[], ignored=[]
+         1801551600.365   559   862 I MR2ServiceImpl: Updating composite discovery preference | preference: RouteDiscoveryRequest{ preferredFeatures={}, activeScan=false }, active routers: []
+         1801551600.387   906  1025 D KeyguardTransitionRepository: (Internal) Setting current transition info: TransitionInfo(ownerName=FromDozingTransitionInteractor, from=DOZING, to=LOCKSCREEN, animated)
+         1801551600.389   559   646 D CoreBackPreview: Window{ca75b15 u0 io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e95141b, mPriority=0, mIsAnimationCallback=false}
+         1801551600.399   906   906 I KeyguardTransitionRepository: STARTED transition: TransitionStep(from=DOZING, to=LOCKSCREEN, value=0.0, transitionState=STARTED, ownerName=FromDozingTransitionInteractor)
+         1801551600.401   906  1040 D EGL_emulation: app_time_stats: avg=22856.38ms min=22856.38ms max=22856.38ms count=1
+         1801551600.401   559   612 I DisplayPowerController2[0]: Unblocked screen on after 141 ms
+         1801551600.402  1063  1266 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:166 RegisterScanner: in shim layer
+         1801551600.413  1208  2303 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+         1801551600.424   408   408 I lights_service_exampl..: main::lights: Lights setting state for id=1 to color ff666666
+         1801551600.429  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:279 ScanFilterEnable: in shim layer
+         1801551600.433  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+         1801551600.435  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+         1801551600.436  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551600.436  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+         1801551600.436  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551600.436  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+         1801551600.436  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+         1801551600.436  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+         1801551600.436  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+         1801551600.436  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+         1801551600.436  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+         1801551600.436  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+         1801551600.437  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:361 SetScanParameters: in shim layer
+         1801551600.438  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+         1801551600.438  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+         1801551600.438  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+         1801551600.438  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+         1801551600.438  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+         1801551600.441  1208  2485 I NearbyDiscovery: FastPairScanner: Starting LOW_LATENCY_SCANNING scan for 6 seconds [CONTEXT service_id=265 ]
+         1801551600.459  1208  2485 I NearbyDiscovery: FastPairHandler: Received action android.intent.action.SCREEN_ON [CONTEXT service_id=265 ]
+         1801551600.459  1208  2485 I NearbyDiscovery: OffloadFastPairScanner: eventType=SCREEN_ON, isInternalReq=false, isOffloadScanning=false, isOffloadScanningAllowed=false [CONTEXT service_id=265 ]
+         1801551600.459  1208  2485 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1801551600.459  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551600.459  1208  2485 I NearbyDiscovery: FastPairScanner: eventType=SCREEN_ON, intReq=false, scanning=true, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1801551600.459  1208  2485 I NearbyDiscovery: FastPairController: onSystemStateChanged: skip due to flag disabled [CONTEXT service_id=265 ]
+         1801551600.476  4212  4231 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+         1801551600.476  4212  4231 I EGL_emulation: Opening libGLESv2_emulation.so
+         1801551600.522   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(56)
+         1801551600.524  4212  4231 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+         1801551600.549  1457  1802 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+         1801551600.549  1457  1802 I AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+         1801551600.575   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551600.575   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551600.575   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551600.575   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551600.578  3604  3668 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=59 ]
+         1801551600.583  3604  3673 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13860e9f-62b8]>Handler" thread_id=61 ]
+         1801551600.599  1208  1226 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+         1801551600.599  1208  1226 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+         1801551600.608  3604  3673 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=61 ]
+         1801551600.614   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(27)
+         1801551600.616   906   950 D ShellSplitScreen: onFinishedWakingUp
+         1801551600.708  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.708  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.708  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.708  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.708  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.708  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.708  1457  1575 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+         1801551600.708  1457  1575 I AiAiEcho: EchoTargets: 
+         1801551600.708  1457  1575 I AiAiEcho: Filtered by AiAi flag check: 
+         1801551600.708  1457  1575 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.708  1457  1575 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+         1801551600.708  1457  1575 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+         1801551600.708  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+         1801551600.708  1457  1575 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+         1801551600.711   559   577 D WifiNl80211Manager: Scan result ready event
+         1801551600.711   559   577 D WifiNative: Scan result ready event
+         1801551600.711  4114  4114 D SsBaseTemplateCard: No text view can be set up
+         1801551600.711  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.711  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.711  4114  4114 D SsBaseTemplateCard: Passed-in item info is null
+         1801551600.711  4114  4114 I SsBaseTemplateCard: Secondary card pane is null
+         1801551600.730   906  1224 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1801551600.735   906   906 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+         1801551600.766   906  1224 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1801551600.769   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(55)
+         1801551600.770   906  1224 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+         1801551600.771   906  1224 V EmphasizedNotificationButton: iconSize = 53px, initialDrawablePadding = 16px
+         1801551600.788   559   820 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+         1801551600.790   906   906 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+         1801551600.790   906   906 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+         1801551600.790   906   906 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+         1801551600.790   906   906 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+         1801551600.790   906   906 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+         1801551600.790   906   906 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+         1801551600.790   906   906 V EmphasizedNotificationButton: onRtlPropertiesChanged: layoutDirection = 0, gluedLayoutDirection = -1
+         1801551600.790   906   906 V EmphasizedNotificationButton: glueIconAndLabelIfNeeded: glue not pending; doing nothing
+         1801551600.912   906   906 I KeyguardTransitionRepository: FINISHED transition: TransitionStep(from=DOZING, to=LOCKSCREEN, value=1.0, transitionState=FINISHED, ownerName=FromDozingTransitionInteractor)
+         1801551601.128   906  1224 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+         1801551601.129   906  1224 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+--------- beginning of kernel
+         1801551601.463     0     0 I logd    : logdr: UID=0 GID=0 PID=5346 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1801551601.377  4114  4129 D EGL_emulation: app_time_stats: avg=117.82ms min=4.12ms max=666.59ms count=6
+         1801551601.632     0     0 I logd    : logdr: UID=0 GID=0 PID=5349 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1801551601.453   906  1040 D EGL_emulation: app_time_stats: avg=106.18ms min=23.96ms max=246.09ms count=10
+         1801551601.480  4212  4261 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[RingActivity]#12) as ready
+         1801551601.481  4212  4261 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[RingActivity]#13) as ready
+         1801551601.533   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 231845030804
+         1801551601.560   906  2229 V WindowManagerShell: onTransitionReady(transaction=2400886719970)
+         1801551601.560   906   950 V WindowManagerShell: onTransitionReady (#44) android.os.BinderProxy@a12fc89: {id=44 t=OPEN f=0x1040 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8de9364} m=OPEN f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@b0569cd} leash=Surface(name=Task=14)/@0x9070591 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@918b282} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xad5bcf6 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+         1801551601.560   906   950 V WindowManagerShell: Playing animation for (#44) android.os.BinderProxy@a12fc89@0
+         1801551601.560   906   950 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@3b712f9
+         1801551601.560   906   950 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@251223e
+         1801551601.560   906   950 V WindowManagerShell: start keyguard occlude transition, info = {id=44 t=OPEN f=0x1040 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8de9364} m=OPEN f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@b0569cd} leash=Surface(name=Task=14)/@0x9070591 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@918b282} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xad5bcf6 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+         1801551601.560   906   950 D KeyguardService: Starts IRemoteAnimationRunner: info={id=44 t=OPEN f=0x1040 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@8de9364} m=OPEN f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@b0569cd} leash=Surface(name=Task=14)/@0x9070591 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@918b282} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xad5bcf6 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+         1801551601.564   906   950 D KeyguardService: Unexpected transit type: 1
+         1801551601.577   559   581 W ziparchive: Unable to open '/data/app/~~gWOuyXj1eedboQDGeBNpCw==/io.github.emptinessok.smena-g_L2N-ecOtuNCL1p_fKU6w==/base.dm': No such file or directory
+         1801551601.581   559   581 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ring.RingActivity for user 0: +1s274ms
+         1801551601.581   559   581 V WindowManager: Sent Transition (#44) createdAt=02-02 07:00:00.262 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=14 displayId=0 isRunning=true baseIntent=Intent { flg=0x10840000 cmp=io.github.emptinessok.smena/.ring.RingActivity } baseActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} topActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} origActivity=null realActivity=ComponentInfo{io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity} numActivities=1 lastActiveTime=230576 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{2cb8301 Task{8d05e07 #14 type=standard I=io.github.emptinessok.smena/.ring.RingActivity}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{65745a6 io.github.emptinessok.smena.ring.RingActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isSleeping=true locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2400 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 4096, debugId = 44 }
+         1801551601.581   559   581 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+         1801551601.582   559   581 V WindowManager:     info={id=44 t=OPEN f=0x1040 trk=0 r=[0@Point(0, 0)] c=[
+         1801551601.582   559   581 V WindowManager:         {WCT{RemoteToken{2cb8301 Task{8d05e07 #14 type=standard I=io.github.emptinessok.smena/.ring.RingActivity}}} m=OPEN f=NONE p=WCT{RemoteToken{6e5c6f4 DefaultTaskDisplayArea@187230484}} leash=Surface(name=Task=14)/@0xe44a5da sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+         1801551601.582   559   581 V WindowManager:         {WCT{RemoteToken{6e5c6f4 DefaultTaskDisplayArea@187230484}} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xba8225e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}
+         1801551601.582   559   581 V WindowManager:     ]}
+         1801551601.628   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(86)
+         1801551601.739   906   906 D ActivityTransitionAnimator: Calling controller.onTransitionAnimationStart(isExpandingFullyAbove=true) [controller=com.android.systemui.keyguard.KeyguardViewMediator$5@455f3d9]
+         1801551601.739   906   950 D KeyguardViewMediator: OccludeAnimator#onAnimationStart. Set occluded = true.
+         1801551601.740   906   950 D KeyguardViewMediator: setOccluded(true)
+         1801551601.740   906   950 V WindowManagerShell:  animated by com.android.wm.shell.keyguard.KeyguardTransitionHandler@251223e
+         1801551601.740   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(11)
+         1801551601.740   906   950 W Looper  : Slow dispatch took 180ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@483afef m=0
+         1801551601.747   559   646 W UserManagerService: Requested status bar icon for non-badged user 0
+         1801551601.774   906   906 D KeyguardViewMediator: handleSetOccluded(true)
+         1801551601.775   906  1031 D KeyguardTransitionRepository: (Internal) Setting current transition info: TransitionInfo(ownerName=FromLockscreenTransitionInteractor, from=LOCKSCREEN, to=OCCLUDED, animated)
+         1801551601.777   906   906 D ProxSensor: [FalsingCollector] ProxListener registered multiple times: com.android.systemui.classifier.FalsingCollectorImpl$$ExternalSyntheticLambda3@1578138
+         1801551601.779   906   906 D CentralSurfaces: !shouldBeKeyguard mStatusBarStateController.isKeyguardRequested() false keyguardForDozing false wakeAndUnlocking false isWakingAndOccluded true
+         1801551601.788   906   906 D ProxSensor: [FalsingCollector] ProxListener registered multiple times: com.android.systemui.classifier.FalsingCollectorImpl$$ExternalSyntheticLambda3@1578138
+         1801551601.789   559   646 W UserManagerService: Requested status bar icon for non-badged user 0
+         1801551601.789   906   906 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+         1801551601.867   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(4)
+         1801551601.943   906   906 I KeyguardTransitionRepository: STARTED transition: TransitionStep(from=LOCKSCREEN, to=OCCLUDED, value=0.0, transitionState=STARTED, ownerName=FromLockscreenTransitionInteractor)
+         1801551602.006   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(34)
+         1801551602.109   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(11)
+         1801551602.300   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 232611300841
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 84 CompositionType fallback from 2 to 1
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 86 CompositionType fallback from 2 to 1
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 82 CompositionType fallback from 2 to 1
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 81 CompositionType fallback from 2 to 1
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 85 CompositionType fallback from 2 to 1
+         1801551602.305   406   462 I RanchuHwc: logCompositionFallbackIfChanged: layer 87 CompositionType fallback from 2 to 1
+         1801551602.322  4212  4221 I HWUI    : Davey! duration=1951ms; Flags=1, FrameTimelineVsyncId=72596, IntendedVsync=230597586977, Vsync=230614253643, InputEventId=0, HandleInputStart=230626389222, AnimationStart=230626389851, PerformTraversalsStart=230626390213, DrawStart=230928542178, FrameDeadline=230614253643, FrameInterval=230626386629, FrameStartTime=16666666, SyncQueued=230929455728, SyncStart=230996459528, IssueDrawCommandsStart=230996616854, SwapBuffers=232488594521, FrameCompleted=232616237839, DequeueBufferDuration=3811, QueueBufferDuration=16190061, GpuCompleted=232616237839, SwapBuffersCompleted=232603638033, DisplayPresentTime=0, CommandSubmissionCompleted=232488594521, 
+         1801551602.330  4212  4212 I Choreographer: Skipped 116 frames!  The application may be doing too much work on its main thread.
+         1801551602.401   906   906 D KeyguardService: Finish IRemoteAnimationRunner.
+         1801551602.401   906   906 D ActivityTransitionAnimator: Calling controller.onTransitionAnimationEnd(isExpandingFullyAbove=true) [controller=com.android.systemui.keyguard.KeyguardViewMediator$5@455f3d9]
+         1801551602.402   906   950 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#44) android.os.BinderProxy@a12fc89@0
+         1801551602.403   559   581 V WindowManager: Finish Transition (#44): created at 02-02 07:00:00.262 collect-started=0.023ms request-sent=3.961ms started=6.053ms ready=47.998ms sent=1295.56ms finished=2140.348ms
+         1801551602.443   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(77)
+         1801551602.449  4114  4129 D EGL_emulation: app_time_stats: avg=533.12ms min=38.31ms max=1027.93ms count=2
+         1801551602.450   906   950 V WindowManagerShell: Track 0 became idle
+         1801551602.450   906   950 V WindowManagerShell: All active transition animations finished
+         1801551602.450   906   950 W Looper  : Slow dispatch took 48ms wmshell.main h=android.os.Handler c=com.android.wm.shell.keyguard.KeyguardTransitionHandler$1$$ExternalSyntheticLambda0@9353cac m=0
+         1801551602.450   906   950 W Looper  : Slow delivery took 47ms wmshell.main h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$PipImpl$$ExternalSyntheticLambda0@d2f6d75 m=0
+         1801551602.450   906  1145 D KeyguardService: setOccluded(true)
+         1801551602.451   906  1145 D KeyguardViewMediator: setOccluded(true)
+         1801551602.451   906   906 D CentralSurfaces: !shouldBeKeyguard mStatusBarStateController.isKeyguardRequested() false keyguardForDozing false wakeAndUnlocking false isWakingAndOccluded true
+         1801551602.496   906   906 D CentralSurfaces: hideKeyguardImpl false
+         1801551602.496   906   906 D SbStateController: setState: requested state SHADE!= upcomingState: KEYGUARD. This usually means the status bar state transition was interrupted before the upcoming state could be applied.
+         1801551602.499   906   906 D ProxSensor: [FalsingCollector] ProxListener registered multiple times: com.android.systemui.classifier.FalsingCollectorImpl$$ExternalSyntheticLambda3@1578138
+         1801551602.499   906   906 D DLIndicator: onStateChanged(0)
+         1801551602.499   906   906 D DLIndicator: updateVisibility(), mDozing=false, mDocking=false, mTopIconShowing=false, mViewAttached=true
+         1801551602.509   906   906 I KeyguardTransitionRepository: FINISHED transition: TransitionStep(from=LOCKSCREEN, to=OCCLUDED, value=1.0, transitionState=FINISHED, ownerName=FromLockscreenTransitionInteractor)
+         1801551602.513  4212  4227 I HWUI    : Davey! duration=2070ms; Flags=0, FrameTimelineVsyncId=72726, IntendedVsync=230697586973, Vsync=232630920229, InputEventId=0, HandleInputStart=232643179207, AnimationStart=232643180886, PerformTraversalsStart=232665592110, DrawStart=232665638319, FrameDeadline=232647586895, FrameInterval=232641004469, FrameStartTime=16666666, SyncQueued=232666396925, SyncStart=232666415562, IssueDrawCommandsStart=232666538666, SwapBuffers=232713368761, FrameCompleted=232768162245, DequeueBufferDuration=4089, QueueBufferDuration=3409756, GpuCompleted=232768162245, SwapBuffersCompleted=232746283337, DisplayPresentTime=0, CommandSubmissionCompleted=232713368761, 
+         1801551602.513   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(26)
+         1801551602.608   906  1040 D EGL_emulation: app_time_stats: avg=107.69ms min=36.03ms max=221.69ms count=10
+         1801551602.613   906   950 W Looper  : Drained
+         1801551602.679   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(35)
+         1801551602.786   906   906 D KeyguardViewMediator: handleSetOccluded(true)
+         1801551602.786   906   906 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+         1801551602.801   906   906 D ZenModeController: Added callback class com.android.systemui.qs.tiles.DndTile$3
+         1801551602.805   559   646 W UserManagerService: Requested status bar icon for non-badged user 0
+         1801551602.918   559   680 I ImeTracker: io.github.emptinessok.smena:f6c0a4fa: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+         1801551602.945   559   680 I ImeTracker: io.github.emptinessok.smena:f6c0a4fa: onCancelled at PHASE_SERVER_SHOULD_HIDE
+         1801551602.955  1316  1316 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=io.github.emptinessok.smena, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+         1801551602.969  1316  1316 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = true
+         1801551602.969  1316  1316 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2255 Scheduled to recheck device lock status
+         1801551602.969  1316  1316 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+         1801551602.971   559   646 W PackageConfigPersister: App-specific configuration not found for packageName: io.github.emptinessok.smena and userId: 0
+         1801551603.042  1316  1316 W NotificationCenter: NotificationCenter$ListenerData.notifyOnExecutor():672 Heavy notify work detected on UI thread: |kga->jjc| takes 73ms
+         1801551603.108   906  1040 D EGL_emulation: app_time_stats: avg=1353.36ms min=515.35ms max=2191.38ms count=2
+         1801551603.108   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(33)
+         1801551603.115   906   906 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.back.domain.interactor.BackActionInteractor$callback$2@c2437af
+         1801551603.115   559   646 D CoreBackPreview: Window{5e8de6a u0 NotificationShade}: Setting back callback null
+         1801551603.124   559   584 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1801551603.124   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1801551603.124   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1801551603.124   559   584 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1801551603.188   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@14aa712
+         1801551603.188   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@59ccee3
+         1801551603.189   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3c3763f
+         1801551603.189   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bfabb0c
+         1801551603.190   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@583375b
+         1801551603.191   906   906 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f1e7bf8
+         1801551603.201   357   389 I netd    : tetherGetStats() -> {[]} <0.46ms>
+         1801551603.205   906  1023 D ControlsListingControllerImpl: Unsubscribing callback
+         1801551603.205   906  1023 D ControlsListingControllerImpl: Unsubscribing callback
+         1801551603.205   906  1023 D ControlsListingControllerImpl: Unsubscribing callback
+         1801551603.382   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(70)
+         1801551603.459  4212  4231 D EGL_emulation: app_time_stats: avg=101.74ms min=61.02ms max=168.95ms count=11
+         1801551603.557   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(50)
+         1801551603.606   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551603.606   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551603.607   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551603.607   559   827 W IPCThreadState: Sending oneway calls to frozen process.
+         1801551603.618  1208  1222 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+         1801551603.618  1208  1222 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+         1801551603.624  3604  3673 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13860e9f-62b8]>Handler" thread_id=61 ]
+         1801551603.624  3604  3668 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=59 ]
+         1801551603.630  3604  3673 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=61 ]
+         1801551603.704   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551603.704   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551603.851   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551603.851   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551603.958   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551603.958   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.014   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(26)
+         1801551604.022  1316  1316 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = true
+         1801551604.061   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.061   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.061   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(19)
+         1801551604.160   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(1)
+         1801551604.168   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.168   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.269   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.269   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.373   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.373   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.496   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.497   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.499  4212  4231 D EGL_emulation: app_time_stats: avg=48.16ms min=33.71ms max=73.69ms count=19
+         1801551604.601   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.601   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.601   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(19)
+         1801551604.705   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.706   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.718   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 235029139147
+         1801551604.721   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(16)
+         1801551604.811   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.811   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.836  1496  2399 I WorkerManager: dispose()
+         1801551604.837  1496  2399 W A       : (REDACTED) Queue length for executor %s is now %d. Perhaps some tasks are too long, or the pool is too small.
+         1801551604.847   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(49)
+         1801551604.938   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551604.938   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551604.995   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(10)
+         1801551605.049   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.049   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.049   559   652 D OomAdjuster: Not killing cached processes
+         1801551605.059   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 235370242389
+         1801551605.074   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(8)
+         1801551605.074   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.075   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.077   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={10148} in 10ms
+         1801551605.077   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.081   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.082   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={20148} in 5ms
+         1801551605.083   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.083   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.083   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={10200} in 1ms
+         1801551605.083   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.083   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.083   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={20200} in 0ms
+         1801551605.088   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.089   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.089   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={10166} in 1ms
+         1801551605.089   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.089   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.089   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={20166} in 0ms
+         1801551605.116   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(2)
+         1801551605.149   498  4487 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+         1801551605.149   502   904 D BufferPoolAccessor2.0: bufferpool2 0x7f957fc2f938 : 0(0 size) total buffers - 0(0 size) used buffers - 0/0 (recycle/alloc) - 0/0 (fetch/transfer)
+         1801551605.149   502   904 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 1
+         1801551605.160   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.160   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.160   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.161   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.161   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 1ms
+         1801551605.161   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+         1801551605.161   559   827 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+         1801551605.161   559   827 D InetDiagMessage: Destroyed live tcp sockets for uids={20142} in 0ms
+         1801551605.247   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(21)
+         1801551605.274   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.274   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.373   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.373   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.499   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.499   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.500  4212  4231 D EGL_emulation: app_time_stats: avg=45.20ms min=30.16ms max=63.40ms count=20
+         1801551605.555   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(20)
+         1801551605.605   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.605   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.614   498  5336 D BufferPoolAccessor2.0: bufferpool2 0x71ce56298ac8 : 8(262144 size) total buffers - 5(163840 size) used buffers - 248/256 (recycle/alloc) - 8/508 (fetch/transfer)
+         1801551605.615   502  5337 D BufferPoolAccessor2.0: bufferpool2 0x7f957fc27568 : 4(65536 size) total buffers - 1(16384 size) used buffers - 249/253 (recycle/alloc) - 5/251 (fetch/transfer)
+         1801551605.712   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.712   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.815   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.815   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551605.921   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551605.921   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.061   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.061   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.061   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(3)
+         1801551606.105   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(6)
+         1801551606.145   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(15)
+         1801551606.166   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.166   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.269   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.269   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.277   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(2)
+         1801551606.419   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.421   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.470  1208  2485 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1801551606.470  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551606.470  1208  2485 I NearbyDiscovery: FastPairScanner: eventType=INTERNAL_DOWNGRADE_SCAN, intReq=true, scanning=true, scanAllowed=true, bleEnabled=true, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
+         1801551606.470  1208  2485 I NearbyDiscovery: FastPairScanner: Stopping scan, scan-mode=low-latency [CONTEXT service_id=265 ]
+         1801551606.470  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551606.471  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+         1801551606.471  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+         1801551606.471  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+         1801551606.474  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551606.474  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551606.476  1063  1266 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:173 Unregister: in shim layer, scanner_id:1
+         1801551606.476  1208  2485 I NearbyDiscovery: FastPairScanner: isScreenOn=true, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
+         1801551606.477  1208  2485 I NearbyDiscovery: FastPairScanner: Start scanning internally, scan-mode=balanced [CONTEXT service_id=265 ]
+         1801551606.477  1208  2485 D BluetoothAdapter: isLeEnabled(): ON
+         1801551606.480  1063  1266 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:166 RegisterScanner: in shim layer
+         1801551606.480  1208  1222 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=1 mScannerId=0
+         1801551606.485  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:279 ScanFilterEnable: in shim layer
+         1801551606.486  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:254 ScanFilterAdd: in shim layer
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:215 ScanFilterParamSetup: in shim layer
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer stopped
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:244 unregister_client: Client unregistered
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:248 unregister_client: Cancelled address rotation alarm
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:361 SetScanParameters: in shim layer
+         1801551606.490  1063  1233 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:179 Scan: in shim layer started
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:636 stop_scan: Scanning already stopped, return!
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:226 register_client: Scheduled address rotation for first client registered
+         1801551606.490  1063  1186 I bluetooth: system/gd/hci/le_address_manager.cc:229 register_client: Client registered
+         1801551606.490  1208  2485 I NearbyDiscovery: FastPairScanner: Starting LOW_POWER_SCANNING scanning [CONTEXT service_id=265 ]
+         1801551606.499  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+         1801551606.518  1063  1186 I bluetooth: system/gd/hci/le_scanning_manager.cc:1439 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER(0xfd57), status UNKNOWN_CONNECTION(0x02)
+         1801551606.526   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.526   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.530  4212  4231 D EGL_emulation: app_time_stats: avg=46.46ms min=31.17ms max=57.68ms count=20
+         1801551606.629   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.629   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.733   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.733   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.837   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.837   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.944   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551606.944   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551606.985   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(48)
+         1801551607.048   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.048   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.157   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(10)
+         1801551607.157   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.157   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.183   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(11)
+         1801551607.262   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.263   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.366   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.366   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.443   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(30)
+         1801551607.473   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.473   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.534  4212  4231 D EGL_emulation: app_time_stats: avg=46.41ms min=32.18ms max=67.11ms count=19
+         1801551607.574   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.574   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.687   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.687   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.806   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.806   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.828   498  5334 D AudioTrack: getTimestamp_l(22): device stall time corrected using current time 238139860114
+         1801551607.855  5360  5360 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+         1801551607.855  5360  5360 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+         1801551607.904   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(38)
+         1801551607.910   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551607.910   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551607.928   149   149 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+         1801551607.928  5360  5362 I Gralloc4: mapper 4.x is not supported
+         1801551608.141     0     0 I servicemanager: Caller(pid=5360,uid=0,sid=u:r:su:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+         1801551607.989   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(22)
+         1801551608.013   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.013   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.117   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.117   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.225   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.225   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.329   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.329   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.449   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.449   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.566  4212  4231 D EGL_emulation: app_time_stats: avg=52.47ms min=33.50ms max=73.03ms count=18
+         1801551608.605   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.605   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.720   366  5339 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+         1801551608.720   366  5339 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+         1801551608.784   425   538 D AudioFlinger: mixer(0x7187fda138e0) throttle end: throttle time(55)

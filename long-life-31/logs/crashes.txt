@@ -1,0 +1,135 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------- beginning of crash
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 10049
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: lsy: 
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.alarm.NextAlarmClockChangedReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: Caused by: jxu: Failed to open database.
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at jxz.g(PG:5)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at jxz.a(PG:1)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at jxl.a(Unknown Source:14)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at lsl.a(PG:2)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at mjz.f(PG:2)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at mka.run(PG:9)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at mnf.run(PG:4)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at ita.run(PG:5)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at ism.run(Unknown Source:2)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at ise.run(Unknown Source:2)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:920)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	Suppressed: jxu: Failed to open database.
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		... 13 more
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1047)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:790)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:407)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:337)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:260)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:919)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:899)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:790)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		at jxz.g(PG:4)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 		... 12 more
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1047)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:790)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:407)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:337)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:260)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:919)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:899)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:790)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	at jxz.g(PG:4)
+12-01 08:11:26.050 10049 10049 E AndroidRuntime: 	... 12 more
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 19215
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: lsy: 
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.alarm.NextAlarmClockChangedReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at tk_trace.Application creation(Unknown Source:0)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: Caused by: jxu: Failed to open database.
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at jxz.g(PG:5)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at jxz.a(PG:1)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at jxl.a(Unknown Source:14)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at lsl.a(PG:2)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at mjz.f(PG:2)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at mka.run(PG:9)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at mnf.run(PG:4)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at ita.run(PG:5)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at ism.run(Unknown Source:2)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at ise.run(Unknown Source:2)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:920)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1047)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:790)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:407)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:337)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:260)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:919)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:899)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:790)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	at jxz.g(PG:4)
+12-01 08:11:28.092 19215 19215 E AndroidRuntime: 	... 12 more
+
+
+
+
+
+

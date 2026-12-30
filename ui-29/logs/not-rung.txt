@@ -1,0 +1,447 @@
+--------- beginning of system
+         1798591082.015  1907  1907 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1798591082.016  1907  1907 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1798591082.039  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 30 00:20:02 UTC 2026 (1798590002000)}], now=Wed Dec 30 00:38:02 UTC 2026 (1798591082016), nextUserAlarmTime=Wed Dec 30 00:20:02 UTC 2026 (1798590002000)
+         1798591082.039  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591082.075  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m57s984ms, now=Wed Dec 30 00:38:02 UTC 2026 (1798591082016)
+--------- beginning of main
+         1798591082.119  2622  2622 I Smena   : fired 2026-12-30T00:20:02Z
+         1798591082.129  2622  2622 I Smena   : nothing to arm
+         1798591082.130  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798591082.130  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591082.130  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:38:02 UTC 2026 (1798591082130), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798591082.130  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591082.132  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m57s870ms, now=Wed Dec 30 00:38:02 UTC 2026 (1798591082130)
+         1798591082.138  1907  1932 I UsageStatsService: Time changed in UsageStats by 1199 seconds
+         1798591082.138  1907  1932 I UsageStatsService: User[0] Flushing usage stats to disk
+         1798591082.147  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591082.200  2622  2622 I Smena   : armed 2026-12-30T00:39:52Z
+         1798591082.206  2622  2637 I ptinessok.smen: Background young concurrent copying GC freed 1694(169KB) AllocSpace objects, 4(208KB) LOS objects, 0% free, 1865KB/1865KB, paused 9.884ms total 104.425ms
+         1798591082.208  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591082.212  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798591082.214  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591082.214  5028  5028 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1798591082.221  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:38:02 UTC 2026 (1798591082214), nextUserAlarmTime=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)
+         1798591082.221  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591082.222  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m57s786ms, now=Wed Dec 30 00:38:02 UTC 2026 (1798591082214)
+         1798591082.229  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591082.232  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591082.239  2622  5087 W ptinessok.smen: No such thread id for suspend: 7
+         1798591082.269  2043  2296 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1798591082.273  1907  2210 I MediaFocusControl: requestAudioFocus() from uid/pid 10148/2622 clientId=android.media.AudioManager@1d666c2 callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1798591082.276  1782  2374 D NuPlayerDriver: NuPlayerDriver(0xe7734300) created, clientPid(2622)
+         1798591082.277  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591082.279  1782  2374 I Codec2Client: Creating a Codec2 client to service "software"
+         1798591082.284  1782  2374 I Codec2Client: Client to Codec2 service "software" created
+         1798591082.294  5028  5056 I AlarmClock: Connected Dock: null
+         1798591082.295  5028  5056 I AlarmClock: Removing AlarmClockInfo
+         1798591082.316  5028  5028 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1798591082.328  5028  5028 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 13 ms
+         1798591082.345  1782  5091 D GenericSource: FileSource remote
+         1798591082.346  2605  5092 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1798591082.364  1907  1932 I UsageStatsDatabase: Time changed by +19m59s248ms. files deleted: 0 files moved: 4
+         1798591082.368  1907  1932 I UsageStatsService: User[0] Rollover scheduled @ 2026-12-31 00:10:41(1798675841331)
+         1798591082.371  1782  5090 I GenericSource: start
+         1798591082.372  2622  2622 I Smena   : playing builtin rassvet at 0.3162278
+         1798591082.373  2622  2622 I Smena   : ringing
+         1798591082.380  2622  2622 I Smena   : armed 2026-12-30T00:39:52Z
+         1798591082.382  2605  5094 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1798591082.384  1782  5098 I OMXClient: IOmx service obtained
+         1798591082.386  1786  1846 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in android.hardwar process
+         1798591082.389  1786  1846 E OMXNodeInstance: setConfig(0xf0718f00:google.vorbis.decoder, ConfigPriority(0x6f800002)) ERROR: Undefined(0x80001001)
+         1798591082.389  1782  5098 I ACodec  : codec does not support config priority (err -2147483648)
+         1798591082.389  1786  2237 E OMXNodeInstance: getConfig(0xf0718f00:google.vorbis.decoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+         1798591082.390  1782  5098 I MediaCodec: MediaCodec will operate in async mode
+         1798591082.392  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591082.393  2622  2622 I Smena   : resync after android.intent.action.TIME_SET
+         1798591082.394  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591082.396  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)}], now=Wed Dec 30 00:38:02 UTC 2026 (1798591082394), nextUserAlarmTime=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)
+         1798591082.396  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591082.397  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m57s606ms, now=Wed Dec 30 00:38:02 UTC 2026 (1798591082394)
+         1798591082.400  2622  2622 I Smena   : armed 2026-12-30T00:39:52Z
+         1798591082.402  2605  5092 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1798591082.403  2605  5092 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1798591082.403  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591082.408  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591082.408  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591082.409  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)}], now=Wed Dec 30 00:38:02 UTC 2026 (1798591082409), nextUserAlarmTime=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)
+         1798591082.409  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591082.409  1708  1708 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000006)
+         1798591082.410  1708  1708 D AudioFlinger: Client defaulted notificationFrames to 11088 for frameCount 22176
+         1798591082.410  1708  1708 D AF::TrackHandle: OpPlayAudio: track:57 usage:4 not muted
+         1798591082.410  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m57s591ms, now=Wed Dec 30 00:38:02 UTC 2026 (1798591082409)
+         1798591082.413  1666  3709 W audio_hw_generic: Not supplying enough data to HAL, expected position 995472 , only wrote 995466
+         1798591082.438  1782  5096 D AudioTrack: getTimestamp_l(12): device stall time corrected using current time 68455151240
+         1798591082.451  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591082.493  2043  2043 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+         1798591082.495  2043  2043 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1798591082.600  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591082.614  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591082.667  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591082.671  1708  1848 D AF::Track: interceptBuffer: took 1078us to intercept 0 tracks
+         1798591082.695  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591082.780  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/volume_alarm_speaker
+         1798591082.725  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591082.881  1708  1848 D AF::Track: interceptBuffer: took 3163us to intercept 0 tracks
+         1798591082.894  1708  1848 D AudioFlinger: mixer(0x76748e06ecc0) throttle end: throttle time(10)
+         1798591082.895  1708  1848 D AF::Track: interceptBuffer: took 933us to intercept 0 tracks
+         1798591083.041  1708  1848 D AF::Track: interceptBuffer: took 656us to intercept 0 tracks
+         1798591083.517  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591083.517  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591083.858  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591083.858  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591083.859  2605  5092 I Vision  : Requesting optional module download of ocr.
+         1798591083.859  2605  5092 I Vision  : Checking for download completion for 79875 -- ocr
+         1798591085.089  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591085.089  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591085.091  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591085.091  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591087.046  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591087.046  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591087.240  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798591087.240  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591087.240  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 30 00:39:52 UTC 2026 (1798591192000)}], now=Wed Dec 30 00:38:07 UTC 2026 (1798591087240), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798591087.240  2622  2622 I Smena   : nothing to arm
+         1798591087.240  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591087.242  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m52s760ms, now=Wed Dec 30 00:38:07 UTC 2026 (1798591087240)
+         1798591087.245  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591087.248  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591087.250  2622  2622 I Smena   : dismissed
+         1798591087.250  1782  2374 D NuPlayerDriver: stop(0xe7734300)
+         1798591087.250  2622  2622 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+         1798591087.250  2622  2622 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+         1798591087.250  1782  2374 D NuPlayerDriver: reset(0xe7734300) at state 8
+         1798591087.254  1782  5090 D NuPlayerDriver: notifyResetComplete(0xe7734300)
+         1798591087.254  1782  2374 W AMessage: failed to post message as target looper for handler 0 is gone.
+         1798591087.255  1907  2720 I MediaFocusControl: abandonAudioFocus() from uid/pid 10148/2622 clientId=android.media.AudioManager@1d666c2
+         1798591087.258  2043  2296 I vol.Events: writeEvent level_changed STREAM_ALARM 2
+         1798591087.263  2622  2622 W MediaPlayer: mediaplayer went away with unhandled events
+         1798591087.265  1907  2279 I ActivityManager: Killing 2526:android.process.acore/u0a54 (adj 985): empty #17
+         1798591087.263  2622  2622 W MediaPlayer: mediaplayer went away with unhandled events
+         1798591087.294  1659  1659 I Zygote  : Process 2526 exited due to signal 9 (Killed)
+         1798591087.294  1907  2210 D CountryDetector: No listener is left
+         1798591087.296  2043  2043 W HeadsUpManagerPhone: onHeadsUpPinnedModeChanged
+         1798591087.310  1907  1935 I libprocessgroup: Successfully killed process cgroup uid 10054 pid 2526 in 44ms
+         1798591087.760  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/volume_alarm_speaker
+         1798591087.814  2043  2043 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1798591087.816  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591087.881  1907  2278 D WificondControl: Scan result ready event
+         1798591087.887  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591087.911  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591087.953  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591087.990  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1798591087.995  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591088.003  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591088.017  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591088.019  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1798591088.023  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591088.025  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 274432
+         1798591088.026  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591088.259  1907  5125 I chatty  : uid=1000 system_server identical 60 lines
+         1798591088.264  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591088.267  2622  2622 I Smena   : nothing to arm
+         1798591088.267  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.005  1907  1907 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1798589889.006  1907  1907 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1798589889.006  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:18:09 UTC 2026 (1798589889006), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798589889.006  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798589889.008  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h41m50s994ms, now=Wed Dec 30 00:18:09 UTC 2026 (1798589889006)
+         1798591088.296  1907  5125 I chatty  : uid=1000 system_server identical 8 lines
+         1798589889.011  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.013  2043  2043 D KeyguardClockSwitch: Updating clock: 1218
+         1798589889.018  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.026  1907  1932 I UsageStatsService: Time changed in UsageStats by -1199 seconds
+         1798589889.028  1907  1932 I UsageStatsService: User[0] Flushing usage stats to disk
+         1798589889.048  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.056  5028  5028 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1798589889.070  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.097  5028  5056 I AlarmClock: Connected Dock: null
+         1798589889.098  5028  5056 I AlarmClock: Removing AlarmClockInfo
+         1798589889.105  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.106  5028  5028 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1798589889.109  1907  1932 I UsageStatsDatabase: Time changed by -19m59s299ms. files deleted: 0 files moved: 4
+         1798589889.110  5028  5028 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 3 ms
+         1798589889.111  1907  1932 I UsageStatsService: User[0] Rollover scheduled @ 2026-12-30 23:50:42(1798674642032)
+         1798589889.115  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.124  2605  5092 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1798589889.135  2622  2622 I Smena   : resync after android.intent.action.TIME_SET
+         1798589889.136  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.145  2622  2622 I Smena   : nothing to arm
+         1798589889.148  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.150  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.151  2605  5092 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1798589889.152  2605  5137 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1798589889.154  2605  5137 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1798589889.155  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.157  1907  5125 I chatty  : uid=1000 system_server identical 1 line
+         1798589889.160  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798589889.164  1907  5125 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/io.github.emptinessok.smena-CXiZLuIBIeeNI45S4U1wbg==/base.apk pkg=io.github.emptinessok.smena isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/io.github.emptinessok.smena-CXiZLuIBIeeNI45S4U1wbg==/oat classLoaderContext=PCL[]
+         1798589889.165  1774  1984 V installd: DexInv: --- BEGIN '/data/app/io.github.emptinessok.smena-CXiZLuIBIeeNI45S4U1wbg==/base.apk' ---
+         1798589889.200  5139  5139 W dex2oat : Unexpected CPU variant for X86 using defaults: x86_64
+         1798589889.201  5139  5139 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/io.github.emptinessok.smena-CXiZLuIBIeeNI45S4U1wbg== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+         1798589889.203  5139  5139 I dex2oat : setting boot class path to /apex/com.android.runtime/javalib/core-oj.jar:/apex/com.android.runtime/javalib/core-libart.jar:/apex/com.android.runtime/javalib/okhttp.jar:/apex/com.android.runtime/javalib/bouncycastle.jar:/apex/com.android.runtime/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/android.test.base.jar
+         1798589889.542  5139  5139 I dex2oat : Large app, accepted running with swap.
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589889.852  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.480  5139  5139 W dex2oat : Accessing hidden method Landroid/graphics/Canvas;->drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/Rect;Landroid/graphics/Paint;)V (greylist-max-o, linking, denied)
+         1798589890.480  5139  5139 W dex2oat : Accessing hidden method Landroid/graphics/Canvas;->drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/RectF;Landroid/graphics/Paint;)V (greylist-max-o, linking, denied)
+         1798589890.541  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemBars()I (blacklist, linking, denied)
+         1798589890.541  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.626  5139  5139 I dex2oat : Explicit concurrent copying GC freed 42972(6096KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 35KB/1571KB, paused 475us total 11.065ms
+         1798589890.651  5139  5139 I dex2oat : Explicit concurrent copying GC freed 480(78KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 37KB/1573KB, paused 384us total 2.307ms
+         1798589890.669  5139  5139 I dex2oat : Explicit concurrent copying GC freed 419(94KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 38KB/1574KB, paused 385us total 2.015ms
+         1798589890.691  5139  5139 I dex2oat : Explicit concurrent copying GC freed 870(181KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 40KB/1576KB, paused 378us total 2.072ms
+         1798589890.709  5139  5139 I dex2oat : Explicit concurrent copying GC freed 261(67KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 41KB/1577KB, paused 390us total 2.018ms
+         1798589890.726  5139  5139 I dex2oat : Explicit concurrent copying GC freed 126(30KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 42KB/1578KB, paused 397us total 2.070ms
+         1798589890.748  5139  5139 I dex2oat : Explicit concurrent copying GC freed 718(166KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 45KB/1581KB, paused 386us total 2.077ms
+         1798589890.796  5139  5148 W dex2oat : Accessing hidden method Landroid/app/NotificationManager;->getConsolidatedNotificationPolicy()Landroid/app/NotificationManager$Policy; (blacklist, linking, denied)
+         1798589890.805  5139  5139 I dex2oat : Explicit concurrent copying GC freed 3590(518KB) AllocSpace objects, 0(0B) LOS objects, 97% free, 47KB/1583KB, paused 376us total 2.367ms
+         1798589890.833  5139  5139 I dex2oat : Explicit concurrent copying GC freed 1334(223KB) AllocSpace objects, 0(0B) LOS objects, 94% free, 91KB/1627KB, paused 377us total 2.175ms
+         1798589890.850  5139  5139 W dex2oat : Accessing hidden method Landroid/icu/number/NumberFormatter;->with()Landroid/icu/number/UnlocalizedNumberFormatter; (blacklist, linking, denied)
+         1798589890.850  5139  5139 W dex2oat : Accessing hidden method Landroid/icu/number/NumberFormatterSettings;->unit(Landroid/icu/util/MeasureUnit;)Landroid/icu/number/NumberFormatterSettings; (blacklist, linking, denied)
+         1798589890.850  5139  5139 W dex2oat : Accessing hidden method Landroid/icu/number/UnlocalizedNumberFormatter;->locale(Ljava/util/Locale;)Landroid/icu/number/LocalizedNumberFormatter; (blacklist, linking, denied)
+         1798589890.850  5139  5139 W dex2oat : Accessing hidden method Landroid/icu/number/LocalizedNumberFormatter;->format(J)Landroid/icu/number/FormattedNumber; (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->show(I)V (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+         1798589890.864  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+         1798589890.866  2334  2993 E ActivityThread: Failed to find provider info for com.google.android.apps.wellbeing.api
+         1798589890.867  5139  5139 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+         1798589890.876  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.876  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.876  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.876  5139  5139 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getTypes()I (blacklist, linking, denied)
+         1798589890.877  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+         1798589890.877  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+         1798589890.878  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+         1798589890.878  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->isVisible(I)Z (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->isVisible(I)Z (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->tappableElement()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemGestures()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->tappableElement()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemGestures()I (blacklist, linking, denied)
+         1798589890.881  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+         1798589890.883  5139  5150 W dex2oat : Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+         1798589890.883  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+         1798589890.883  5139  5150 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->show(I)V (blacklist, linking, denied)
+         1798589890.885  5139  5150 W dex2oat : Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo$RangeInfo;-><init>(IFFF)V (greylist-max-o, linking, denied)
+         1798589890.890  5139  5150 W dex2oat : Accessing hidden method Landroid/view/accessibility/AccessibilityWindowInfo;-><init>()V (greylist-max-o, linking, denied)
+         1798589890.999  1666  1854 W audio_hw_generic: Not supplying enough data to HAL, expected position 1689589 , only wrote 1343152
+         1798589891.086  2622  2622 I Smena   : debug arm 1798590011
+         1798589891.089  1907  1932 E memtrack: Couldn't load memtrack module
+         1798589891.089  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798589891.092  2622  2622 I Smena   : armed 2026-12-30T00:20:11Z
+         1798589891.092  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798589891.095  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798589891.096  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798589891.096  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:18:11 UTC 2026 (1798589891096), nextUserAlarmTime=Wed Dec 30 00:20:11 UTC 2026 (1798590011000)
+         1798589891.096  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798589891.097  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h41m48s904ms, now=Wed Dec 30 00:18:11 UTC 2026 (1798589891096)
+         1798589891.102  1907  2278 I ActivityManager: Killing 4665:com.android.keychain/1000 (adj 985): empty #17
+         1798589891.103  2043  2043 D KeyguardClockSwitch: Updating clock: 1218
+         1798589891.139  1659  1659 I Zygote  : Process 4665 exited due to signal 9 (Killed)
+         1798589891.145  1907  1935 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 4665 in 40ms
+         1798589891.283  1907  2724 I ActivityManager: Force stopping io.github.emptinessok.smena appid=10148 user=0: from pid 5171
+         1798589891.292  1907  2724 I ActivityManager: Killing 2622:io.github.emptinessok.smena/u0a148 (adj 905): stop io.github.emptinessok.smena
+         1798589891.361  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798589891.361  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798589891.361  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Wed Dec 30 00:20:11 UTC 2026 (1798590011000)}], now=Wed Dec 30 00:18:11 UTC 2026 (1798589891361), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798589891.361  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798589891.365  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h41m48s639ms, now=Wed Dec 30 00:18:11 UTC 2026 (1798589891361)
+         1798589891.379  2153  2153 D CarrierSvcBindHelper: No carrier app for: 0
+         1798591091.042  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591091.077  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591091.079  1907  1907 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1798591091.081  1907  1907 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1798591091.081  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:38:11 UTC 2026 (1798591091081), nextUserAlarmTime=Thu Jan 01 00:00:00 UTC 1970 (0)
+         1798591091.081  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591091.084  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m48s919ms, now=Wed Dec 30 00:38:11 UTC 2026 (1798591091081)
+         1798591091.085  1907  1932 I UsageStatsService: Time changed in UsageStats by 1199 seconds
+         1798591091.086  1907  1932 I UsageStatsService: User[0] Flushing usage stats to disk
+         1798591091.101  1659  1659 I Zygote  : Process 2622 exited due to signal 9 (Killed)
+         1798591091.116  5028  5028 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1798591091.143  1907  1935 I libprocessgroup: Successfully killed process cgroup uid 10148 pid 2622 in 257ms
+         1798591091.156  5028  5135 I AlarmClock: Connected Dock: null
+         1798591091.156  5028  5135 I AlarmClock: Removing AlarmClockInfo
+         1798591091.157  5028  5028 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1798591091.159  5028  5028 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 2 ms
+         1798591091.174  2605  5092 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1798591091.182  1907  2196 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.emptinessok.smena/.ui.MainActivity} from uid 0
+         1798591091.185  1907  1932 I UsageStatsDatabase: Time changed by +19m59s590ms. files deleted: 0 files moved: 4
+         1798591091.189  1907  1932 I UsageStatsService: User[0] Rollover scheduled @ 2026-12-31 00:10:41(1798675841622)
+         1798591091.228  1907  1928 E system_server: Invalid ID 0x00000000.
+         1798591091.244  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591091.252  1907  1928 W System  : ClassLoader referenced unknown path: 
+         1798591091.327  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591091.331  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1798591091.331  1907  1928 W Gralloc3: mapper 3.x is not supported
+         1798591091.332  2605  5092 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1798591091.332  1659  1659 D Zygote  : Forked child process 5184
+         1798591091.333  2605  5137 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1798591091.334  2605  5137 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1798591091.338  1907  1928 D HostConnection: createUnique: call
+         1798591091.339  1907  1928 D HostConnection: HostConnection::get() New Host Connection established 0x71ff2d6d0b40, tid 1928
+         1798591091.342  1907  1928 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1798591091.343  1907  1928 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1798591091.343  1907  1928 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff8000 size 0x2000
+         1798591091.384  5184  5184 I ptinessok.smen: Late-enabling -Xcheck:jni
+         1798591091.387  2833  2984 I MicroDetector: Keeping mic open: false
+         1798591091.392  2833  2996 I AudioController: internalShutdown
+         1798591091.393  1907  1928 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+         1798591091.393  1907  1928 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60d000 size 0x9e5000
+         1798591091.396  2833  3100 I DeviceStateChecker: DeviceStateChecker cancelled
+         1798591091.396  2833  3095 I MicroRecognitionRunner: Stopping hotword detection.
+         1798591091.398  1907  1934 W ActivityManager: Slow operation: 122ms so far, now at startProcess: returned from zygote!
+         1798591091.398  1907  1934 W ActivityManager: Slow operation: 122ms so far, now at startProcess: done updating battery stats
+         1798591091.398  1907  1934 W ActivityManager: Slow operation: 122ms so far, now at startProcess: building log message
+         1798591091.398  1907  1934 I ActivityManager: Start proc 5184:io.github.emptinessok.smena/u0a148 for activity {io.github.emptinessok.smena/io.github.emptinessok.smena.ui.MainActivity}
+         1798591091.398  1907  1934 W ActivityManager: Slow operation: 122ms so far, now at startProcess: starting to update pids map
+         1798591091.398  1907  1934 W ActivityManager: Slow operation: 122ms so far, now at startProcess: done updating pids map
+         1798591091.416  5184  5184 E ptinessok.smen: Unknown bits set in runtime_flags: 0x8000
+         1798591091.417  5184  5184 W ptinessok.smen: Unexpected CPU variant for X86 using defaults: x86_64
+         1798591091.419  2833  2996 I MicrophoneInputStream: mic_close  SR : 16000 CC : 16 SO : 1999
+         1798591091.419  2833  2996 E AudioSource: Stop listening is called on already closed AudioSource
+         1798591091.435  1907  2278 W InputReader: Device has associated, but no associated display id.
+         1798591091.436  1907  2278 I chatty  : uid=1000(system) Binder:1907_7 identical 8 lines
+         1798591091.436  1907  2278 W InputReader: Device has associated, but no associated display id.
+         1798591091.454  2833  3099 I MicroRecognitionRunner: Detection finished
+         1798591091.477  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591091.543  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591091.543  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591091.553  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591091.726  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591091.954  2833  2953 D EGL_emulation: eglMakeCurrent: 0xd501b560: ver 3 0 (tinfo 0xd500f890)
+         1798591091.971  5139  5139 W dex2oat : Verification of void kotlin.io.path.PathsKt__PathReadWriteKt.appendBytes(java.nio.file.Path, byte[]) took 194.220ms
+         1798591091.987  2334  2775 D EGL_emulation: eglMakeCurrent: 0x71ff31c13160: ver 3 0 (tinfo 0x71ff31aa87e0)
+         1798591092.101  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591092.108  2043  2043 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+         1798591092.119  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591092.122  5139  5150 W dex2oat : Verification of java.util.Iterator kotlin.io.path.PathNode.getContentIterator() took 397.049ms
+         1798591092.148  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591092.282  1712  2234 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+         1798591092.282  1712  2234 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+         1798591092.286  5184  5207 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+         1798591092.293  5184  5207 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+         1798591092.299  5184  5207 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+         1798591092.300  5184  5207 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+         1798591092.301  5184  5207 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+         1798591092.280  5184  5184 W RenderThread: type=1400 audit(0.0:14): avc: denied { write } for name="property_service" dev="tmpfs" ino=263 scontext=u:r:untrusted_app:s0:c148,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=io.github.emptinessok.smena
+         1798591092.535  5139  5139 I dex2oat : Explicit concurrent copying GC freed 17654(2522KB) AllocSpace objects, 0(0B) LOS objects, 93% free, 107KB/1643KB, paused 378us total 4.424ms
+         1798591092.546  5139  5139 I dex2oat : dex2oat took 3.757s (3.626s cpu) (threads: 2) arena alloc=0B (0B) java alloc=107KB (110440B) native alloc=8413KB (8615264B) free=770KB (789152B) swap=16MB (16777216B)
+         1798591092.549  1774  1984 V installd: DexInv: --- END '/data/app/io.github.emptinessok.smena-CXiZLuIBIeeNI45S4U1wbg==/base.apk' (success) ---
+         1798591092.556  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.581  1907  5125 I chatty  : uid=1000 system_server identical 10 lines
+         1798591092.584  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.587  5184  5184 I Smena   : armed 2026-12-31T00:20:11Z
+         1798591092.588  1907  1907 V SettingsProvider: Notifying for 0: content://settings/system/next_alarm_formatted
+         1798591092.588  1907  1907 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1798591092.588  1907  1907 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 00:00:00 UTC 1970 (0)}], now=Wed Dec 30 00:38:12 UTC 2026 (1798591092588), nextUserAlarmTime=Thu Dec 31 00:20:11 UTC 2026 (1798676411000)
+         1798591092.588  1907  1907 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1798591092.588  2043  2043 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.-$$Lambda$KeyguardSliceProvider$IhzByd8TsqFuOrSyuGurVskyPLo@8bf6f6f
+         1798591092.590  1907  1907 D ConditionProviders.SCP: Scheduling evaluate for Wed Dec 30 07:00:00 UTC 2026 (1798614000000), in +6h21m47s412ms, now=Wed Dec 30 00:38:12 UTC 2026 (1798591092588)
+         1798591092.592  5184  5184 I Smena   : missed 2026-12-30T00:20:11Z
+         1798591092.592  2043  2043 D KeyguardClockSwitch: Updating clock: 1238
+         1798591092.597  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.602  1907  5125 I chatty  : uid=1000 system_server identical 2 lines
+         1798591092.609  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.613  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591092.619  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.948  1907  1907 W Telecom : Logging: Stale Sessions Cleaned:
+         1798591092.948  1907  1907 W Telecom : CM.CCCR@ADk
+         1798591092.948  1907  1907 W Telecom : 	CM.CCCR->CM.UECNT@ADk
+         1798591092.948  1907  1907 W Telecom : 		CM.CCCR->CM.UECNT@ADk
+         1798591092.948  1907  1907 W Telecom : 			CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@ADk
+         1798591092.972  1907  5125 I chatty  : uid=1000 system_server identical 20 lines
+         1798591092.974  1907  5125 I system_server: The ClassLoaderContext is a special shared library.
+         1798591092.975  1907  5125 I BackgroundDexOptService: Pinning optimized code {io.github.emptinessok.smena}
+         1798591093.341  5184  5184 W ptinessok.smen: Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (greylist, reflection, allowed)
+         1798591093.341  5184  5184 W ptinessok.smen: Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (greylist, reflection, allowed)
+         1798591093.341  5184  5184 W ptinessok.smen: Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (greylist, reflection, allowed)
+         1798591093.342  5184  5184 W ptinessok.smen: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (greylist, reflection, allowed)
+         1798591093.443  5184  5184 W ptinessok.smen: Accessing hidden method Landroid/app/NotificationManager;->getConsolidatedNotificationPolicy()Landroid/app/NotificationManager$Policy; (blacklist, linking, denied)
+         1798591093.617  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591093.617  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591093.791  5184  5205 D HostConnection: HostConnection::get() New Host Connection established 0x71ff7cc290e0, tid 5205
+         1798591093.796  5184  5205 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1798591093.812  5184  5205 D EGL_emulation: eglCreateContext: 0x71ff31609280: maj 3 min 0 rcv 3
+         1798591093.817  5184  5205 D EGL_emulation: eglMakeCurrent: 0x71ff31609280: ver 3 0 (tinfo 0x71ff7cb90de0)
+         1798591093.837  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591093.838  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1798591093.838  5184  5205 W Gralloc3: mapper 3.x is not supported
+         1798591093.840  5184  5205 D HostConnection: createUnique: call
+         1798591093.840  5184  5205 D HostConnection: HostConnection::get() New Host Connection established 0x71ff316093c0, tid 5205
+         1798591093.840  5184  5205 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1798591093.841  5184  5205 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1798591093.841  5184  5205 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ffff8000 size 0x2000
+         1798591093.842  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591093.842  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591093.875  5184  5205 D EGL_emulation: eglMakeCurrent: 0x71ff31609280: ver 3 0 (tinfo 0x71ff7cb90de0)
+         1798591094.154  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591094.154  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591094.156  2605  5137 I Vision  : Requesting optional module download of ocr.
+         1798591094.157  2605  5137 I Vision  : Checking for download completion for 89881 -- ocr
+         1798591094.164  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591094.164  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591094.573  2605  4312 W ChimeraConfigurator: Error syncing flags: qoq: COMMIT_TIMEOUT
+         1798591094.573  2605  4312 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+         1798591094.586  2605  4312 I ChmraDebugLogger: [52] null
+         1798591094.599  2605  4312 W ChimeraConfigService: Retry attempt was throttled.
+         1798591094.636  5184  5205 I OpenGLRenderer: Davey! duration=2343ms; Flags=1, IntendedVsync=78015136856, Vsync=78331803510, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=78343355820, AnimationStart=78343392400, PerformTraversalsStart=78343628070, DrawStart=79580367850, SyncQueued=79599343970, SyncStart=79600126820, IssueDrawCommandsStart=79600596190, SwapBuffers=80312931060, FrameCompleted=80359844140, DequeueBufferDuration=244000, QueueBufferDuration=1184000, 
+         1798591094.713  1907  1932 I ActivityTaskManager: Displayed io.github.emptinessok.smena/.ui.MainActivity: +3s456ms
+         1798591094.717  5184  5184 I Choreographer: Skipped 109 frames!  The application may be doing too much work on its main thread.
+         1798591094.797  5184  5205 I OpenGLRenderer: Davey! duration=1905ms; Flags=0, IntendedVsync=78615178393, Vsync=80431844987, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=80441289060, AnimationStart=80441342770, PerformTraversalsStart=80456617110, DrawStart=80457243030, SyncQueued=80461317520, SyncStart=80461492280, IssueDrawCommandsStart=80461577740, SwapBuffers=80491039100, FrameCompleted=80521294410, DequeueBufferDuration=45000, QueueBufferDuration=7810000, 
+         1798591094.970  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591095.001  2043  2389 I chatty  : uid=10116(com.android.systemui) RenderThread identical 2 lines
+         1798591095.014  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591095.026  2833  3095 I PBSessionCacheImpl: Deleted sessionId[155424851840] from persistence.
+         1798591095.037  2833  2984 W SearchServiceCore: Abort, client detached.
+         1798591095.037  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591095.072  2043  2389 I chatty  : uid=10116(com.android.systemui) RenderThread identical 3 lines
+         1798591095.087  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591097.743  2043  2043 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1798591097.762  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591097.767  2043  2389 D EGL_emulation: eglMakeCurrent: 0x71ff30ff2d80: ver 3 0 (tinfo 0x71ff2f1bf820)
+         1798591097.819  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591097.846  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591097.885  2043  2043 D StatusBar: disable<e i a s b h r c s > disable2<q i n >
+         1798591097.947  5184  5227 D ProfileInstaller: Installing profile for io.github.emptinessok.smena
+         1798591098.946  1907  1932 E memtrack: Couldn't load memtrack module
+         1798591098.946  1907  1932 W android.os.Debug: failed to get memory consumption info: -1
+         1798591099.796  1692  1734 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 10371072
+         1798591099.827  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+         1798591099.828  5230  5230 W Gralloc3: mapper 3.x is not supported
+         1798591099.842  5230  5230 D HostConnection: createUnique: call
+         1798591099.842  5230  5230 D HostConnection: HostConnection::get() New Host Connection established 0x775644dd95a0, tid 5230
+         1798591099.844  5230  5230 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1798591099.844  5230  5230 D eglCodecCommon: allocate: Ask for block of size 0x1000
+         1798591099.844  5230  5230 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff60b000 size 0x2000
+         1798591099.858  5230  5230 D eglCodecCommon: allocate: Ask for block of size 0x9e4000
+         1798591099.858  5230  5230 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fec28000 size 0x9e5000
+         1798591099.981  2043  2043 V StatusBar: mStatusBarWindow: com.android.systemui.statusbar.phone.StatusBarWindowView{aa5961e V.E...... ........ 0,0-1080,2400} canPanelBeCollapsed(): true
+         1798591100.004  2605  2619 W System  : A resource failed to call close. 
+         1798591100.004  2605  2619 W System  : A resource failed to call close. 
+         1798591100.004  2605  2619 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.google.android.gms/databases/lighter_registration.db' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+         1798591100.004  2605  2619 W System  : A resource failed to call close. 
+         1798591100.017  2605  5238 I LT_StubFactory: tachyonHostName = instantmessaging-pa.googleapis.com and tachyonPortNumber = 443
+         1798591100.017  2605  5238 D LT_OkHttpChannelBuilder: Using Spatula header keyless authentication.
+         1798591100.091  2439  3710 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+         1798591100.297  2605  5238 D LT_Lighter: finalizing
+         1798591100.297  2605  5238 D LT_LiMsgController: No accounts with open bind channel
+         1798591100.299  2043  2043 D StatusBar: disable<e i a s b h r c s > disable2<q i n >

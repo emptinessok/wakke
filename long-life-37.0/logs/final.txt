@@ -1,0 +1,20 @@
+--------- beginning of main
+         1827731729.691  1714  1714 I adbd    : adbd service requested 'shell,v2,raw:log -t check state'
+         1827731729.698 18283 18283 I check   : state
+         1827731729.703  1714  1714 I adbd    : adbd service requested 'shell,v2,raw:am broadcast -n io.github.emptinessok.smena/.debug.DebugReceiver -a io.github.emptinessok.smena.debug.STATE'
+         1827731729.713   648  2158 I ActivityManager: Broadcasting: Intent { act=io.github.emptinessok.smena.debug.STATE flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }
+--------- beginning of system
+         1827731729.713   648  2158 I ActivityManager: Enqueued broadcast Intent { act=io.github.emptinessok.smena.debug.STATE flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }: 0
+         1827731729.714 15122 15122 I Smena   : state smena 6;settings 10 30 1 SYSTEM 8 rassvet 5:tihoe 1;
+         1827731729.715   648   669 I ActivityManager: Broadcast completed: result=0
+         1827731729.729   426  9822 I netd    : tetherGetStats() -> {[]} <0.28ms>
+         1827731730.726  1714  1714 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-s' 'Smena''
+--------- beginning of kernel
+         1827731730.889     0     0 I logd    : logdr: UID=0 GID=0 PID=18290 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+         1827731730.746  1714  1714 I adbd    : adbd service requested 'shell,v2,raw:am broadcast -n io.github.emptinessok.smena/.debug.DebugReceiver -a io.github.emptinessok.smena.debug.STOP'
+         1827731730.755   648   732 I ActivityManager: Broadcasting: Intent { act=io.github.emptinessok.smena.debug.STOP flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }
+         1827731730.756   648   732 I ActivityManager: Enqueued broadcast Intent { act=io.github.emptinessok.smena.debug.STOP flg=0x400000 cmp=io.github.emptinessok.smena/.debug.DebugReceiver }: 0
+         1827731730.757   648   669 I ActivityManager: Broadcast completed: result=0
+         1827731730.767  1714  1714 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-b' 'crash''
+         1827731730.929     0     0 I logd    : logdr: UID=0 GID=0 PID=18298 n tail=0 logMask=10 pid=0 start=0ns deadline=0ns
+         1827731730.780  1714  1714 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-v' 'epoch''

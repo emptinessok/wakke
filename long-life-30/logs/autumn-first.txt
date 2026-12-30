@@ -1,0 +1,1274 @@
+--------- beginning of kernel
+         1824942487.170     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+--------- beginning of main
+         1824942487.577  1375  1439 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+         1824942487.577  1375  1439 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+--------- beginning of system
+         1824942488.326   494   530 W ActivityTaskManager: Sleep timeout!  Sleeping now.
+         1824942489.204     0     0 D logd    : logdr: UID=0 GID=0 PID=8955 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1824942489.224     0     0 D logd    : logdr: UID=0 GID=0 PID=8958 n tail=0 logMask=10 pid=0 start=0ns timeout=0ns
+         1824942489.235     0     0 D logd    : logdr: UID=0 GID=0 PID=8961 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1824942587.002   494   494 D DevicePolicyManager: updateSystemUpdateFreezePeriodsRecord
+         1824942587.002   494   494 D ConditionProviders.SCP: onReceive android.intent.action.TIME_SET
+         1824942587.002   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587002), nextUserAlarmTime=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)
+         1824942587.002   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1824942587.002   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h30m12s998ms, now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587002)
+         1824942587.006   494   535 I UsageStatsService: User[0] Time changed in by 97 seconds
+         1824942587.006   494   535 I UsageStatsService: User[0] Flushing usage stats to disk
+         1824942587.014   494   535 I UsageStatsDatabase: Time changed by +1m37s930ms. files deleted: 0 files moved: 4
+         1824942587.021   704   704 D KeyguardClockSwitch: Updating clock: 329
+         1824942587.022   494   535 I UsageStatsService: User[0] Rollover scheduled @ 2027-11-01 00:19:04(1825028344619)
+         1824942587.023  1275  1305 W UsageSyncManager: Last (TimeDelta{wallTime=2027-10-31T00:28:00.161Z, elapsedSinceBoot=PT11M6.297S}, boot count 1) and current (TimeDelta{wallTime=2027-10-31T00:29:47.019Z, elapsedSinceBoot=PT11M15.226S}, boot count 1) deltas are different. Increase event shift by PT1M37.929S.
+         1824942587.024  1275  1305 W UsageSyncManager: Deferring shifting events by PT7320H28M31.303S
+         1824942587.044   494   530 D ColorDisplayService: Setting saturation level: 100
+         1824942587.044  1275  1315 W WindDownScheduler: Missing wind down pause.
+         1824942587.055  5631  5631 I AlarmClock: AlarmInitReceiver android.intent.action.TIME_SET
+         1824942587.056  5631  5661 I AlarmClock: Connected Dock: null
+         1824942587.056  5631  5661 I AlarmClock: Removing AlarmClockInfo
+         1824942587.057  5631  5631 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+         1824942587.058  5631  5631 D AlarmClock: Timing: [Digital Widget] [Widget Data Fetch]: 1 ms
+         1824942587.066  5360  5360 I Smena   : resync after android.intent.action.TIME_SET
+         1824942587.069  5360  5360 I Smena   : armed 2027-10-31T00:30:02Z
+         1824942587.070   494   494 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942587.070   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587070), nextUserAlarmTime=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)
+         1824942587.070   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_TRUE reason=meetsSchedule
+         1824942587.070   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h30m12s930ms, now=Sun Oct 31 03:29:47 GMT+03:00 2027 (1824942587070)
+         1824942587.075  1347  8971 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver }.
+         1824942587.076   494   530 D ColorDisplayService: Setting saturation level: 100
+         1824942587.076   494   530 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942587.076   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942587.076   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942587.076   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942587.076  1275  1315 W WindDownScheduler: Missing wind down pause.
+         1824942587.079  1347  8970 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 6.
+         1824942587.084  1347  8970 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+         1824942587.085  1347  8970 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+         1824942587.092   704   704 D KeyguardClockSwitch: Updating clock: 329
+         1824942587.239   494   494 D NotificationService: 0|com.google.android.apps.wellbeing|174344743|null|10113: granting content://settings/system/notification_sound
+         1824942587.239   494   494 I chatty  : uid=1000(system) Binder:494_3 identical 2 lines
+         1824942587.239   494   494 D NotificationService: 0|com.google.android.apps.wellbeing|174344743|null|10113: granting content://settings/system/notification_sound
+         1824942587.240   494   494 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1824942587.244   704   704 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|com.google.android.apps.wellbeing|174344743|null|10113
+         1824942587.244   704   704 D InterruptionStateProvider: No heads up: unimportant notification: 0|com.google.android.apps.wellbeing|174344743|null|10113
+         1824942590.099   494   530 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1824942590.099   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942590.099   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942590.099   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942590.361   494   525 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=2969 uid=10146 pkg=com.google.android.apps.messaging startFg?=false
+         1824942590.364  1347  8971 I Authzen : [DeviceStateSyncManager] The server is in sync with current state. Nothing to do
+         1824942590.379   494  1791 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=2969 uid=10146 pkg=com.google.android.apps.messaging startFg?=false
+         1824942590.380  2969  8976 I BugleAction: ActionSchedulerImpl: class com.google.android.apps.messaging.shared.datamodel.action.execution.DeferBackgroundWorkAction-DeferBackgroundWorkAction:46480058 deferred since it was started from unsafe context
+         1824942590.389   494  2615 W ActivityManager: Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=2969 uid=10146 pkg=com.google.android.apps.messaging startFg?=false
+         1824942590.389  6545  8015 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
+         1824942590.402  2969  3068 W BugleAction: exception getting msisdn from engine, and no default number
+         1824942590.402  2969  3068 W BugleAction: aeei: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
+         1824942590.402  2969  3068 W BugleAction: 	at aeec.a(PG:15)
+         1824942590.402  2969  3068 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.a(PG:24)
+         1824942590.402  2969  3068 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.getMsisdn(PG:12)
+         1824942590.402  2969  3068 W BugleAction: 	at kfx.l(PG:330)
+         1824942590.402  2969  3068 W BugleAction: 	at fzy.call(Unknown Source:251)
+         1824942590.402  2969  3068 W BugleAction: 	at afow.call(PG:3)
+         1824942590.402  2969  3068 W BugleAction: 	at ainl.b(PG:3)
+         1824942590.402  2969  3068 W BugleAction: 	at aiox.run(PG:12)
+         1824942590.402  2969  3068 W BugleAction: 	at aeua.run(PG:2)
+         1824942590.402  2969  3068 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1824942590.402  2969  3068 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1824942590.402  2969  3068 W BugleAction: 	at aesr.run(Unknown Source:4)
+         1824942590.402  2969  3068 W BugleAction: 	at java.lang.Thread.run(Thread.java:923)
+         1824942590.403  2969  3178 E Bugle   : Failed to check if revocation is enabled
+         1824942590.403  2969  3178 E Bugle   : aeei: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
+         1824942590.403  2969  3178 E Bugle   : 	at aeec.a(PG:15)
+         1824942590.403  2969  3178 E Bugle   : 	at com.google.android.rcs.client.profile.RcsProfileService.getRcsConfig(PG:15)
+         1824942590.403  2969  3178 E Bugle   : 	at kfx.o(PG:545)
+         1824942590.403  2969  3178 E Bugle   : 	at kfx.t(PG:139)
+         1824942590.403  2969  3178 E Bugle   : 	at fbq.a(Unknown Source:8)
+         1824942590.403  2969  3178 E Bugle   : 	at afoy.a(PG:3)
+         1824942590.403  2969  3178 E Bugle   : 	at ailz.a(PG:3)
+         1824942590.403  2969  3178 E Bugle   : 	at aima.run(PG:23)
+         1824942590.403  2969  3178 E Bugle   : 	at aipd.run(PG:2)
+         1824942590.403  2969  3178 E Bugle   : 	at aeua.run(PG:2)
+         1824942590.403  2969  3178 E Bugle   : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+         1824942590.403  2969  3178 E Bugle   : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+         1824942590.403  2969  3178 E Bugle   : 	at aesr.run(Unknown Source:4)
+         1824942590.403  2969  3178 E Bugle   : 	at java.lang.Thread.run(Thread.java:923)
+         1824942602.002   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942602.003   494   494 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.003   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602003), nextUserAlarmTime=Thu Jan 01 03:00:00 GMT+02:00 1970 (0)
+         1824942602.003   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=alarmCanceled
+         1824942602.003   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s997ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602003)
+         1824942602.005   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.005   378  6143 D AF::TrackHandle: OpPlayAudio: track:80 usage:13 not muted
+         1824942602.005   378  6143 I chatty  : uid=1041(audioserver) Binder:378_6 identical 9 lines
+         1824942602.005   378  6143 D AF::TrackHandle: OpPlayAudio: track:80 usage:13 not muted
+         1824942602.005   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.005   378  6143 D AF::TrackHandle: OpPlayAudio: track:80 usage:13 not muted
+         1824942602.006   378  6143 I chatty  : uid=1041(audioserver) Binder:378_6 identical 3 lines
+         1824942602.006   378  6143 D AF::TrackHandle: OpPlayAudio: track:80 usage:13 not muted
+         1824942602.006   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.006   378   378 I chatty  : uid=1041(audioserver) /system/bin/audioserver identical 1 line
+         1824942602.007   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.007  1275  1315 W WindDownScheduler: Missing wind down pause.
+         1824942602.007   494   530 D ColorDisplayService: Setting saturation level: 100
+         1824942602.008   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.009  5360  5360 I Smena   : fired 2027-10-31T00:30:02Z
+         1824942602.010   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.010   378   378 I chatty  : uid=1041(audioserver) /system/bin/audioserver identical 1 line
+         1824942602.011   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.012  5360  5360 I Smena   : armed 2027-10-31T05:00:02Z
+         1824942602.015   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.019   494   494 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.019   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Thu Jan 01 03:00:00 GMT+02:00 1970 (0)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602019), nextUserAlarmTime=Sun Oct 31 07:00:02 GMT+02:00 2027 (1824958802000)
+         1824942602.019   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.019   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s981ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602019)
+         1824942602.020   378   378 I chatty  : uid=1041(audioserver) /system/bin/audioserver identical 4 lines
+         1824942602.020   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.023  5360  5360 I Smena   : armed 2027-10-31T00:31:52Z
+         1824942602.023   494   494 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.023   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 07:00:02 GMT+02:00 2027 (1824958802000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602023), nextUserAlarmTime=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)
+         1824942602.023   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.023   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s977ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602023)
+         1824942602.024   378   378 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+         1824942602.031   494   530 D ColorDisplayService: Setting saturation level: 100
+         1824942602.031   494   530 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942602.031   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942602.031   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942602.031   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942602.032  1275  1315 W WindDownScheduler: Missing wind down pause.
+         1824942602.037   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942602.038   494   588 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service io.github.emptinessok.smena/.alarm.RingService
+         1824942602.044   704   897 I vol.Events: writeEvent level_changed STREAM_ALARM 7
+         1824942602.044   494   907 I MediaFocusControl: requestAudioFocus() from uid/pid 10167/5360 clientId=android.media.AudioManager@eaf581d callingPack=io.github.emptinessok.smena req=2 flags=0x0 sdk=36
+         1824942602.047   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942602.047   430   430 D NuPlayerDriver: NuPlayerDriver(0xf27c12a0) created, clientPid(5360)
+         1824942602.048   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942602.052   430  9003 D GenericSource: FileSource remote
+         1824942602.055  5360  5360 I Smena   : playing builtin rassvet at 0.3162278
+         1824942602.055   430  9002 I GenericSource: start
+         1824942602.055  5360  5360 I Smena   : ringing
+         1824942602.058  5360  5360 I Smena   : armed 2027-10-31T00:31:52Z
+         1824942602.059   494   494 D ConditionProviders.SCP: onReceive android.app.action.NEXT_ALARM_CLOCK_CHANGED
+         1824942602.059   494   494 D ConditionProviders.SCP: evaluateSubscriptionLocked cal=ScheduleCalendar[mDays={1, 2, 3, 4, 5, 6, 7}, mSchedule=ScheduleInfo{days=[1, 2, 3, 4, 5, 6, 7], startHour=22, startMinute=0, endHour=7, endMinute=0, exitAtAlarm=true, nextAlarm=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)}], now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602059), nextUserAlarmTime=Sun Oct 31 03:31:52 GMT+03:00 2027 (1824942712000)
+         1824942602.059   494   494 D ConditionProviders.SCP: notifyCondition condition://android/schedule?days=1.2.3.4.5.6.7&start=22.0&end=7.0&exitAtAlarm=true STATE_FALSE reason=snoozed
+         1824942602.059   494   494 D ConditionProviders.SCP: Scheduling evaluate for Sun Oct 31 07:00:00 GMT+02:00 2027 (1824958800000), in +4h29m57s941ms, now=Sun Oct 31 03:30:02 GMT+03:00 2027 (1824942602059)
+         1824942602.061   494   530 D ColorDisplayService: Setting saturation level: 100
+         1824942602.061   494   530 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: true to matrix: 
+         1824942602.061   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942602.061   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942602.061   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942602.061  1275  1315 W WindDownScheduler: Missing wind down pause.
+         1824942602.066   430  9008 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1824942602.067   437   437 V C2Store : in init
+         1824942602.067   437   437 V C2Store : loading dll
+         1824942602.067   430  9008 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1824942602.068   430  9008 D CCodecConfig: read media type: audio/vorbis
+         1824942602.069   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+         1824942602.069   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+         1824942602.070   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+         1824942602.070   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+         1824942602.070   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+         1824942602.070   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+         1824942602.070   430  9008 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+         1824942602.070   430  9008 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+         1824942602.070   430  9008 D CCodecConfig: c2 config diff is Dict {
+         1824942602.070   430  9008 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1824942602.070   430  9008 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1824942602.070   430  9008 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1824942602.070   430  9008 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1824942602.070   430  9008 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1824942602.070   430  9008 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1824942602.070   430  9008 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1824942602.070   430  9008 D CCodecConfig: }
+         1824942602.071   430  9008 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1824942602.071   430  9008 D CCodecConfig: no c2 equivalents for durationUs
+         1824942602.071   430  9008 D CCodecConfig: no c2 equivalents for csd-1
+         1824942602.071   430  9008 D CCodecConfig: no c2 equivalents for channel-mask
+         1824942602.071   430  9008 D CCodecConfig: no c2 equivalents for flags
+         1824942602.071   430  9008 D CCodecConfig: c2 config diff is   c2::u32 raw.sample-rate.value = 44100
+         1824942602.071   430  9008 W Codec2Client: query -- param skipped: index = 1107298332.
+         1824942602.071   430  9008 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1824942602.071   430  9008 D CCodec  :   int32_t channel-count = 1
+         1824942602.071   430  9008 D CCodec  :   int32_t max-input-size = 32768
+         1824942602.071   430  9008 D CCodec  :   string mime = "audio/vorbis"
+         1824942602.071   430  9008 D CCodec  :   int32_t sample-rate = 44100
+         1824942602.071   430  9008 D CCodec  : } and output: AMessage(what = 0x00000000) = {
+         1824942602.071   430  9008 D CCodec  :   int32_t channel-count = 1
+         1824942602.071   430  9008 D CCodec  :   string mime = "audio/raw"
+         1824942602.071   430  9008 D CCodec  :   int32_t sample-rate = 44100
+         1824942602.071   430  9008 D CCodec  :   int32_t channel-mask = 1
+         1824942602.071   430  9008 D CCodec  : }
+         1824942602.072   430  9008 I MediaCodec: MediaCodec will operate in async mode
+         1824942602.072   430  9008 W Codec2Client: query -- param skipped: index = 1342179345.
+         1824942602.072   430  9008 W Codec2Client: query -- param skipped: index = 2415921170.
+         1824942602.072   430  9008 E FMQ     : grantorIdx must be less than 3
+         1824942602.072   430  9008 E FMQ     : grantorIdx must be less than 3
+         1824942602.072   437   978 D BufferPoolAccessor2.0: bufferpool2 0x73e6c0a94ed8 : 0(0 size) total buffers - 0(0 size) used buffers - 566/573 (recycle/alloc) - 16/569 (fetch/transfer)
+         1824942602.072   437   978 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x73e6c0a94ed8 cached: 0/0M, 0/0% in use; allocs: 573, 99% recycled; transfers: 569, 97% unfetched
+         1824942602.072   430  9008 D CCodecBufferChannel: [c2.android.vorbis.decoder#632] Created input block pool with allocatorID 16 => poolID 37 - OK (0)
+         1824942602.072   437   978 E FMQ     : grantorIdx must be less than 3
+         1824942602.072   437   978 E FMQ     : grantorIdx must be less than 3
+         1824942602.073   430  6096 D BufferPoolAccessor2.0: bufferpool2 0xeed85528 : 0(0 size) total buffers - 0(0 size) used buffers - 570/582 (recycle/alloc) - 22/1154 (fetch/transfer)
+         1824942602.073   430  6096 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xeed85528 cached: 0/0M, 0/0% in use; allocs: 582, 98% recycled; transfers: 1154, 98% unfetched
+         1824942602.073   430  9008 I CCodecBufferChannel: [c2.android.vorbis.decoder#632] Created output block pool with allocatorID 16 => poolID 46 - OK
+         1824942602.073   430  9008 D CCodecBufferChannel: [c2.android.vorbis.decoder#632] Configured output block pool ids 46 => OK
+         1824942602.073   437  9009 D SimpleC2Component: Using output block pool with poolID 46 => got 46 - 0
+         1824942602.073   430  9008 E FMQ     : grantorIdx must be less than 3
+         1824942602.073   437   482 E FMQ     : grantorIdx must be less than 3
+         1824942504.338     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942504.341     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942504.345     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942504.348     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942602.087   437  9009 E FMQ     : grantorIdx must be less than 3
+         1824942602.087   430   746 E FMQ     : grantorIdx must be less than 3
+         1824942504.351     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942504.354     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.357     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942602.096   378  6143 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+         1824942602.098   378  6143 D AudioFlinger: Client defaulted notificationFrames to 11224 for frameCount 22448
+         1824942602.099   378  6143 D AF::TrackHandle: OpPlayAudio: track:81 usage:4 not muted
+         1824942602.099   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942504.360     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.363     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942504.366     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942602.108   494  1263 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1824942504.369     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.372     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942602.108   494  1263 I chatty  : uid=1000(system) Binder:494_C identical 1 line
+         1824942602.108   494  1263 I system_server: oneway function results will be dropped but finished with status OK and parcel size 4
+         1824942602.111   430   430 D AudioTrack: getTimestamp_l(41): device stall time corrected using current time 690318721278
+         1824942504.376     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.379     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942504.382     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942504.385     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.388     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942504.389     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.391     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942504.394     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.396     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942504.400     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.406     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.409     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942504.412     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942504.412     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.418     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942504.421     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942504.424     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942504.427     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.427     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942504.433     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.436     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942504.439     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942504.443     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.446     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942504.450     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942504.453     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.457     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942504.460     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.463     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942504.467     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.470     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.473     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942504.477     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942504.481     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942504.484     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.487     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.491     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942504.491     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942504.498     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942504.498     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942602.239   494   494 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+         1824942504.505     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942504.505     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.509     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942504.512     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942602.254   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(1)
+         1824942602.257   704   704 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.emptinessok.smena|5360|null|10167
+         1824942602.258   704   704 D InterruptionStateProvider: No heads up: not in use: 0|io.github.emptinessok.smena|5360|null|10167
+         1824942504.515     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942602.259   494   907 I ActivityTaskManager: START u0 {flg=0x10040000 cmp=io.github.emptinessok.smena/.ring.RingActivity} from uid 10167
+         1824942602.260   494   907 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (631895)
+         1824942602.261   494   907 I PowerManagerService: Waking up from Asleep (uid=1000, reason=WAKE_REASON_APPLICATION, details=android.server.am:TURN_ON:turnScreenOnFlag)...
+         1824942602.262   494   530 D EventSequenceValidator: inc AccIntentStartedEvents to 2
+         1824942504.523     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942504.527     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942602.263   494   549 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+         1824942602.267   494   549 D ActivityTaskManager: Top Process State changed to PROCESS_STATE_TOP
+         1824942602.268   494   549 V DisplayPowerController: Brightness [0.39763778] reason changing to: 'manual', previous reason: 'screen_off'.
+         1824942602.268   704  1340 D KeyguardViewMediator: notifyScreenOn
+         1824942602.269   350   350 D SurfaceFlinger: Setting power mode 2 on display 8141241408256768
+         1824942602.269   350   350 D SurfaceFlinger: Finished setting power mode 2 on display 8141241408256768
+         1824942602.272   704  1885 D KeyguardViewMediator: onStartedWakingUp, seq = 18
+         1824942602.272   704  1885 D KeyguardViewMediator: notifyStartedWakingUp
+         1824942602.273   704   704 D InterruptionStateProvider: No alerting: recent fullscreen: 0|io.github.emptinessok.smena|5360|null|10167
+         1824942602.274   494   530 I DisplayManagerService: Display device changed state: "Built-in Screen", ON
+         1824942602.276   303   365 W EmuHWC2 : No layers, exit, buffer 0x0
+         1824942602.276   704   704 D KeyguardViewMediator: handleNotifyScreenTurningOn
+         1824942602.277   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942602.280   704   704 D KeyguardViewMediator: handleNotifyWakingUp
+         1824942602.280   494   530 I InputManager-JNI: Viewport [0] to add: local:8141241408256768, isActive: true
+         1824942602.281   494   590 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO | 
+         1824942602.281   494   590 I InputReader: Device reconfigured: id=13, name='virtio_input_multi_touch_1', size 1080x2400, orientation 0, mode 1, display id 0
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.281   494   590 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+         1824942602.284   704   704 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.285   704   704 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.334  1375  1375 I DeviceStatusMonitor: DeviceStatusMonitor$1.onReceive():51 onReceive() : Action = android.intent.action.SCREEN_ON
+         1824942602.334  1375  1375 I DeviceStatusMonitor: DeviceStatusMonitor.updateCountryInfo():111 updateCountryInfo(), notifyAnyway = false
+         1824942602.337   494  1791 D WifiNl80211Manager: Scan result ready event
+         1824942602.337   494  1791 D WifiNative: Scan result ready event
+         1824942602.476   494   907 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{e3dcbb4 u0 io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity}, surfaceController Surface(name=io.github.emptinessok.smena/io.github.emptinessok.smena.ring.RingActivity)/@0x7a6eb52
+         1824942602.476   704  2928 D KeyguardViewMediator: setOccluded true
+         1824942602.542  1127  1451 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=LOW_LATENCY, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+         1824942602.543  1127  1451 I BeaconBle: 'L' hardware scan: 5 filters, scanMode=2, reportdelay=0, callback type=1, #clients=1, workSource=WorkSource{10122 com.google.android.gms} [CONTEXT service_id=111 ]
+         1824942602.543  1127  1451 I BeaconBle: Starting scan on OS scanner. BT state: 12 [CONTEXT service_id=111 ]
+         1824942602.543  1127  1451 D BluetoothAdapter: isLeEnabled(): ON
+         1824942602.544   687  1187 I bt_stack: [INFO:gatt_api.cc(947)] GATT_Register d443a40e-3b00-c964-c5c3-014b6676e8a7
+         1824942602.544   687  1187 I bt_stack: [INFO:gatt_api.cc(967)] allocated gatt_if=5
+         1824942602.544  1127  2468 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=5 mScannerId=0
+         1824942504.774     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.784     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942602.567   704   704 D KeyguardClockSwitch: Updating clock: 330
+         1824942504.823     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942504.835     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942504.845     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942504.894     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942602.629   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(22)
+         1824942504.910     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.925     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942504.936     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942504.941     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942504.948     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942504.965     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942504.979     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.011     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.020     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942505.033     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942602.846   704   704 D StatusBar: updateQsExpansionEnabled - QS Expand enabled: true
+         1824942602.853   494   549 I DisplayPowerController: Unblocked screen on after 590 ms
+         1824942602.855   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942602.855   494   549 W PowerManagerService: Screen on took 594 ms
+         1824942602.855   704  1885 D KeyguardViewMediator: notifyScreenTurnedOn
+         1824942505.079     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942505.134     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942505.135     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.155     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942505.158     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942602.861   704   704 D KeyguardUpdateMonitor: onKeyguardVisibilityChanged(false)
+         1824942505.186     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942505.190     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.198     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942505.200     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.205     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942505.209     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942602.922   704   704 D StatusBar: disable<e i a s b H R c s > disable2<q i n >
+         1824942602.945   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(7)
+         1824942602.974   704   704 D KeyguardViewMediator: adjustStatusBarLocked: mShowing=true mOccluded=true isSecure=true force=false --> flags=0x0
+         1824942505.262     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.265     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942505.319     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.325     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942505.331     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.336     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942505.342     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.346     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942505.350     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.357     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942505.370     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942505.375     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942602.978   704   704 D KeyguardViewMediator: adjustStatusBarLocked: mShowing=true mOccluded=true isSecure=true force=false --> flags=0x0
+         1824942603.196   704   704 D KeyguardViewMediator: handleNotifyScreenTurnedOn
+         1824942603.228   704   704 D StatusBar: disable<e i a s b h!r!c s > disable2<q i n >
+         1824942603.235  1375  1375 I Delight5Facilitator: Delight5Facilitator.maybeReloadUserHistoryModelOnDeviceLockStateChanged():517 Reload or unload user history for lock state change.
+         1824942603.235  1375  4739 I Delight5Facilitator: UserHistoryLanguageModelLoader.run():71 Running user history language model loader
+         1824942603.235  1375  4739 I Delight5Facilitator: UserHistoryLanguageModelLoader.run():108 User history language model is unloaded: enablePersonalization=true, deviceLocked=true
+         1824942505.486     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.495     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942505.509     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.517     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942505.528     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942603.273   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(14)
+         1824942505.537     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942505.591     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942505.607     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.663     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942603.378   704   704 W ndroid.systemu: Long monitor contention with owner SysUiBg (781) at void android.content.res.AssetManager.applyStyle(long, int, int, android.content.res.XmlBlock$Parser, int[], long, long)(AssetManager.java:1120) waiters=0 in boolean android.content.res.AssetManager.isUpToDate() for 132ms
+         1824942603.379   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(33)
+         1824942603.408   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(3)
+         1824942603.428   704   704 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1824942505.678     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.692     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942603.429   704   704 D InterruptionStateProvider: No alerting: suppressed due to group alert behavior
+         1824942603.469   704  1446 D HostConnection: HostConnection::get() New Host Connection established 0x7372e5dc4b90, tid 1446
+         1824942603.472   704  1446 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1824942505.705     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.715     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942603.495   704  1446 D EGL_emulation: eglCreateContext: 0x7372d5e2c570: maj 3 min 0 rcv 3
+         1824942603.496   704  1446 D EGL_emulation: eglMakeCurrent: 0x7372d5e2c570: ver 3 0 (tinfo 0x737275e048d0) (first time)
+         1824942505.768     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.785     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942505.823     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942505.852     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942505.854     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.860     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942505.860     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942505.885     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942505.893     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942505.900     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942505.924     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942505.946     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942505.960     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942505.961     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.965     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942505.973     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942505.985     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942505.990     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942505.997     0     0 D logd    : logdr: UID=0 GID=0 PID=9017 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1824942506.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942506.016     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942506.020     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.032     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942506.037     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.042     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942506.049     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942506.059     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.100     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942506.115     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.129     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942506.172     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942506.204     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942506.231     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.242     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.297     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942506.307     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942506.352     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942506.365     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.367     0     0 D logd    : logdr: UID=0 GID=0 PID=9020 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
+         1824942604.140   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(9)
+         1824942506.386     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942506.387     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.389     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942506.392     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.395     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942506.398     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.401     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942506.404     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.418     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942506.422     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.428     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942506.431     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.439     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.442     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942506.462     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942506.471     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.476     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942604.230   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(3)
+         1824942506.490     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.495     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942506.502     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.513     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942506.520     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.529     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942506.529     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942506.534     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.543     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942506.603     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942506.613     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.613     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942506.631     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.632     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942506.648     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942506.649     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.663     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942604.446   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(60)
+         1824942506.668     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942506.769     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942506.786     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.794     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942506.799     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942506.804     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942506.809     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942506.814     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942506.826     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.830     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942506.830     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942506.870     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.878     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942506.894     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942506.904     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942506.914     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942506.921     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x7a015000-0x7a015fff], got write-back
+         1824942604.650   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(66)
+         1824942506.937     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942506.953     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942604.714   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(23)
+         1824942506.966     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942506.967     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942506.979     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942506.983     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942506.987     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942506.991     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942506.995     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942506.998     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.001     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942507.004     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.028     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942507.034     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.042     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942507.061     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942507.061     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.067     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942507.067     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942507.067     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942507.067     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942507.067     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942507.100     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.114     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942507.118     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942507.126     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942507.135     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942507.144     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x7a015000-0x7a015fff], got write-back
+         1824942507.152     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942507.185     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.225     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942507.233     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.237     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942507.251     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942507.257     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942507.257     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942605.009   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(17)
+         1824942507.262     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942507.278     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.307     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942507.327     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942605.086   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942605.091   494   530 D ColorDisplayService: GlobalSaturationTintController Animation cancelled: false to matrix: 
+         1824942605.091   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 min matrix coefficients: 
+         1824942605.091   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 max matrix coefficients: 
+         1824942605.091   494   530 D ColorDisplayService:        1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000
+         1824942507.338     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942507.355     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942507.358     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942605.109   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(7)
+         1824942507.370     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942507.384     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.427     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942507.465     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.494     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942507.503     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942507.517     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942507.545     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942507.550     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942507.561     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.567     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.577     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942507.586     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942507.595     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942507.612     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942507.624     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.651     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942507.656     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.669     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942507.679     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.685     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942507.695     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942507.698     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942507.720     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.794     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942507.812     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.853     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942507.862     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942507.872     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942507.878     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942507.883     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.890     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.899     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942507.909     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942507.919     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942507.922     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.927     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942507.929     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.947     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942507.947     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942507.953     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942507.953     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942507.953     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942605.707   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(2)
+         1824942507.988     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942507.997     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942508.009     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942508.018     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942508.052     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942508.059     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942508.068     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942605.822   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(4)
+         1824942508.075     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942508.091     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.106     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.118     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942508.125     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942508.141     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942508.155     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.185     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942508.214     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942508.215     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.227     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942508.228     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.240     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942508.245     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.260     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.267     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942606.020   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(35)
+         1824942508.285     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942508.309     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.320     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.322     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942508.363     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942508.369     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.379     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942508.392     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.409     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942508.460     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942508.461     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942508.464     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.469     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942508.485     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.492     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942508.499     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.531     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942606.277   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(32)
+         1824942508.542     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942606.316   429  5998 D AudioAnalytics: gc(1700, 2000): log size:1700 item map size:19, item map items:1700
+         1824942508.574     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942508.598     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.608     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942606.357   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(38)
+         1824942508.620     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942508.646     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942508.657     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.660     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942508.665     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.748     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.758     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942508.768     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.775     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942508.796     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942508.804     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942508.808     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942606.551   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(4)
+         1824942508.815     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942508.815     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942508.815     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942508.815     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942508.834     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.848     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942508.855     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942508.861     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942508.871     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942508.874     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x7a015000-0x7a015fff], got write-back
+         1824942508.885     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942508.900     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942508.902     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.909     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942508.924     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942508.938     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942508.939     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942508.975     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942508.975     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942508.993     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942509.000     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942509.001     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.008     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942509.008     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942509.008     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942509.041     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.055     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.064     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942509.073     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942509.085     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942509.092     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942509.097     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942509.106     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942509.108     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.112     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942509.176     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.191     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.198     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942606.946   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(16)
+         1824942509.230     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942509.238     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942509.240     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.257     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.261     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942509.294     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942509.295     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.299     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942509.302     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.306     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942509.309     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942607.057   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(4)
+         1824942607.092   437   953 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1824942607.099   430  5992 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+         1824942509.317     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.360     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942509.370     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942607.187   430  6058 D BufferPoolAccessor2.0: bufferpool2 0xeed85748 : 11(360448 size) total buffers - 7(229376 size) used buffers - 194/205 (recycle/alloc) - 11/403 (fetch/transfer)
+         1824942509.438     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942509.451     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.471     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942509.489     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942509.492     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.494     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942607.242   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(40)
+         1824942509.503     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.506     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942509.506     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942509.542     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.552     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.558     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942509.566     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942509.575     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942509.578     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.586     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942509.587     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942509.587     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942509.587     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942509.587     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942509.633     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.643     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.653     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942509.677     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942509.688     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942509.689     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942509.691     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x7a015000-0x7a015fff], got write-back
+         1824942607.452   437  9009 D BufferPoolAccessor2.0: bufferpool2 0x73e6c0a94ed8 : 7(114688 size) total buffers - 1(16384 size) used buffers - 203/210 (recycle/alloc) - 9/208 (fetch/transfer)
+         1824942509.717     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942509.718     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.725     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942509.725     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942509.725     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942509.749     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942509.754     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.759     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942509.764     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942509.769     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942509.781     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942509.788     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942509.796     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942509.803     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.814     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942607.566   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(3)
+         1824942509.822     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942509.855     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.865     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942509.871     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.877     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942509.887     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.891     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942607.655   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(9)
+         1824942509.922     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942509.929     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942509.993     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.013     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942510.032     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942607.772   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(19)
+         1824942510.049     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942510.056     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.061     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942510.071     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.080     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942510.088     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.096     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942510.103     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.116     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942510.125     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.134     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942510.146     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.152     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942510.162     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.168     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942510.174     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.178     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942510.184     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.189     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942510.194     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.228     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942510.238     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.244     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942607.993   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942510.255     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.265     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942510.271     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.277     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942510.290     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.299     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942510.306     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942608.053   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(1)
+         1824942510.318     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942510.323     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.327     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942510.333     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.339     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942510.351     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.355     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942510.363     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.369     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942510.373     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.380     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942510.386     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.395     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942510.404     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.414     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942510.423     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.429     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942510.457     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.465     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942608.212   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(3)
+         1824942510.476     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.483     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942510.488     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.491     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942608.257  1375  1439 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+         1824942608.257  1375  1439 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+         1824942510.542     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.554     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942510.576     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.597     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942510.603     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942510.604     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.610     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942510.614     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942510.618     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942510.622     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.625     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942510.628     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942510.631     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942510.634     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.642     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942510.673     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942510.697     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.706     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942510.707     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942510.707     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942510.707     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942510.721     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942510.760     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942510.764     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942510.776     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942608.517   494   530 I ActivityManager: Killing 7614:com.google.android.projection.gearhead:shared/u0a114 (adj 985): empty #17
+         1824942608.518   494   530 I ActivityManager: Killing 1491:com.android.dialer/u0a119 (adj 985): empty #18
+         1824942608.545  1127  1451 I BeaconBle: Client requested scan, settings=BleSettings [scanMode=ZERO_POWER, callbackType=ALL_MATCHES, reportDelayMillis=0, 5 filters, 1 clients, callingClientName=Nearby] [CONTEXT service_id=111 ]
+         1824942608.546  1127  1451 I BeaconBle: Stopping scan on delegate scanner. BT state: 12 [CONTEXT service_id=111 ]
+         1824942608.546  1127  1451 D BluetoothAdapter: isLeEnabled(): ON
+         1824942608.616   285   285 I Zygote  : Process 1491 exited due to signal 9 (Killed)
+         1824942510.854     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942510.854     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942510.867     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.867     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942510.871     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942510.874     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942510.877     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.883     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942510.883     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942608.625  1127  1451 I BeaconBle: Resetting - new scanner available: true [CONTEXT service_id=111 ]
+         1824942608.625  1127  1451 I BeaconBle: ZERO_POWER is disabled. [CONTEXT service_id=111 ]
+         1824942608.625  1127  1451 I BeaconBle: 'L' hardware scan: scan stopped, no powered clients [CONTEXT service_id=111 ]
+         1824942510.891     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.903     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942510.908     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942510.914     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.918     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.923     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942510.933     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942608.675   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(62)
+         1824942608.693   494   538 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 7614 in 175ms
+         1824942608.693   494   538 I libprocessgroup: Successfully killed process cgroup uid 10119 pid 1491 in 0ms
+         1824942608.704   285   285 I Zygote  : Process 7614 exited due to signal 9 (Killed)
+         1824942510.940     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942510.948     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942510.968     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942511.036     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.040     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942511.044     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.054     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942511.061     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942511.061     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.073     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.082     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942511.088     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.098     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942511.105     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.111     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942511.161     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942608.959   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942511.166     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942511.171     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.193     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942511.221     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942511.224     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.229     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942511.246     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.252     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.256     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942511.269     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942511.273     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942511.282     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942511.287     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.292     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.295     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.348     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942609.094   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(72)
+         1824942511.362     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942511.367     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942511.367     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.371     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942511.375     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.379     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942511.383     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.387     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942511.390     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.395     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942511.398     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.401     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942511.409     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.417     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.457     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942511.461     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942511.461     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.465     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942511.465     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942511.477     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.483     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.491     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942511.497     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942511.501     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942511.501     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.527     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942511.527     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.536     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942511.540     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.556     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942511.560     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.561     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942511.565     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.570     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942511.573     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.582     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.583     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942511.651     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942511.659     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942511.659     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.677     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942511.686     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.686     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.707     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942511.709     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.712     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942511.712     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942511.716     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942511.733     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.735     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942511.742     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942511.752     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942511.758     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942609.529   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(6)
+         1824942511.789     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.797     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942511.820     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942511.821     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942511.824     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942511.825     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942511.825     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942511.825     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942609.566   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942511.862     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942511.867     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942609.617   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(27)
+         1824942511.922     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942511.929     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942511.934     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942511.996     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942512.007     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942512.046     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942512.055     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942512.061     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.073     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.079     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.084     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942512.089     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942512.094     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942512.095     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.106     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.108     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942512.128     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942512.128     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.141     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942512.141     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.146     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942512.146     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942609.890   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(37)
+         1824942512.149     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942512.170     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942512.181     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.195     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.209     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942609.971   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(30)
+         1824942512.218     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942512.236     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942512.245     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942512.247     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942512.262     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.282     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942512.292     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942512.296     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.319     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.348     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.373     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942512.426     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942512.432     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.451     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.458     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942512.472     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.472     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942512.487     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.487     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942512.487     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942512.491     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.496     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942512.500     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942610.248   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(5)
+         1824942512.509     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942512.518     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.534     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942512.566     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942512.576     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.578     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942512.588     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.592     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942512.597     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.597     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.644     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942610.405   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(22)
+         1824942512.660     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.672     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942512.680     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.682     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942610.436   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(4)
+         1824942512.698     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942512.701     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.709     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.722     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942512.734     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942512.736     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.758     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942512.775     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942512.777     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.790     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.797     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.802     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942512.808     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942512.814     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942512.819     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942512.820     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.843     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942610.597   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(22)
+         1824942512.862     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942512.867     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942512.883     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.893     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942512.904     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942512.906     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942610.655   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(6)
+         1824942610.659   494   504 I system_server: Background young concurrent copying GC freed 261818(12MB) AllocSpace objects, 38(888KB) LOS objects, 27% free, 18MB/25MB, paused 36us total 209.941ms
+         1824942512.928     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942512.928     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.938     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942512.938     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942512.951     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942512.972     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942512.977     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942512.982     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.000     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942513.001     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942513.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942513.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942513.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942513.006     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942513.073     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.077     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942513.081     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942513.085     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942513.094     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942513.112     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x7a015000-0x7a015fff], got write-back
+         1824942610.889   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(57)
+         1824942513.149     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942513.164     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.200     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942610.946   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(4)
+         1824942513.210     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942513.243     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.252     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942513.253     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.263     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.271     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942611.066   162   162 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+         1824942611.074  9032  9032 I Gralloc4: mapper 4.x is not supported
+         1824942513.329     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942611.084  9032  9032 D HostConnection: createUnique: call
+         1824942611.087  9032  9032 D HostConnection: HostConnection::get() New Host Connection established 0x7b72b2ff9090, tid 9032
+         1824942513.343     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942513.384     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.390     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942513.396     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.400     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942513.409     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942611.150  9032  9032 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+         1824942611.167   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(17)
+         1824942513.432     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942513.456     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942611.205   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942513.464     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942513.470     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.481     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942513.486     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.490     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942513.496     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.503     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942513.511     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.520     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942513.531     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.539     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942513.552     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.587     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942513.598     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942513.603     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942513.605     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.609     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942513.609     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942513.629     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.655     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942513.669     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942513.718     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942513.725     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942513.744     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942513.745     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.752     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942513.756     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.760     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942513.764     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.774     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.779     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942513.783     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942513.783     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.787     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942513.790     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.793     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942513.809     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.826     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942513.837     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942513.847     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.852     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942513.862     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942513.863     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.867     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942513.871     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.875     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942513.880     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.884     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942611.544   378   456 I chatty  : uid=1041(audioserver) AudioOut_D identical 1 line
+         1824942611.573   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942611.628   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(3)
+         1824942513.888     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942513.906     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.923     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942513.955     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.961     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942513.971     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942513.977     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942514.007     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.046     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942514.068     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942514.071     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.076     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942514.076     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942514.076     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942514.076     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942514.083     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.083     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942514.083     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942514.083     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942611.841   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(22)
+         1824942611.863   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(11)
+         1824942514.136     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942514.144     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.152     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942514.159     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942514.164     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942514.168     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942514.173     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942514.181     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.190     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x74735000-0x74735fff], got write-back
+         1824942514.206     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x6c1e5000-0x6c1e5fff], got write-back
+         1824942514.219     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63d5b000-0x63d5bfff], got write-back
+         1824942611.973   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(26)
+         1824942514.241     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x5f577000-0x5f577fff], got write-back
+         1824942514.303     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942612.056   328   328 I android.hardware.vibrator-service.example: Vibrator off
+         1824942612.068   328   328 I android.hardware.vibrator-service.example: Vibrator on for timeoutMs: 600
+         1824942612.068   328   328 I android.hardware.vibrator-service.example: Vibrator set amplitude: 1
+         1824942514.365     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942514.383     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942514.388     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.402     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942514.406     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.427     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942514.433     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.441     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942514.445     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.447     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942514.449     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.456     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942514.459     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.473     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.498     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942514.502     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942514.507     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.509     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x77643000-0x77643fff], got write-back
+         1824942514.515     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.516     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x62eae000-0x62eaefff], got write-back
+         1824942514.520     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942612.264   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(2)
+         1824942514.526     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x628f6000-0x628f6fff], got write-back
+         1824942514.528     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.531     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x701c3000-0x701c3fff], got write-back
+         1824942514.534     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.543     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x5fc67000-0x5fc67fff], got write-back
+         1824942514.572     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x63c3a000-0x63c3afff], got write-back
+         1824942514.591     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.597     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6c9e6000-0x6c9e6fff], got write-back
+         1824942514.602     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942612.370   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(16)
+         1824942514.634     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x74379000-0x74379fff], got write-back
+         1824942514.639     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.644     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6784c000-0x6784cfff], got write-back
+         1824942514.649     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942612.389   430  9008 D CCodecBufferChannel: [c2.android.vorbis.decoder#632] buffers after EOS ignored (0 us)
+         1824942612.389   430  9008 I chatty  : uid=1013(media) NPDecoder-CL identical 1 line
+         1824942612.389   430  9008 D CCodecBufferChannel: [c2.android.vorbis.decoder#632] buffers after EOS ignored (0 us)
+         1824942612.398   378   456 D AudioFlinger: mixer(0x731335f50040) throttle end: throttle time(6)
+         1824942514.654     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6906b000-0x6906bfff], got write-back
+         1824942514.662     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.670     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x7471f000-0x7471ffff], got write-back
+         1824942612.431   430  5994 D BufferPoolAccessor2.0: bufferpool2 0xeed85748 : 11(360448 size) total buffers - 7(229376 size) used buffers - 437/448 (recycle/alloc) - 11/886 (fetch/transfer)
+         1824942514.679     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942514.685     0     0 W x86/PAT : .vorbis.decoder:9009 map pfn RAM range req write-combining for [mem 0x6cad1000-0x6cad1fff], got write-back
+         1824942514.695     0     0 W x86/PAT : NPDecoder-CL:9008 map pfn RAM range req write-combining for [mem 0x789b2000-0x789b2fff], got write-back
+         1824942612.444   430  9005 D AudioTrack: stop(41): called with 423360 frames delivered
+         1824942515.233     0     0 D logd    : logdr: UID=0 GID=0 PID=9035 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns

@@ -1,0 +1,306 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------- beginning of crash
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 1275
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: msk: 
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16822272] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	... 11 more
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:42.015  1275  1275 E AndroidRuntime: 	... 34 more
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15275
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: msk: 
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16777216] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	... 11 more
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	... 34 more
+--------- beginning of crash
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15275
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: msk: 
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.winddown.impl.WindDownNextAlarmClockChangedBroadcastReceiver_Receiver android.app.action.NEXT_ALARM_CLOCK_CHANGED(Unknown Source:0)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: java.io.IOException: Inoperable file: canonical[/data/user_de/0/com.google.android.apps.wellbeing/files/DeviceEncryptedWindDownPreferences.pb] freeSpace[16777216] exists[true] isFile[true] canRead[true] canWrite[true] mode[33152]
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kho.a(PG:19)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kha.a(Unknown Source:17)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at mry.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at njk.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at njm.run(PG:23)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nme.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nmn.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at nmo.run(PG:6)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at lmx.run(PG:2)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: java.io.IOException: write failed: ENOSPC (No space left on device)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at java.io.FileOutputStream.write(FileOutputStream.java:398)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kgd.write(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.d(PG:29)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.u(PG:31)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:39)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:3)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1560)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oer.a(PG:70)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at oev.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.b(PG:1557)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ohc.a(PG:1789)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at ofn.a(PG:144)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at odo.a(PG:16)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at kha.a(Unknown Source:9)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	... 11 more
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: Caused by: android.system.ErrnoException: write failed: ENOSPC (No space left on device)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.Linux.writeBytes(Native Method)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.Linux.write(Linux.java:293)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-01 08:11:57.822 15275 15275 E AndroidRuntime: 	... 34 more
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: FATAL EXCEPTION: main
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15311
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: msk: 
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.appconfig.limit.impl.TimeChangeBroadcastReceiver_Receiver android.intent.action.TIME_SET(Unknown Source:0)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: kir: Failed to open database.
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:69)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kik.a(Unknown Source:14)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at mrx.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njl.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njm.run(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nme.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nmo.run(PG:6)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lmx.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1045)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:788)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:405)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:335)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:258)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:789)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:68)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	... 12 more
+--------- beginning of crash
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: FATAL EXCEPTION: main
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15311
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: msk: 
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.appconfig.limit.impl.TimeChangeBroadcastReceiver_Receiver android.intent.action.TIME_SET(Unknown Source:0)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: kir: Failed to open database.
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:69)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kik.a(Unknown Source:14)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at mrx.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njl.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njm.run(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nme.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nmo.run(PG:6)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lmx.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1045)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:788)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:405)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:335)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:258)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:789)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:68)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	... 12 more
+--------- beginning of crash
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: FATAL EXCEPTION: main
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 15311
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: msk: 
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at tk_trace.Broadcast to com.google.android.apps.wellbeing.appconfig.limit.impl.TimeChangeBroadcastReceiver_Receiver android.intent.action.TIME_SET(Unknown Source:0)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: kir: Failed to open database.
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:69)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kik.a(Unknown Source:14)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at mrx.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njl.a(PG:3)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at njm.run(PG:23)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nme.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at nmo.run(PG:6)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lmx.run(PG:2)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at lku.run(Unknown Source:4)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:923)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: Caused by: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 4874 SQLITE_IOERR_SHMSIZE): , while compiling: PRAGMA journal_mode
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1045)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.executeForString(SQLiteConnection.java:788)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setJournalMode(SQLiteConnection.java:405)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.setWalModeFromConfiguration(SQLiteConnection.java:335)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:258)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:789)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	at kiw.a(PG:68)
+12-02 06:59:00.040 15311 15311 E AndroidRuntime: 	... 12 more
+
+
+
