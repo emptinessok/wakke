@@ -147,23 +147,6 @@ device_test "свой файл испортился: сигнал всё рав�
 device_test "ползунок телефона на время сигнала встаёт на максимум и потом возвращается" "$T#phoneVolumeGoesUpForTheRingAndComesBack"
 A uninstall "$PKG.test" >/dev/null 2>&1
 
-# Временно: на Android 17 клавиатура по Enter меняла «Gym» на «By». Прошлая сборка и новая, по шесть раз.
-if ((API >= 37)); then
-  say ""
-  say "Временно: что остаётся в названии после Enter"
-  for apk in smena-old-debug smena-debug; do
-    A uninstall "$PKG" >/dev/null 2>&1
-    A install -r out/apk/$apk.apk >/dev/null
-    for i in 1 2 3 4 5 6; do
-      S am force-stop com.google.android.inputmethod.latin; S am force-stop "$PKG"; sleep 2
-      open_app; tap "Новый будильник"; tap "class:EditText:0"
-      kind=$(S dumpsys input_method | grep -oE 'inputType=0x[0-9a-f]+' | sort | uniq -c | tr -s ' \n' ' ')
-      S input text "Gym"; sleep 1; S input keyevent KEYCODE_ENTER; sleep 2; dump_ui
-      note "$(version): «$(find_ui "class:EditText:0" text)», поле $kind"
-    done
-  done
-fi
-
 A uninstall "$PKG" >/dev/null 2>&1
 # Без -g: разрешение на уведомления приложение должно попросить само.
 A install -r out/apk/smena-debug.apk >/dev/null || fail "установка APK"
