@@ -248,7 +248,11 @@ private fun NameRow(name: String, onChange: (String) -> Unit) {
                 textAlign = TextAlign.End,
             ),
             cursorBrush = SolidColor(ACCENT),
-            keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done),
+            keyboardOptions = KeyboardOptions(
+                capitalization = KeyboardCapitalization.Sentences,
+                autoCorrectEnabled = false, // иначе по Enter клавиатура меняет название по-своему: «Gym» на «By»
+                imeAction = ImeAction.Done,
+            ),
             modifier = Modifier.weight(1f).heightIn(min = 48.dp).semantics { contentDescription = "Название будильника" },
             decorationBox = { field ->
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.CenterEnd) {
